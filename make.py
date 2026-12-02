@@ -96,6 +96,6 @@ R=[
 assert all(len(r)==15 for r in R), [r[1] for r in R if len(r)!=15]
 K="category org programme link for eligibility fit window deadline duration stipend how status verified source".split()
 items=[dict(zip(K,r)) for r in R]
-meta={"note":"Compiled 2 December 2026 from official pages where they could be reached, otherwise from secondary sources. Rows marked “Check official site” were not confirmed on the organisation's own page – confirm dates, eligibility and stipend there before telling students. Rolling and corporate roles open and close without notice."}
+meta={"updated":"2026-12-02","note":"Compiled 2 December 2026 from official pages where they could be reached, otherwise from secondary sources. Rows marked “Check official site” were not confirmed on the organisation's own page – confirm dates, eligibility and stipend there before telling students. Rolling and corporate roles open and close without notice."}
 json.dump({"meta":meta,"items":items},open(sys.argv[1],"w",encoding="utf-8"),ensure_ascii=False,indent=0)
 print(len(items),"rows")

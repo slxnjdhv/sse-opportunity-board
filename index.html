@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
 <style>body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>SSE Opportunity Board</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -15,14 +16,8 @@
   --hot:#b4361f; --hot-soft:#fbe9e5; --warn:#8a5a00; --warn-soft:#fbf1dc; --ok:#246b2f; --ok-soft:#e5f2e6; --idle:#5d6a65; --idle-soft:#eceeed;
   --display:"Fraunces", Georgia, serif; --body:"IBM Plex Sans", system-ui, sans-serif; --mono:"IBM Plex Mono", ui-monospace, monospace;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#121816; --surface:#19211e; --fg:#e4ebe8; --muted:#9aa8a3; --line:#2b3632;
-  --accent:#5cc4ad; --accent-soft:#173430;
-  --hot:#ff8a73; --hot-soft:#3a1f19; --warn:#f0c060; --warn-soft:#352a12; --ok:#7fd08a; --ok-soft:#18301c; --idle:#9aa8a3; --idle-soft:#232c29; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#121816; --surface:#19211e; --fg:#e4ebe8; --muted:#9aa8a3; --line:#2b3632;
-  --accent:#5cc4ad; --accent-soft:#173430;
-  --hot:#ff8a73; --hot-soft:#3a1f19; --warn:#f0c060; --warn-soft:#352a12; --ok:#7fd08a; --ok-soft:#18301c; --idle:#9aa8a3; --idle-soft:#232c29; color-scheme:dark}
+/* Light mode only, on purpose */
+:root,:root[data-theme="dark"]{color-scheme:light}
 body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5}
 .wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
 header{display:grid;gap:8px}
@@ -67,11 +62,15 @@ select,input[type=search]{font:inherit;font-size:14px;padding:8px 10px;border:1p
 .chip.Rolling{background:var(--accent-soft);color:var(--accent)}
 .chip.Upcoming{background:var(--warn-soft);color:var(--warn)}
 .chip.fitHigh{background:var(--accent-soft);color:var(--accent)}
-details{font-size:14px}
-summary{cursor:pointer;color:var(--accent);font-size:13px}
-dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 12px;margin:10px 0 0}
+dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 14px;margin:6px 0 0;font-size:14px;padding-top:10px;border-top:1px solid var(--line)}
 dt{color:var(--muted);font-size:13px}
 dd{margin:0;overflow-wrap:anywhere}
+dd a{color:var(--accent);overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.acts a{font:500 13px var(--body);padding:7px 12px;border-radius:7px;text-decoration:none;border:1px solid var(--accent)}
+.acts a.apply{background:var(--accent);color:#fff}
+.acts a.src{color:var(--accent);background:transparent}
+.updated{font:500 13px var(--mono);color:var(--muted)}
 .ver{font:500 11px var(--mono);color:var(--muted);text-align:right;white-space:nowrap}
 .ver.y{color:var(--ok)}
 .empty{padding:28px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:10px}
@@ -91,6 +90,7 @@ dd{margin:0;overflow-wrap:anywhere}
     <div class="eyebrow">Symbiosis School of Economics · Placements</div>
     <h1>Internships and roles for M.Sc. Economics (Data Science) students</h1>
     <p class="lede">Government, research, development and corporate programmes our students can apply to directly. Deadlines count down from today. First-years target the summer internship window (about 28 Apr – early Jul 2027). Final-years graduate in mid-May 2027.</p>
+    <div class="updated" id="updated"></div>
   </header>
 
   <div class="stats" id="stats"></div>
@@ -133,7 +133,7 @@ function effStatus(r){const n=days(r);if(n!==null&&n<0&&r.status==="Open")return
 const fmt=d=>d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
 
 function dueCell(r){const n=days(r);
-  if(n===null)return`<div class="n">${esc(r.deadline?r.deadline.slice(0,22):"—")}</div><div class="s">${esc(effStatus(r))}</div>`;
+  if(n===null)return`<div class="n" style="font-size:13px">${esc(r.deadline||"—")}</div><div class="s">${esc(effStatus(r))}</div>`;
   if(n<0)return`<div class="n">Closed</div><div class="s">${fmt(parseD(r.deadline))}</div>`;
   return`<div class="n">${n===0?"Today":n+" day"+(n===1?"":"s")}</div><div class="s">${fmt(parseD(r.deadline))}</div>`}
 
@@ -167,15 +167,19 @@ function render(){
       <div class="main">
         <div class="org">${esc(r.org)} · ${esc(r.category)}</div>
         <div class="prog">${r.link?`<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.programme)}</a>`:esc(r.programme)}</div>
-        <div class="chips"><span class="chip ${esc(st.split(/[ -]/)[0])}">${esc(st)}</span><span class="chip">${esc(r.for)}</span><span class="chip ${fitKey(r.fit)==="High"?"fitHigh":""}">Fit: ${esc(r.fit)}</span>${r.stipend?`<span class="chip">${esc(r.stipend)}</span>`:""}</div>
-        <details><summary>Eligibility, dates and how to apply</summary><dl>
-          <dt>Eligibility</dt><dd>${esc(r.eligibility)}</dd>
+        <div class="chips"><span class="chip ${esc(st.split(/[ -]/)[0])}">${esc(st)}</span><span class="chip">${esc(r.for)}</span><span class="chip ${fitKey(r.fit)==="High"?"fitHigh":""}">${fitKey(r.fit)||"Unrated"} fit</span></div>
+        <dl>
+          <dt>Who can apply</dt><dd>${esc(r.eligibility)}</dd>
+          <dt>Why it fits</dt><dd>${esc(r.fit)}</dd>
           <dt>Application window</dt><dd>${esc(r.window)}</dd>
-          <dt>Next deadline</dt><dd>${esc(r.deadline)}</dd>
+          <dt>Deadline</dt><dd>${parseD(r.deadline)?fmt(parseD(r.deadline)):esc(r.deadline)}</dd>
           <dt>Duration</dt><dd>${esc(r.duration)}</dd>
+          <dt>Stipend / pay</dt><dd>${esc(r.stipend)}</dd>
           <dt>How to apply</dt><dd>${esc(r.how)}</dd>
+          <dt>Official link</dt><dd>${r.link?`<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.link)}</a>`:"—"}</dd>
           ${r.source&&r.source!==r.link?`<dt>Source</dt><dd><a href="${esc(r.source)}" target="_blank" rel="noopener">${esc(r.source)}</a></dd>`:""}
-        </dl></details>
+        </dl>
+        <div class="acts">${r.link?`<a class="apply" href="${esc(r.link)}" target="_blank" rel="noopener">Apply / official page</a>`:""}${r.source&&r.source!==r.link?`<a class="src" href="${esc(r.source)}" target="_blank" rel="noopener">View source</a>`:""}</div>
       </div>
       <div class="ver ${/^y/i.test(r.verified)?"y":""}">${/^y/i.test(r.verified)?"Checked on official site":"Check official site"}</div>
     </article>`}).join(""):`<div class="empty">No opportunities match these filters. Clear the filters to see all ${DATA.length}.</div>`;
@@ -197,7 +201,7 @@ function renderStats(){
 function fillSelect(id,vals,label){$(id).innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join("")}
 
 $("#copy").onclick=()=>{
-  const cols=[["category","Category"],["org","Organisation"],["programme","Programme"],["link","Link"],["for","For"],["eligibility","Eligibility"],["fit","Fit"],["window","Window"],["deadline","Next deadline"],["duration","Duration"],["stipend","Stipend"],["how","How to apply"],["status","Status"],["verified","Verified official"]];
+  const cols=[["category","Category"],["org","Organisation"],["programme","Programme"],["link","Link"],["for","For"],["eligibility","Eligibility"],["fit","Fit"],["window","Window"],["deadline","Next deadline"],["duration","Duration"],["stipend","Stipend"],["how","How to apply"],["status","Status"],["verified","Verified official"],["source","Source"]];
   const rows=sorted(DATA.filter(matches));
   const tsv=[cols.map(c=>c[1]).join("\t"),...rows.map(r=>cols.map(c=>c[0]==="status"?effStatus(r):String(r[c[0]]??"").replace(/[\t\n]/g," ")).join("\t"))].join("\n");
   const done=m=>{$("#toast").textContent=m;$("#toast").hidden=false;setTimeout(()=>$("#toast").hidden=true,2200)};
@@ -211,6 +215,7 @@ fetch("data.json").then(r=>r.json()).then(d=>{
   fillSelect("#cat",[...new Set(DATA.map(r=>r.category))].sort(),"All categories");
   fillSelect("#st",["Open","Rolling","Upcoming","Closed-next cycle","Unknown"].filter(s=>DATA.some(r=>effStatus(r)===s)),"Any status");
   $("#foot").textContent=META.note||"";
+  if(META.updated)$("#updated").textContent=`List last updated: ${fmt(parseD(META.updated))} · Days left are counted from today, ${fmt(today)}`;
   renderStats();render();
 }).catch(()=>{$("#list").innerHTML='<div class="empty">The opportunity list could not be loaded. Reload the page to try again.</div>'});
 </script>
