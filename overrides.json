@@ -2,10 +2,20 @@
  "MeitY | Digital India Internship Scheme": {
   "link": "https://intern.meity.gov.in/",
   "status": "Closed-next cycle",
-  "window": "DIIS-2026 registration closed (portal shows 'Registration is closed!'); next cycle expected on the same portal",
+  "window": "DIIS-2026: applications 10-29 Apr 2026; internship 1 Jun-31 Jul 2026. Portal now closed; next cycle expected ~Apr 2027.",
   "deadline": "Watch intern.meity.gov.in for the next cycle",
-  "how": "Register on intern.meity.gov.in when the next cycle opens",
-  "source": "https://intern.meity.gov.in/login"
+  "how": "Register on intern.meity.gov.in when the 2027 cycle opens (~Apr); the application must be forwarded by SSE",
+  "source": "https://intern.meity.gov.in/public/assets/Files/DIIS-2026.pdf",
+  "eligibility": "DIIS-2026: Indian students at recognised Indian universities with 60%+ in last exam. Most areas need B.E./B.Tech/M.E./M.Tech/M.Sc. (CS/IT/Electronics/Communications) or MCA; only the 'Digital Economy' area (1 slot in 2026) takes a Bachelor's in Economics and Statistics. Only second-last-year students are eligible; application must be sponsored by the institution.",
+  "stipend": "Token stipend Rs 10,000/month, paid after completion and report acceptance",
+  "duration": "2 months (Jun-Jul), extendable to 3",
+  "fit": "Medium – only one Digital Economy slot was open to Economics/Statistics Bachelor's students in 2026",
+  "verified": "Y",
+  "msc": false,
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Only second-last-year students (3rd-years in the 4-year B.Sc.) in the Digital Economy area. Final-years are excluded."
  },
  "CSEP | Internships and Research Analyst roles": {
   "link": "https://csep.org/internships/",
@@ -40,13 +50,9 @@
   ],
   "bsc_note": "Internships are open to all; CPR prefers recent graduates and Master's students, and the TREADS call explicitly accepts current UG students. RA roles need a Master's."
  },
- "Dvara Research | Internships and Research Associate roles": {
-  "_remove": true,
-  "_reason": "No internships; only RA role needs Master's + 2 yrs experience (checked 3 Dec 2026)"
- },
  "Ashoka University (CEDA, Isaac Centre) | RA roles and internships": {
   "link": "https://ceda.ashoka.edu.in/careers/",
-  "window": "CEDA careers page says 'Currently we do not have any open positions' (Dec 2026); check later",
+  "window": "CEDA careers page (3 Dec 2026) shows a 'no open positions' note but also lists a Research Associate role (field intervention on women's employment) with an Apply button; eligibility and deadline not stated",
   "deadline": "Per posting",
   "status": "Unknown",
   "how": "Watch the CEDA careers page; general contact ceda@ashoka.edu.in",
@@ -84,8 +90,10 @@
  },
  "3ie (New Delhi) | Internships and Research Associate roles": {
   "link": "https://www.3ieimpact.org/careers",
-  "how": "Register on 3ie's candidate portal and apply per posting with a tailored cover letter + CV; shortlisted candidates contacted 6-8 weeks after the deadline",
-  "source": "https://www.3ieimpact.org/careers"
+  "how": "Register on 3ie's talent community to get a candidate reference number, then apply via the candidate portal (3ieinternational.my.salesforce-sites.com/careers) with a tailored cover letter and CV",
+  "source": "https://www.3ieimpact.org/careers",
+  "window": "3ie's open-positions portal (3 Dec 2026) lists one role (Washington, DC); no India internships or RA posts open",
+  "status": "Unknown"
  },
  "World Bank – DIME (Development Impact) | Research Assistant / Field Coordinator batch recruitment": {
   "window": "RA/Field Coordinator short-term-consultant drives have run in spring and fall (Fall 2025, Spring 2026). DIME's own Job Openings page currently lists only Pioneers internships; the Fall/Winter 2026 internship cycle closed on 12 Aug 2026.",
@@ -143,22 +151,39 @@
  "Ministry of Electronics & IT – IndiaAI Mission | IndiaAI Fellowship (PG track)": {
   "eligibility": "Full-time PG students in semester 1, 2 or 3 'pursuing postgraduate studies in AI-related disciplines'. Need at least 3 Data/AI courses (in the curriculum, or NPTEL-type certificates) and CGPA >= 7.0/70% in UG, plus in PG so far if applying in semester 2-3. The project must be in AI. Needs an endorsement letter (Annexure 1) from the guide/HoD/head of institution. Normally 10 fellows per institute per year, first-come-first-served.",
   "stipend": "Up to Rs 2.0 lakh if selected in sem 1 (4 x Rs 50k); Rs 1.5 lakh in sem 2; Rs 1.0 lakh in sem 3; plus up to Rs 1 lakh one-time for a paper at a listed top AI conference",
-  "deadline": "Reported 30 Nov 2026 (press; not confirmed on portal) - check portal",
+  "deadline": "2026-12-15",
   "how": "Student applies on fellowship.indiaai.gov.in and uploads UG/PG marksheets, AI-course certificates if external, an endorsement letter on SSE letterhead signed and stamped by guide/HoD/Director (Annexure 1 of guidelines), passport photo and bank passbook/cancelled cheque. Email submissions are not accepted. Queries: support-futureskills@indiaai.gov.in.",
-  "fit": "Medium-High – up to Rs 2 lakh for an AI project; M.Sc. Economics (Data Science) should count as AI-related PG with its ML/data courses (confirm with IndiaAI)"
+  "fit": "Medium-High – up to Rs 2 lakh for an AI project; M.Sc. Economics (Data Science) should count as AI-related PG with its ML/data courses (confirm with IndiaAI)",
+  "verified": "Y",
+  "status": "Open",
+  "source": "https://fellowship.indiaai.gov.in/announcements?category=DEADLINE",
+  "window": "AY 2026-27 call open; last date extended to 15 Dec 2026"
  },
  "Ministry of Electronics & IT – IndiaAI Mission | IndiaAI Fellowship (UG track)": {
   "eligibility": "Full-time UG / Bachelor's (Honours/Honours with Research) students in their final year, any discipline (Commerce, Liberal Arts etc. included). For 4-year UG, enrol at the beginning of the 7th semester. Need at least 3 Data/AI courses completed before the final year (or NPTEL-type certificates) and CGPA >= 7.0/70%. The project must be in AI. Needs an endorsement letter (Annexure 1) from guide/HoD/head of institution. Normally 10 fellows per institute per year.",
-  "how": "Apply on fellowship.indiaai.gov.in with UG marksheets, AI-course certificates (if external), endorsement letter on SSE letterhead (Annexure 1), passport photo and bank details. Queries: support-futureskills@indiaai.gov.in."
+  "how": "Apply on fellowship.indiaai.gov.in with UG marksheets, AI-course certificates (if external), endorsement letter on SSE letterhead (Annexure 1), passport photo and bank details. Queries: support-futureskills@indiaai.gov.in.",
+  "verified": "Y",
+  "status": "Open",
+  "deadline": "2026-12-15",
+  "source": "https://fellowship.indiaai.gov.in/announcements?category=DEADLINE",
+  "window": "AY 2026-27 call open; last date extended to 15 Dec 2026"
  },
  "MSC (MicroSave Consulting) | Internships (data science, research, digital finance)": {
   "eligibility": "Not stated officially. MSC's careers page only invites internship interest via a general form. Its open-positions page (3 Dec 2026) lists experienced roles and no internships.",
   "stipend": "Not stated officially (aggregators report ~Rs 12-18k/month)",
-  "how": "Submit the internship interest form linked from MSC's careers page (careers.microsave.net). State the domain (data science/research/digital finance), dates and skills."
+  "how": "Submit the internship interest form linked from MSC's careers page (careers.microsave.net). State the domain (data science/research/digital finance), dates and skills.",
+  "verified": "Y"
  },
  "DPIIT (Ministry of Commerce & Industry) | DPIIT Internship Scheme": {
   "how": "Apply online on the DPIIT internship portal within the window. Separately, DPIIT's Office of Economic Adviser (OEA) runs a year-round internship (official guidelines): UG/PG/research students in Management, Law, Economics, Finance or Statistics; 1-3 months; Rs 10,000/month; max 7 interns at a time; apply by email to admin1-oea@gov.in.",
-  "link": "https://eaindustry.nic.in/recruitment/Guidelines_OEA_DPIIT_Internship_Scheme.pdf"
+  "link": "https://apps.dpiit.gov.in/internship/",
+  "eligibility": "DPIIT's Office of Economic Adviser (OEA) route: UG/PG/research students in Management, Law, Economics, Finance or Statistics at recognised institutions in India or abroad (other fields case by case). Main DPIIT scheme: UG/PG/research students.",
+  "window": "Main DPIIT portal says 'Application Form has been closed, Reopening March 01, 2027'. The OEA internship is open all year (1, 2 or 3 months; max 7 interns at a time).",
+  "deadline": "Main portal reopens 1 Mar 2027; OEA route year-round",
+  "duration": "1-3 months, on-site in New Delhi",
+  "stipend": "Rs 10,000/month (OEA guidelines; paid after completion)",
+  "verified": "Y",
+  "source": "https://eaindustry.nic.in/recruitment/Guidelines_OEA_DPIIT_Internship_Scheme.pdf"
  },
  "IIT Gandhinagar | Summer Research Internship Programme (SRIP)": {
   "bsc_note": "Open to undergraduates; choose an IITGN faculty project in economics, data or social science.",
@@ -183,7 +208,15 @@
   "eligibility": "Minimum qualifications are set per job description. Internships are filled through a technical assessment followed by a hiring-manager discussion. The careers page (3 Dec 2026) mostly lists experienced roles in Hyderabad/Bangalore/Chennai/Noida/Mumbai, with no internship posting and no Pune location.",
   "stipend": "Not stated officially (aggregators report ~Rs 17-45K/month)",
   "how": "Apply via gramener.com/careers. For campus hiring and internships, write to hr@gramener.com; general CVs go to careers@gramener.com (you can reapply after 6 months).",
-  "source": "https://gramener.com/careers/"
+  "source": "https://gramener.com/careers/",
+  "verified": "Y",
+  "location": [
+   "Bengaluru",
+   "Hyderabad",
+   "Chennai",
+   "Delhi NCR",
+   "Mumbai"
+  ]
  },
  "NITI Aayog | Internship Scheme": {
   "link": "https://workforindia.niti.gov.in/intern/",
@@ -196,5 +229,302 @@
    "Final"
   ],
   "bsc_note": "Open once you have completed 2nd year (4th semester) and scored 85%+ in Class 12; final-years can apply within 6 months of results."
+ },
+ "Ministry of Finance – DEA | DEA Internship Scheme": {
+  "status": "Unknown",
+  "window": "No internship notice on dea.gov.in (Careers > Vacancies showed 'No Data Available' on 3 Dec 2026); earlier cycles were rolling",
+  "how": "Watch dea.gov.in/offerings-vacancies for a new internship notice; earlier cycles used an online portal or internship.dea@gov.in"
+ },
+ "PRS Legislative Research | LAMP Fellowship": {
+  "eligibility": "Indian citizens born on or after 1 June 2001 (2027-28 batch) with a Bachelor's degree in any discipline, or who will have finished their Bachelor's exams before the Fellowship begins",
+  "window": "2027-28 applications open 29 Nov – 19 Dec 2026 (11:59 pm IST)",
+  "deadline": "2026-12-19",
+  "duration": "From mid-June 2027 (1-month training) to the end of the Budget session 2028",
+  "stipend": "Rs 23,000/month",
+  "how": "Online application, then a 2-hour online evaluation for shortlisted applicants, then interview",
+  "status": "Open",
+  "verified": "Y",
+  "source": "https://prsindia.org/lamp/faq",
+  "bsc_note": "Final-years can apply if B.Sc. exams finish before mid-June 2027 (born on/after 1 June 2001)."
+ },
+ "ICRIER | Research Assistant / Associate roles": {
+  "window": "RA roles posted ad hoc – on 3 Dec 2026 only a Senior Fellow (10 yrs) role and an internship Google Form were listed",
+  "how": "Jobs: per posting on icrier.org/work-with-us; internships: Google Form on the same page (no deadline listed)"
+ },
+ "LEAD at Krea (IFMR LEAD) | Internships and RA roles": {
+  "link": "https://ifmrlead.org/work-with-us/",
+  "source": "https://ifmrlead.org/career/research-associate-economics-dp-wee-project/",
+  "eligibility": "Research Associate (Economics), DP-WEE: Master's in Economics required, outstanding Bachelor's considered; Stata, LaTeX, Python a plus. No internship call on the Work with Us page (3 Dec 2026)",
+  "window": "RA (Economics) open till filled (New Delhi); no internship call posted as of 3 Dec 2026",
+  "deadline": "Rolling",
+  "duration": "Contract (RA)",
+  "stipend": "Salary per qualifications and experience",
+  "how": "Apply through the form linked in each posting on ifmrlead.org/work-with-us/",
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Current RA post considers outstanding Bachelor's graduates; no internship call posted as of Dec 2026.",
+  "verified": "Y"
+ },
+ "Observer Research Foundation | Internships and Junior Fellow roles": {
+  "link": "https://www.orfonline.org/intern-with-us",
+  "source": "https://www.orfonline.org/intern-with-us",
+  "eligibility": "Young scholars and students from diverse backgrounds (page does not restrict to UG or PG)",
+  "window": "Rolling; apply at least 30 days before intended start",
+  "duration": "Minimum 3 months, full-time, in person",
+  "stipend": "Not stated",
+  "how": "Email CV, letter of intent (start date, three programmes of interest, preferred office) and an ~800-word writing sample to the address on the page",
+  "location": [
+   "Delhi NCR",
+   "Mumbai",
+   "Other India"
+  ],
+  "bsc_note": "Students can intern, but the 3-month full-time minimum must fit the summer break; Junior Fellow roles are not on this page.",
+  "verified": "Y"
+ },
+ "CMIE | Analyst / economist roles": {
+  "status": "Unknown",
+  "how": "cmie.com has no careers page (3 Dec 2026); roles appear on job boards with email applications – confirm with CMIE before applying"
+ },
+ "ISB (Hyderabad / Mohali) | Research Associate roles": {
+  "link": "https://www.isb.edu/work-at-isb/academic-openings",
+  "source": "https://www.isb.edu/work-at-isb/academic-openings",
+  "eligibility": "Varies by professor: most RA posts want a Master's in Economics or a related quantitative field; several accept a 4-year Bachelor's with a high CGPA",
+  "window": "About 12 RA openings listed on ISB Academic Openings (3 Dec 2026), no dates shown",
+  "how": "Apply per posting (online form or email to the careers_ra address given)",
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Some posts accept a 4-year Bachelor's with high CGPA – check each.",
+  "verified": "Y"
+ },
+ "Pratham / ASER Centre | Internships and Data Associate roles": {
+  "link": "https://asercentre.org/get-involved/",
+  "source": "https://asercentre.org/get-involved/",
+  "eligibility": "Undergraduate and graduate students as short-term interns; current job: Research Associate (Mathematics), Assessment Unit",
+  "duration": "Short-term (length not stated)",
+  "stipend": "Not stated",
+  "how": "Email contact@asercentre.org",
+  "bsc_note": "UG students welcome as short-term interns.",
+  "verified": "Y"
+ },
+ "ADB | ADB Internship Program": {
+  "eligibility": "Nationals of ADB member countries enrolled in a Master's/PhD for the whole internship, in a field related to ADB's work; 2–3 years' experience preferred (not required); undergraduates not eligible",
+  "window": "One intake a year: 2026 cycle closed 16 Mar 2026 (selection Mar–Apr, June start); 2027 call not yet posted",
+  "deadline": "Expected ~Mar 2027 (2026 cycle closed 16 Mar)",
+  "stipend": "Stipend; interns pay accommodation, food, local transport and part of airfare",
+  "status": "Upcoming",
+  "location": [
+   "Abroad"
+  ],
+  "fit": "Medium – Manila-based; competitive, experience preferred",
+  "verified": "Y"
+ },
+ "JPMorganChase | India analyst and intern programmes (Quant Research, Markets, Corporate Analyst)": {
+  "link": "https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates",
+  "eligibility": "Global page: summer internships for undergraduates in their next-to-last year plus postgraduate/PhD internships; full-time programmes for UG, PG, PhD and MBA. India-specific postings not shown"
+ },
+ "BNY | Internship and graduate roles (Pune/Chennai)": {
+  "eligibility": "Internship: current undergraduates graduating Dec 2027–May 2028. Analyst Program: undergraduates graduating Dec 2026–May 2027, no visa sponsorship. Master's students not mentioned; India locations not stated on the global pages",
+  "window": "Internship applications opened 24 Aug 2026; Analyst Program opened 16 Sep 2026; no closing date listed",
+  "duration": "Internship 10 weeks; Analyst Program 24 months",
+  "how": "BNY careers portal – search 2027 internship / analyst roles in India",
+  "status": "Open",
+  "msc": false,
+  "bsc_note": "Internship: graduating Dec 2027–May 2028 (current 3rd-years); Analyst Program: graduating by May 2027 (final-years).",
+  "verified": "Y"
+ },
+ "Analytics firms | Tiger Analytics, LatentView, Mu Sigma, Tredence, EXL, Genpact": {
+  "eligibility": "Fresh graduates where posted; Tiger Analytics' India openings (3 Dec 2026) had no campus or intern roles and mostly needed 1+ years – check each firm",
+  "link": "https://www.tigeranalytics.com/about-us/current-openings/"
+ },
+ "NielsenIQ / Kantar / Ipsos | Analyst / research executive roles": {
+  "how": "NIQ: Early Careers / NIQ University pages and the 'All jobs in India' search (filter Internship); Kantar/Ipsos: their careers portals"
+ },
+ "Competition Commission of India | CCI Internship Programme": {
+  "eligibility": "Official CCI guidelines (rev. March 2020, linked from cci.gov.in/internship): Indian nationals; students of recognised institutions with exposure to competition law; students with a placement in hand are not eligible. Economics track: MA/M.Sc. (Economics), 4th/final-year students of a 5-year integrated Economics programme, or MBA. Institutional recommendation required.",
+  "window": "Monthly batches (up to 15 interns a month) starting on the 1st working day; application must reach CCI by the 1st of the preceding month",
+  "duration": "1 month (2-3 calendar months possible with institutional recommendation)",
+  "stipend": "Rs 15,000 per month honorarium (official guidelines)",
+  "how": "Online form at cci.gov.in/internship/form with a ~200-word Statement of Purpose and recommendation from the institution; final presentation needed for certificate and stipend",
+  "verified": "Y",
+  "source": "https://www.cci.gov.in/images/content/en/guidelines-and-application-form1719489681.pdf"
+ },
+ "NIPFP | Project internships and RA roles": {
+  "link": "https://www.nipfp.org.in/careers-index-page/",
+  "source": "https://nipfp.org.in/media/documents/Call_for_Applications_Research_Fellow_260819_172302.pdf",
+  "eligibility": "No internship programme is listed on NIPFP's careers page (3 Dec 2026). Hiring is project Research Fellow posts; latest call (cigarette tax design project) needs an M.Sc./M.A. in Economics or closely related discipline; Stata and large-dataset (NSS/ASI/PLFS) skills desirable.",
+  "window": "Project-specific Research Fellow calls posted ad hoc on the careers page; latest call closed 31 Aug 2026",
+  "duration": "Typically 6 months, extendable",
+  "stipend": "Rs 40,000-60,000/month (latest Research Fellow call)",
+  "how": "Email CV and statement of research experience to the address in each call",
+  "status": "Rolling",
+  "verified": "Y"
+ },
+ "IPA India | Research Associate roles": {
+  "link": "https://poverty-action.org/current-opportunities",
+  "window": "IPA's global Current Opportunities page listed no India positions on 3 Dec 2026",
+  "status": "Unknown"
+ },
+ "Takshashila Institution | Research internships and analyst roles": {
+  "eligibility": "No internship programme listed on the careers page (3 Dec 2026). Open Research Analyst roles (Bengaluru, full-time): AMTOS needs a bachelor's or higher (technology/strategic-studies background preferred, not required); Geospatial role needs a geography/geospatial/environmental/urban-planning degree and prior experience preferred.",
+  "window": "Rolling review for listed roles",
+  "stipend": "Not stated",
+  "how": "Online form on each role page with CV, cover letter and writing samples",
+  "fit": "Medium – current roles are defence/technology/geospatial policy, not economics; worth checking for new openings",
+  "location": [
+   "Bengaluru"
+  ],
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Current analyst roles take bachelor's graduates; no internships currently listed.",
+  "verified": "Y",
+  "source": "https://takshashila.org.in/pages/careers"
+ },
+ "TERI | Internships and Project Associate roles": {
+  "link": "https://www.teriin.org/careers/internship",
+  "eligibility": "Internships open to students from universities, schools and colleges worldwide (no degree level stated). TERI research posts need a postgraduate or PhD degree.",
+  "stipend": "Not stated on TERI's internship page",
+  "how": "Email CV to internship@teri.res.in with proposed start/end dates, reason for applying and preferred work area",
+  "duration": "Applicant proposes dates; work assigned per ongoing projects",
+  "verified": "Y",
+  "source": "https://www.teriin.org/careers/internship"
+ },
+ "IIM Ahmedabad / IIM Bangalore | Faculty-project RA / Academic Associate": {
+  "link": "https://www.iima.ac.in/the-institute/administration/work-with-us/research-assistant",
+  "eligibility": "IIMA RA posts: graduate, postgraduate or PhD with strong research interest and analytical/writing skills; each centre or faculty ad sets specific requirements (several 2026 ads at data science/AI, finance and economics centres). IIMB not checked.",
+  "window": "Rolling: faculty/centre ads posted on IIMA Work with Us page (e.g. Nov 2026 RA ad, closes 15 Dec 2026)",
+  "stipend": "As per IIMA guidelines, based on qualification and experience",
+  "duration": "Fixed-term, typically 12 months extendable",
+  "status": "Rolling",
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "IIMA RA posts accept graduates; check each ad's discipline requirement.",
+  "verified": "Y",
+  "source": "https://www.iima.ac.in/the-institute/administration/work-with-us"
+ },
+ "Dalberg | Associate / Consultant hiring": {
+  "eligibility": "No formal criteria stated. Dalberg Advisors recruits undergraduate-level analysts, first-year graduate-level (e.g. MBA/MPA) consultants, and undergraduate and graduate interns; analytical coursework and strong academics valued.",
+  "window": "Annual: undergraduate analyst recruiting starts in August for a next-year start; graduate-level consultant and graduate intern recruiting starts in December; undergraduate intern timing varies by region",
+  "how": "Apply to listed roles on Dalberg's openings page or LinkedIn; general applications go to a database only",
+  "status": "Unknown",
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Hires undergraduate analysts (recruiting from August) and undergraduate interns where offered by the region; very competitive.",
+  "verified": "Y",
+  "source": "https://dalberg.com/join-our-team/faqs/"
+ },
+ "Deutsche Bank (Pune) | Analyst / intern roles (data, credit risk)": {
+  "link": "https://careers.db.com/students-graduates/",
+  "eligibility": "Global student programmes, any discipline. Graduate Programme: complete studies between 1 Jan 2026 and 31 Jul 2027, start full-time July 2027, at most 12 months full-time experience. Internship: must be in penultimate year of study. India/Pune listings not confirmed (programme search loads dynamically).",
+  "window": "No dates on the page; check the programme search",
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internship for penultimate-year (3rd-year) students; Graduate Programme for those finishing by July 2027.",
+  "verified": "Y",
+  "source": "https://careers.db.com/students-graduates/"
+ },
+ "Ministry of Statistics (MoSPI) | National Internship in Official Statistics (NIOS)": {
+  "eligibility": "Students/recent graduates with at least one Statistics or Maths paper: (a) UG students who have completed/appeared in 2nd-year (4th-semester) exams and scored 75%+ in Class 12; (b) PG students with a Stats/Maths paper (or research in Stats/Economics/Demography etc.) and 70%+ in graduation; (c) graduates/PGs of the last 2 years with 70%+. Current students may take only 2-3 month slots.",
+  "window": "2026-27 Phase I notice issued 20 Feb 2026, applications closed 20 Mar 2026; internships ran Mar-Sep 2026. Next Phase I notice expected ~Feb 2027 (not yet announced).",
+  "deadline": "Watch mospi.gov.in / internship.mospi.gov.in (~Feb-Mar 2027 expected)",
+  "stipend": "Rs 10,000/month (paid monthly on progress report); +Rs 500/day field visits (max 10 days) at NSO regional offices; no TA/DA",
+  "status": "Closed-next cycle",
+  "verified": "Y",
+  "source": "https://www.mospi.gov.in/uploads/announcements/announcements_1771577018780_832947a8-5a35-4147-9fea-8e181ce13fd0_Phase_I_of_National_Internship_in_Official_Statistics_(NIOS)_2026-27_of_MoSPI.pdf",
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "UG students who have finished 2nd year (4th semester) with a Stats/Maths paper and 75%+ in Class 12 can apply, so 3rd- and 4th-years qualify (2-3 month slots). Current 2nd-years are not yet eligible in Feb 2027.",
+  "how": "Apply online at internship.mospi.gov.in; choose Group A (Delhi offices) or Group B (rest of India), not both"
+ },
+ "Govt of Haryana / Ashoka Univ | CM Good Governance Associates": {
+  "eligibility": "Indian citizens; Graduate/PG degree or PG diploma in any discipline completed by 30 June of the application year; 60%+ throughout (incl. Class 10 and 12); age 28 or below on 30 June. No work experience required.",
+  "window": "Annual: applications ~Aug, selection Sep-Oct, programme starts Dec. 2026 recruitment is already at the selection stage.",
+  "deadline": "Next applications ~Aug 2027",
+  "status": "Closed-next cycle",
+  "verified": "Y",
+  "source": "https://cmgga.in/join-us",
+  "bsc_note": "Degree must be completed by 30 June of the application year, so 2027 graduates (60%+ throughout, age 28 or below) can apply in Aug 2027."
+ },
+ "World Bank | Summer Internship Program": {
+  "eligibility": "Final-year undergraduates, or students currently pursuing a Master's or PhD; fluent English; 0-6 years of experience; citizen of a WBG member country",
+  "window": "Spring/Summer cycle: applications Jan-Feb, assessments Feb, interviews Mar, selection Apr. (Winter/Fall cycle: applications Jul-Aug.)",
+  "deadline": "Applications Jan-Feb 2027 (exact dates not yet posted)",
+  "stipend": "Paid – competitive hourly salary (amount not stated)",
+  "verified": "Y",
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "The World Bank now lists 'Undergraduate: Final year student' as eligible, so 4th-years can apply in Jan-Feb 2027."
+ },
+ "Mastercard / Visa (Bengaluru) | Data science / analytics interns": {
+  "link": "https://careers.mastercard.com/us/en/early-careers/internships",
+  "eligibility": "Mastercard 2027 internships (India is a listed location; Data Science & Analytics is a category): currently enrolled in a Bachelor's or Master's and expecting to finish studies the following year. Visa not checked.",
+  "window": "Mastercard: rolling; interviews usually start ~6 weeks after a posting opens",
+  "stipend": "Paid (Mastercard: 'competitive salary'; amount not stated)",
+  "status": "Rolling",
+  "source": "https://careers.mastercard.com/us/en/early-careers/internships",
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Mastercard interns must expect to graduate the following year, so 3rd-years (graduating 2028) fit. Final-years should look at Mastercard's Launch graduate programme instead."
+ },
+ "NCAER | Summer internship and RA roles": {
+  "link": "https://ncaer.org/careers/",
+  "source": "https://ncaer.org/careers/",
+  "verified": "Y",
+  "status": "Rolling",
+  "for": "Final-yr job / fellowship",
+  "eligibility": "Research Analyst/Associate: at least a Master's in Economics, Statistics or Social Sciences. Hiring is ongoing. No internship scheme is listed on the careers page.",
+  "how": "Email CV, 3 references and a cover letter naming your research area and the position to hr@ncaer.org.",
+  "bsc_years": [],
+  "bsc_note": "Research roles need a Master's; no undergraduate internship is listed."
+ },
+ "UNDP India | Internships": {
+  "verified": "Y",
+  "source": "https://www.undp.org/india/careers",
+  "duration": "6 weeks to 6 months",
+  "how": "Apply via the internships section of UNDP India's careers page; put your area of interest in the subject line. Only shortlisted candidates are contacted."
+ },
+ "Inclusion Economics India (Yale) / J-PAL SA | Women in Leadership in Economics internship": {
+  "link": "https://www.povertyactionlab.org/careers",
+  "source": "https://www.povertyactionlab.org/careers",
+  "status": "Closed-next cycle",
+  "window": "Last round started 1 Apr 2026 (3–4 months, New Delhi); that posting has expired. Watch J-PAL's careers page for the next round.",
+  "deadline": "Next round not yet announced"
+ },
+ "Indian Statistical Institute | Project-linked summer work / project JRF": {
+  "_remove": true,
+  "_reason": "No internship open to outside students; ISI internships are placements for its own students (checked 3 Dec 2026)"
+ },
+ "Reserve Bank of India | Summer Placement Programme 2027": {
+  "verified": "Y",
+  "source": "https://opportunities.rbi.org.in/scripts/summer.aspx",
+  "status": "Open",
+  "deadline": "2026-12-15",
+  "eligibility": "Indian students in their penultimate year of a postgraduate or integrated 5-year course in Economics, Econometrics, Statistics, Finance, Banking, Commerce, Management or Law, at an institution in India.",
+  "stipend": "Rs 25,000/month (from April 2027)",
+  "duration": "Up to 3 months, between April and July",
+  "how": "Online form on RBI Opportunities, 15 Oct – 15 Dec. Pick the RBI office for your college's state (Maharashtra: Central Office, Mumbai). Up to 200 students selected; interviews in Jan–Feb.",
+  "bsc_years": [],
+  "bsc_note": "Not open to B.Sc. students: only postgraduate or integrated 5-year courses."
+ },
+ "IFPRI South Asia (New Delhi) | Research Analyst / intern roles": {
+  "verified": "Y",
+  "status": "Unknown",
+  "link": "https://phf.tbe.taleo.net/phf04/ats/careers/v2/searchResults?org=IFPRI&cws=43",
+  "source": "https://www.ifpri.org/landing/work-with-us/",
+  "window": "No India research or intern openings on 3 Dec 2026; set a job alert on IFPRI's portal."
+ },
+ "J-PAL South Asia | Research Associate Recruitment Drive 2026–27": {
+  "eligibility": "Bachelor's or Master's in economics, statistics or a related field; strong R/Stata/Python. Some posts ask for a year of research experience (university research counts)."
  }
 }
