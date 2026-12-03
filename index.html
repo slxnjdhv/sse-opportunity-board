@@ -105,7 +105,7 @@ dd a{color:var(--accent);overflow-wrap:anywhere}
     <div class="filters">
       <div class="f" style="flex:2 1 220px"><label for="q">Search</label><input type="search" id="q" placeholder="Organisation, programme, keyword"></div>
       <div class="f"><label for="cat">Category</label><select id="cat"></select></div>
-      <div class="f"><label for="who">For</label><select id="who"><option value="">Everyone</option><option value="1st">1st-year summer intern</option><option value="Final">Final-year job / fellowship</option></select></div>
+      <div class="f"><label for="who">For</label><select id="who"><option value="">Everyone</option><option value="1st">1st-year summer intern</option><option value="Final">Final-year job / fellowship</option><option value="Alumni">Alumni (1+ yr experience)</option></select></div>
       <div class="f"><label for="st">Status</label><select id="st"></select></div>
       <div class="f"><label for="fit">Fit</label><select id="fit"><option value="">Any</option><option value="High">High</option><option value="Med">Medium</option><option value="Low">Low</option></select></div>
       <div class="f"><label for="sort">Sort</label><select id="sort"><option value="due">Deadline first</option><option value="fit">Best fit first</option><option value="org">Organisation A–Z</option></select></div>
@@ -144,6 +144,7 @@ function matches(r){
   const w=$("#who").value;
   if(w==="1st"&&!/1st|both/i.test(r.for))return false;
   if(w==="Final"&&!/final|both/i.test(r.for))return false;
+  if(w==="Alumni"&&!/alumni/i.test(r.for))return false;
   if($("#st").value&&effStatus(r)!==$("#st").value)return false;
   if($("#fit").value&&fitKey(r.fit)!==$("#fit").value)return false;
   if(activeStat==="soon"){const n=days(r);if(n===null||n<0||n>30)return false}
