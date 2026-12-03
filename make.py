@@ -110,6 +110,10 @@ for it in items:
     b=B.get(it["org"]+" | "+it["programme"])
     if b and "bsc_years" not in it: it.update(b)
     it.setdefault("bsc_years",[]);it.setdefault("bsc_note","")
+O=_load("overrides.json",{})   # checked corrections; {"_remove":true} drops a listing
+items=[it for it in items if not O.get(it["org"]+" | "+it["programme"],{}).get("_remove")]
+for it in items:
+    it.update({k:v for k,v in O.get(it["org"]+" | "+it["programme"],{}).items() if not k.startswith("_")})
 meta={"updated":"2026-12-03","launch":"2026-12-02","note":"Compiled 2 December 2026 from official pages where they could be reached, otherwise from secondary sources. Rows marked “Check official site” were not confirmed on the organisation's own page – confirm dates, eligibility and stipend there before telling students. Rolling and corporate roles open and close without notice."}
 json.dump({"meta":meta,"items":items},open(sys.argv[1],"w",encoding="utf-8"),ensure_ascii=False,indent=0)
 print(len(items),"rows")
