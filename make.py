@@ -97,9 +97,19 @@ for it in items:
     it.update(X.get(it["org"]+" | "+it["programme"],{}))
     it.setdefault("added","2026-12-02")
 seen={(i["org"],i["programme"]) for i in items}
+for it in items: it.setdefault("msc",True)
 for it in _load("new_rows.json",[]):   # rows added after launch
     if (it["org"],it["programme"]) not in seen:
         it.setdefault("added","2026-12-03");items.append(it);seen.add((it["org"],it["programme"]))
+for it in _load("ug_rows.json",[]):   # undergraduate-focused rows (B.Sc. Economics AI track)
+    if (it["org"],it["programme"]) not in seen:
+        it.setdefault("added","2026-12-03");items.append(it);seen.add((it["org"],it["programme"]))
+B=_load("bsc.json",{})   # which B.Sc. years can apply to the other rows
+for it in items:
+    it.setdefault("msc",True)
+    b=B.get(it["org"]+" | "+it["programme"])
+    if b and "bsc_years" not in it: it.update(b)
+    it.setdefault("bsc_years",[]);it.setdefault("bsc_note","")
 meta={"updated":"2026-12-03","launch":"2026-12-02","note":"Compiled 2 December 2026 from official pages where they could be reached, otherwise from secondary sources. Rows marked “Check official site” were not confirmed on the organisation's own page – confirm dates, eligibility and stipend there before telling students. Rolling and corporate roles open and close without notice."}
 json.dump({"meta":meta,"items":items},open(sys.argv[1],"w",encoding="utf-8"),ensure_ascii=False,indent=0)
 print(len(items),"rows")

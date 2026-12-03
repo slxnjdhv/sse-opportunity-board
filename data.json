@@ -33,7 +33,10 @@
 "Other India"
 ],
 "prep": "SOP on a macro or banking topic; revise monetary policy basics, inflation targeting and recent RBI bulletins and Monetary Policy Reports for the interview.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "PG only (penultimate-year Master's) – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -61,7 +64,13 @@
 "Delhi NCR"
 ],
 "prep": "Get the college NOC early and pick a vertical that matches your skills; write a short proposal and read recent NITI reports in that vertical.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Enrolled UG students can apply once eligible by semester rule (check current notice); 70% marks and college NOC needed."
 },
 {
 "category": "Government & regulators",
@@ -89,7 +98,10 @@
 "Delhi NCR"
 ],
 "prep": "Build a year of relevant work experience first; then prepare a CV showing data-led policy work and read NITI's recent indices and strategy papers.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Needs a Master's and usually 1+ year experience – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -118,7 +130,10 @@
 "Other India"
 ],
 "prep": "Revise sampling, index numbers and national accounts; know NSS/PLFS/HCES survey design and current MoSPI releases.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "PG students/graduates in Stats/Econ only – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -146,7 +161,10 @@
 "Delhi NCR"
 ],
 "prep": "Write a short note on a fiscal or macro issue; read the latest Economic Survey and Union Budget highlights before applying.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "PG/PhD only – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -173,7 +191,12 @@
 "Delhi NCR"
 ],
 "prep": "Revise CPSE finance basics, valuation and markets; read DIPAM's recent disinvestment and asset-monetisation updates and write a crisp statement of interest.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Final-year students and graduates eligible, so 4th-years can apply."
 },
 {
 "category": "Government & regulators",
@@ -203,7 +226,10 @@
 "Mumbai"
 ],
 "prep": "Prepare a short study proposal on a rural finance or agriculture theme; revise NABARD's role, RIDF and recent NAFIS findings for the interview.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "PG only – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -230,7 +256,13 @@
 "Other India"
 ],
 "prep": "Show a Python/NLP project on financial text (e.g. classifying regulations or filings); read up on IFSCA's role at GIFT City.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Pre-final/final-year or recent Bachelor's/PG students in DS/AI-ML-type fields; 3rd-years only among non-final years, and the AI/data track must be shown clearly."
 },
 {
 "category": "Government & regulators",
@@ -258,7 +290,10 @@
 "Delhi NCR"
 ],
 "prep": "Revise industrial organisation basics (market power, HHI, mergers); read two recent CCI orders or market studies.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Economics track needs MA/M.Sc. (or 4th/5th year of an integrated 5-year degree) – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -286,7 +321,10 @@
 "Mumbai"
 ],
 "prep": "Prepare a CV that highlights Python/SQL and finance projects; revise securities market basics and SEBI's recent consultation papers.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Mostly PG (and law) students – B.Sc. rarely eligible; check each notice."
 },
 {
 "category": "Government & regulators",
@@ -314,7 +352,10 @@
 "Mumbai"
 ],
 "prep": "Get a year of research or analyst experience first; keep a writing sample on a capital-markets topic and revise SEBI's working papers.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Needs PG plus 1 year experience – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -341,7 +382,12 @@
 "Hyderabad"
 ],
 "prep": "Revise insurance basics (life/non-life, penetration, solvency); read the latest IRDAI Annual Report.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Pre-final-year students (3rd-years only) in past notices."
 },
 {
 "category": "Government & regulators",
@@ -369,7 +415,13 @@
 "Delhi NCR"
 ],
 "prep": "Highlight a tech or data project on your CV and choose a MeitY division that matches it; know key Digital India programmes.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Enrolled UG students with ~60% can apply; tech-leaning, check if B.Sc. Economics is in the listed degrees."
 },
 {
 "category": "Government & regulators",
@@ -396,7 +448,12 @@
 "Delhi NCR"
 ],
 "prep": "Practise short policy write-ups and data-backed briefs; read several PRS bill summaries and Vital Stats notes.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Graduates up to ~25 eligible – a good fit for final-years."
 },
 {
 "category": "Government & regulators",
@@ -426,7 +483,10 @@
 "Other India"
 ],
 "prep": "Gain about a year of work experience first; prepare for an essay and written test on Maharashtra governance and a panel interview.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Needs a degree plus about 1 year experience – revisit after a year of work."
 },
 {
 "category": "Government & regulators",
@@ -455,7 +515,12 @@
 "Delhi NCR"
 ],
 "prep": "Prepare for an essay and case interview on district governance; read about Haryana's flagship schemes.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Young graduates eligible; final-years can apply for the next cohort."
 },
 {
 "category": "Think tanks & research",
@@ -483,7 +548,10 @@
 "Delhi NCR"
 ],
 "prep": "Send a CV with a short writing sample; read ICRIER's recent papers on trade, digital or macro and state which project you fit.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "For current or recent PG students – not open to B.Sc."
 },
 {
 "category": "Think tanks & research",
@@ -512,7 +580,10 @@
 "Delhi NCR"
 ],
 "prep": "Expect a data task in Stata/R and a writing sample; read two recent ICRIER working papers in your area of interest.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Needs a Master's in Economics – not open to B.Sc."
 },
 {
 "category": "Think tanks & research",
@@ -540,7 +611,13 @@
 "Delhi NCR"
 ],
 "prep": "Data task in Stata on survey data (IHDS-style) plus a writing sample; read NCAER's recent work on household surveys and growth.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships sometimes take UG economics students; RA roles usually need a Master's."
 },
 {
 "category": "Think tanks & research",
@@ -568,7 +645,10 @@
 "Delhi NCR"
 ],
 "prep": "Revise public finance basics (tax, fiscal deficit, federal transfers); prepare a writing sample on a fiscal topic.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Mostly PG students – B.Sc. rarely eligible."
 },
 {
 "category": "Think tanks & research",
@@ -597,7 +677,13 @@
 "Remote"
 ],
 "prep": "Prepare a strong writing sample (CSEP asks for one) and expect a data task; read CSEP's recent work on fiscal, energy or trade.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships take UG students; some Research Analyst roles accept a Bachelor's with a strong writing sample."
 },
 {
 "category": "Think tanks & research",
@@ -625,7 +711,13 @@
 "Delhi NCR"
 ],
 "prep": "Prepare a writing sample on a governance or urban topic and pick the CPR programme that fits it.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Many programme internships accept UG students; RA roles may take strong graduates."
 },
 {
 "category": "Think tanks & research",
@@ -656,7 +748,12 @@
 "Other India"
 ],
 "prep": "Practise a Stata/R data-cleaning task and a written test on RCT basics; read J-PAL's recent South Asia studies.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Bachelor's graduates accepted; strong Stata/R/Python needed."
 },
 {
 "category": "Think tanks & research",
@@ -685,7 +782,12 @@
 "Other India"
 ],
 "prep": "Prepare a statement on your interest in economics research and a writing sample; read Inclusion Economics' work on women's agency.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "For women economics students; check the current year's level rules (3rd-years best placed)."
 },
 {
 "category": "Think tanks & research",
@@ -715,7 +817,13 @@
 "Other India"
 ],
 "prep": "Expect a Stata/R data task; read LEAD's recent work on financial inclusion or MSMEs and be ready for field travel.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "UG students can intern; Bachelor's graduates are hired as RAs."
 },
 {
 "category": "Think tanks & research",
@@ -745,7 +853,12 @@
 "Other India"
 ],
 "prep": "Practise survey data cleaning in Stata and SurveyCTO basics; read IPA India's current studies.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Bachelor's graduates accepted; strong Stata/R needed."
 },
 {
 "category": "Think tanks & research",
@@ -775,7 +888,12 @@
 "Other India"
 ],
 "prep": "Expect a timed data and case exercise in R/Stata/Python; read IDinsight's evaluation and data-science case studies.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Some data/associate roles accept strong Bachelor's graduates; very competitive."
 },
 {
 "category": "Think tanks & research",
@@ -803,7 +921,13 @@
 "Mumbai"
 ],
 "prep": "Prepare a short op-ed style writing sample; read recent ORF pieces from the economy or tech programme you want to join.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "UG students can intern; Junior Fellow roles take fresh graduates."
 },
 {
 "category": "Think tanks & research",
@@ -831,7 +955,10 @@
 "Mumbai"
 ],
 "prep": "Revise time-series econometrics and macro or energy economics; email the faculty member running the project with a tailored CV.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Needs a Master's in Economics – not open to B.Sc."
 },
 {
 "category": "Think tanks & research",
@@ -859,7 +986,10 @@
 "Pune"
 ],
 "prep": "Email the faculty member or project lead directly with a CV and a short data project; revise basic survey methods.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Mostly PG Economics – ask faculty directly about project internships."
 },
 {
 "category": "Think tanks & research",
@@ -890,7 +1020,10 @@
 "Chennai"
 ],
 "prep": "Revise probability and statistical inference thoroughly; approach the faculty member with a focused project idea.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Project JRF posts need a Master's; summer work is by faculty invitation only."
 },
 {
 "category": "Think tanks & research",
@@ -919,7 +1052,10 @@
 "Mumbai"
 ],
 "prep": "Practise working with large panel data (CPHS) in Python/SQL; read CMIE's Economic Outlook commentary.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Wants PG Econ/Stats – not open to B.Sc."
 },
 {
 "category": "Think tanks & research",
@@ -947,7 +1083,13 @@
 "Chennai"
 ],
 "prep": "Prepare a writing sample on household finance or consumer protection; read Dvara Research's recent reports.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships open to UG students in some calls; RA roles occasionally accept strong graduates."
 },
 {
 "category": "Think tanks & research",
@@ -975,7 +1117,13 @@
 "Remote"
 ],
 "prep": "Prepare a short policy brief as a writing sample; read Takshashila's recent discussion documents.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "UG students can intern; analyst roles take fresh graduates."
 },
 {
 "category": "Think tanks & research",
@@ -1004,7 +1152,12 @@
 "Delhi NCR"
 ],
 "prep": "Show a data-modelling project in Python/R; read CEEW's recent work on energy transition or climate finance.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Some internships accept UG students; Research Analyst roles usually need a Master's."
 },
 {
 "category": "Think tanks & research",
@@ -1035,7 +1188,12 @@
 "Mumbai"
 ],
 "prep": "Prepare a data project on climate, energy or urban issues; read WRI India's recent publications.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Internships sometimes accept UG students; Associate roles usually need a Master's."
 },
 {
 "category": "Think tanks & research",
@@ -1065,7 +1223,12 @@
 "Other India"
 ],
 "prep": "Show interest in energy or environment with a short project; read TERI's recent reports in your chosen area.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Internships accept UG students; Project Associate roles mostly want PG."
 },
 {
 "category": "Think tanks & research",
@@ -1093,7 +1256,12 @@
 "Other India"
 ],
 "prep": "Prepare for an essay and interview on education and development; be ready to work in rural districts.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Fellowship open to fresh graduates – final-years can apply."
 },
 {
 "category": "Think tanks & research",
@@ -1123,7 +1291,10 @@
 "Other India"
 ],
 "prep": "Expect a data task in Stata/R/Python and a writing sample; read recent papers of the faculty you would assist.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Most postings need a Master's; a few accept outstanding Bachelor's – check each."
 },
 {
 "category": "Think tanks & research",
@@ -1153,7 +1324,10 @@
 "Bengaluru"
 ],
 "prep": "Prepare a research-oriented CV and a writing sample; read the hiring faculty member's papers and expect a technical test.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Most RA/Academic Associate posts want a Master's; a few accept strong Bachelor's – check each."
 },
 {
 "category": "Think tanks & research",
@@ -1182,7 +1356,13 @@
 "Delhi NCR"
 ],
 "prep": "Show a data project using Indian public data in Python/R; read CEDA's data stories and Isaac Centre's work.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships accept UG students; some RA posts accept strong Bachelor's graduates."
 },
 {
 "category": "Think tanks & research",
@@ -1212,7 +1392,13 @@
 "Other India"
 ],
 "prep": "Revise survey sampling and basic statistics; read the latest ASER report and be ready for field travel.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "UG students can intern; data associate roles take graduates."
 },
 {
 "category": "Think tanks & research",
@@ -1241,7 +1427,12 @@
 "Bengaluru"
 ],
 "prep": "Practise SQL/Excel analysis and psychometrics basics; read EI's student-learning studies.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Graduates with analytics skills eligible."
 },
 {
 "category": "Development & multilateral",
@@ -1271,7 +1462,10 @@
 "Remote"
 ],
 "prep": "Build a strong CV with research and data projects plus a cover letter; network with World Bank staff and apply in the first week of the window.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Master's/PhD students only – not open to B.Sc."
 },
 {
 "category": "Development & multilateral",
@@ -1300,7 +1494,10 @@
 "Remote"
 ],
 "prep": "Prepare a focused statement on an ADB sector or country; read ADB's Asian Development Outlook.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Master's/PhD students only – not open to B.Sc."
 },
 {
 "category": "Development & multilateral",
@@ -1327,7 +1524,12 @@
 "Delhi NCR"
 ],
 "prep": "Prepare a short note on an SDG data topic; read UNDP India's recent reports.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "UN rules allow final-year Bachelor's students or graduates within a year – 4th-years only."
 },
 {
 "category": "Development & multilateral",
@@ -1356,7 +1558,13 @@
 "Other India"
 ],
 "prep": "Show M&E or survey experience; read UNICEF India's work in your chosen sector.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "UNICEF accepts students in the last two years of a Bachelor's (3rd/4th-years) or recent grads."
 },
 {
 "category": "Development & multilateral",
@@ -1384,7 +1592,10 @@
 "Delhi NCR"
 ],
 "prep": "Expect a Stata/R data task on agriculture or nutrition data; read IFPRI South Asia's recent studies.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Usually needs a Master's in Economics – not open to B.Sc."
 },
 {
 "category": "Development & multilateral",
@@ -1412,7 +1623,10 @@
 "Delhi NCR"
 ],
 "prep": "Revise impact-evaluation methods (RCTs, DiD, systematic reviews); read 3ie's recent evidence gap maps.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Usually PG Economics – B.Sc. rarely eligible."
 },
 {
 "category": "Development & multilateral",
@@ -1441,7 +1655,10 @@
 "Other India"
 ],
 "prep": "Practise survey data cleaning and tabulation in Stata/Excel; revise M&E frameworks and sampling.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Usually PG Econ/Stats – B.Sc. rarely eligible."
 },
 {
 "category": "Development & multilateral",
@@ -1469,7 +1686,12 @@
 "Delhi NCR"
 ],
 "prep": "Practise case interviews and Excel modelling; read Dalberg's recent India reports.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Hires strong undergraduates as Associates; very competitive."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1500,7 +1722,12 @@
 "Mumbai"
 ],
 "prep": "Prepare for an online assessment (aptitude, maths, coding) and interviews on markets and your projects; read GS research notes on India.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Penultimate-year students graduating 2028 – 3rd-years only."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1529,7 +1756,12 @@
 "Hyderabad"
 ],
 "prep": "Prepare for an online assessment with coding and maths; target risk or data roles in your application.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "For 2027 graduates – final-years can apply."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1557,7 +1789,12 @@
 "Mumbai"
 ],
 "prep": "Revise markets and finance basics and practise aptitude tests; choose up to three APAC roles carefully.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Penultimate-year students – 3rd-years only; check the graduation-year window per role."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1585,7 +1822,12 @@
 "Pune"
 ],
 "prep": "Practise aptitude and situational judgement tests; revise risk and compliance basics and Barclays' values.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Penultimate-year students of any discipline – 3rd-years only."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1614,7 +1856,12 @@
 "Delhi NCR"
 ],
 "prep": "Revise credit risk, regression and time-series basics; practise Python/SQL and an online assessment.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "For 2027 graduates – final-years can apply."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1643,7 +1890,12 @@
 "Bengaluru"
 ],
 "prep": "Practise aptitude and coding tests; revise markets and risk basics and target risk, finance or research roles.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Penultimate-year students – 3rd-years only."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1673,7 +1925,13 @@
 "Hyderabad"
 ],
 "prep": "Revise probability, statistics and Python for quant tests (HackerRank-style); prepare to explain your projects in depth.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships for penultimate-year (3rd-years); analyst roles for 2027 graduates."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1702,7 +1960,13 @@
 "Mumbai"
 ],
 "prep": "Practise aptitude and Python/SQL tests; revise risk and finance basics.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships for penultimate-year (3rd-years); Graduate Talent Program for final-years."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1732,7 +1996,13 @@
 "Bengaluru"
 ],
 "prep": "Revise credit risk and regression basics; practise Python/SQL analysis.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships for 3rd-years and analyst roles for graduates; check each posting."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1763,7 +2033,13 @@
 "Mumbai"
 ],
 "prep": "Practise aptitude tests; revise banking and risk basics.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships for 3rd-years and graduate roles for final-years; check each posting."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1792,7 +2068,13 @@
 "Chennai"
 ],
 "prep": "Practise aptitude tests and Excel/SQL; revise custody and asset-servicing basics.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships for 3rd-years and graduate roles for final-years; check each posting."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1822,7 +2104,13 @@
 "Chennai"
 ],
 "prep": "Prepare for a test on economics and an industry-research writing task; read CRISIL's recent sector reports.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Graduates and students accepted for many entry-level research roles."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1852,7 +2140,12 @@
 "Other India"
 ],
 "prep": "Show a Python/ML project and prepare for a coding test; read about S&P Global Market Intelligence data products.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Enrolled students; data-science interns usually need strong Python."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1883,7 +2176,13 @@
 "Delhi NCR"
 ],
 "prep": "Revise financial statement analysis and macro basics; prepare a short sector or credit note as a writing sample.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Mix of internships and graduate analyst roles; check each firm's degree rule."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1911,7 +2210,12 @@
 "Pune"
 ],
 "prep": "Practise SQL and Excel analysis; revise lending and credit-risk basics.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Fresh graduates hired off-campus; watch for 2027 batch postings."
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -1942,7 +2246,10 @@
 "Other India"
 ],
 "prep": "Prepare for the TCS aptitude test and a technical interview on statistics, econometrics and Python.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Exclusive to M.Sc. Maths/Stats and M.A. Economics – not open to B.Sc."
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -1972,7 +2279,12 @@
 "Bengaluru"
 ],
 "prep": "Practise case interviews, aptitude tests and Excel; revise regression and hypothesis testing.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Fresh Bachelor's graduates hired as Decision Analytics Associates."
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -2002,7 +2314,12 @@
 "Delhi NCR"
 ],
 "prep": "Build a decision-science portfolio project; prepare for aptitude, case and Python/SQL rounds.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Fresh graduates eligible when the drive opens."
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -2034,7 +2351,12 @@
 "Pune"
 ],
 "prep": "Practise aptitude tests, SQL queries and basic ML questions; prepare guesstimates and simple business cases.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Fresh Bachelor's graduates hired; strong SQL/Python helps."
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -2062,7 +2384,12 @@
 "Delhi NCR"
 ],
 "prep": "Practise Python/SQL tests and problem-solving; prepare to discuss an economics research project in depth.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Bachelor's in econ/stats with Python/SQL accepted."
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -2092,7 +2419,12 @@
 "Mumbai"
 ],
 "prep": "Practise case interviews and Excel/PowerPoint; revise survey methods for the survey-ops role.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Fresh graduates with econ/stats background eligible."
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -2123,7 +2455,12 @@
 "Pune"
 ],
 "prep": "Revise finance and economics basics and Excel modelling; practise aptitude tests.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Econ/finance Bachelor's graduates hired for fresher roles."
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -2154,7 +2491,13 @@
 "Chennai"
 ],
 "prep": "Revise survey design and statistics; practise Excel and SQL analysis.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Interns and graduate analysts hired; check each posting."
 },
 {
 "category": "Corporate – tech",
@@ -2183,7 +2526,12 @@
 "Bengaluru"
 ],
 "prep": "Practise SQL and Python; revise logistic regression and credit-risk modelling.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Some analyst roles accept graduates; others need a Master's – check each."
 },
 {
 "category": "Corporate – tech",
@@ -2212,7 +2560,13 @@
 "Pune"
 ],
 "prep": "Build a payments or fraud-analytics project; practise Python/SQL and ML basics.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships and analyst roles for students/graduates; check degree rules per posting."
 },
 {
 "category": "Competitions & programmes",
@@ -2241,7 +2595,10 @@
 "Remote"
 ],
 "prep": "Practise Python/SQL and credit-risk modelling; ask Amex to add SSE to the invite list.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Last edition was by invitation for Master's students only – not open to B.Sc."
 },
 {
 "category": "Competitions & programmes",
@@ -2268,7 +2625,14 @@
 "Remote"
 ],
 "prep": "Prepare a clear idea pitch with a simple data story; follow the Tata Imagination Challenge page for rounds.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Open to all college students, any year."
 },
 {
 "category": "Competitions & programmes",
@@ -2296,7 +2660,14 @@
 "Remote"
 ],
 "prep": "Join live competitions and publish notebooks on GitHub; keep a portfolio of 2–3 finished projects.",
-"added": "2026-12-02"
+"added": "2026-12-02",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Open to anyone – good for building a portfolio from 1st year."
 },
 {
 "category": "Pre-doc & academic research",
@@ -2325,7 +2696,12 @@
 "Abroad"
 ],
 "prep": "Take the GRE early and aim for Quant 165+; keep a clean Stata/R project on GitHub. Final-years graduating May 2027 can apply in the next cycle.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Bachelor's graduates from India eligible; needs strong maths and GRE Quant 160+."
 },
 {
 "category": "Pre-doc & academic research",
@@ -2356,7 +2732,12 @@
 "Other India"
 ],
 "prep": "Check each listing's visa line before applying. Prepare a CV, transcript, a short writing sample and expect a Stata/R data task.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Most predoc posts need a Bachelor's by the start date – final-years can apply."
 },
 {
 "category": "Pre-doc & academic research",
@@ -2385,7 +2766,12 @@
 "Abroad"
 ],
 "prep": "Apply to both paths (common pool + individual professors). Recommendation letters are due about 10 days after the batch deadline.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Bachelor's/Master's graduates from LMICs eligible; aim for an economics PhD."
 },
 {
 "category": "Pre-doc & academic research",
@@ -2413,7 +2799,12 @@
 "Delhi NCR"
 ],
 "prep": "Highlight Stata work in the cover letter; send a term paper or dissertation chapter as the writing sample. oTree/z-Tree is a plus.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Fresh Bachelor's graduates welcome; must be aiming for a PhD."
 },
 {
 "category": "Pre-doc & academic research",
@@ -2443,7 +2834,12 @@
 "Remote"
 ],
 "prep": "Subscribe to DIME alerts now. Brush up Stata/R data cleaning; DIME uses a coding test.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Economics/data graduates eligible for RA roles; check each drive's experience line."
 },
 {
 "category": "Pre-doc & academic research",
@@ -2472,7 +2868,12 @@
 "Delhi NCR"
 ],
 "prep": "Read a couple of GBL working papers; prepare for a Stata/R data task and a short writing test.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Bachelor's graduates accepted; check experience requirements per posting."
 },
 {
 "category": "Pre-doc & academic research",
@@ -2500,7 +2901,10 @@
 "Mumbai"
 ],
 "prep": "Read recent CAFRAL working papers on banking/credit; prepare a finance-econometrics project to discuss.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Needs a Master's – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -2529,7 +2933,10 @@
 "Mumbai"
 ],
 "prep": "Write a focused SOP tied to one department's research; show a macro or banking data project. Max 20 interns a year, so apply in the Jan–May 2027 window.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Needs a completed PG degree – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -2558,7 +2965,10 @@
 "Other India"
 ],
 "prep": "Start exam prep now (economics descriptive papers, English writing). Check DEPR vs DSIM degree list in the 2027 notification.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Needs a Master's – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -2586,7 +2996,10 @@
 "Mumbai"
 ],
 "prep": "Prepare securities-market basics and descriptive economics answers; check the Research-stream degree list when notified.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Needs a Master's – not open to B.Sc."
 },
 {
 "category": "Government & regulators",
@@ -2613,7 +3026,10 @@
 "Delhi NCR"
 ],
 "prep": "Use the same preparation as RBI/SEBI Grade A; read about NPS and pension economics.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Needs a PG degree – not open to B.Sc."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -2642,7 +3058,12 @@
 "Other India"
 ],
 "prep": "Get the institute letter ready by January; name a target area (SBI Research/Economic Research, risk, analytics) in the request.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Open only if your course requires an external internship; past rounds favoured PG – confirm with SBI."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -2670,7 +3091,13 @@
 "Mumbai"
 ],
 "prep": "Build a small market-data project (returns, volatility, index analysis) to show; follow NSE's research and NSE–ISB initiatives.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Occasional internships for students and analyst openings; most jobs need experience."
 },
 {
 "category": "Corporate – finance & ratings",
@@ -2700,7 +3127,10 @@
 "Mumbai"
 ],
 "prep": "Practise a 3-statement model and an equity/credit write-up; macro-data roles value Python and Excel VBA.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "Fresher roles mostly target postgraduates/CFA candidates – B.Sc. rarely eligible."
 },
 {
 "category": "Data for good & open source",
@@ -2728,7 +3158,14 @@
 "Remote"
 ],
 "prep": "From January, make 1–2 small pull requests to an R/Python stats project; draft the proposal with a mentor before the window.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Open to anyone 18+ who is a student or open-source beginner."
 },
 {
 "category": "Data for good & open source",
@@ -2757,7 +3194,14 @@
 "Remote"
 ],
 "prep": "Fill the profile with concrete skills; join a virtual DataDive first to get noticed for longer projects.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Open to anyone with data skills; volunteer projects."
 },
 {
 "category": "Data for good & open source",
@@ -2787,7 +3231,12 @@
 "Remote"
 ],
 "prep": "Prepare an impact-evaluation example (RCT/DiD) and a dashboard or analysis of programme data.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Some fellowships accept fresh graduates; check each posting."
 },
 {
 "category": "Data for good & open source",
@@ -2816,7 +3265,13 @@
 "Remote"
 ],
 "prep": "Explore their open budgets/OpenCity data and build a small analysis using it to show in the application.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internships and junior roles open to students and graduates; check each posting."
 },
 {
 "category": "Data for good & open source",
@@ -2844,7 +3299,12 @@
 "Bengaluru"
 ],
 "prep": "Read their ASICS / municipal finance reports; prepare a short policy note using city budget data.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Junior Associate roles may suit fresh graduates; check each posting."
 },
 {
 "category": "Competitions & programmes",
@@ -2872,7 +3332,10 @@
 "Other India"
 ],
 "prep": "Confirm with the portal whether the current window is still open; otherwise plan for the AY 2027–28 round in semester 3.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [],
+"bsc_note": "PG track only – not open to B.Sc."
 },
 {
 "category": "Competitions & programmes",
@@ -2899,7 +3362,14 @@
 "Remote"
 ],
 "prep": "Practise market-making and simple options pricing in Python; read past participants' write-ups on GitHub.",
-"added": "2026-12-03"
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Open to university students of any year; teams allowed."
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -2929,6 +3399,578 @@
 "Pune"
 ],
 "prep": "Build one public dashboard/story with Indian economic data (e.g. MoSPI, RBI DBIE) and link it in the CV.",
+"added": "2026-12-03",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Students and fresh graduates eligible."
+},
+{
+"category": "Competitions & programmes",
+"org": "Ashoka University",
+"programme": "Young India Fellowship (Class of 2028)",
+"link": "https://www.ashoka.edu.in/yif-admissions",
+"for": "Final-yr job / fellowship",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Final-years finishing their degree by summer 2027 can apply; no age limit.",
+"eligibility": "Recognised UG degree (or equivalent) in any discipline; final-year students completing by summer 2027 eligible; no work experience required.",
+"fit": "Medium – one-year interdisciplinary PG diploma with a strong network; not data-specific but a recognised springboard into policy and research.",
+"window": "Round 1 closes 10 Jan 2027; Round 2 closes 21 Mar 2027",
+"deadline": "2027-01-10",
+"duration": "1 year (PG Diploma in Interdisciplinary Studies), Sonipat",
+"stipend": "Fee-based; need-based and Chancellor's scholarships (all Class of 2027 Fellows got partial/full aid)",
+"how": "Online application at Ashoka YIF admissions (one round per cycle), then interview.",
+"status": "Open",
+"verified": "Y",
+"source": "https://www.ashoka.edu.in/yif-admissions",
+"skills": [
+"Writing"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Write essays that tie economics/data work to a public question; ask for recommendations early.",
+"added": "2026-12-03"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "IIT Kharagpur (KRITI)",
+"programme": "GRISHMA – UG Summer Research Internship",
+"link": "https://kriti.iitkgp.ac.in/programs/grishma",
+"for": "Both",
+"msc": false,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Open to UG students in 3rd year and above, so current 3rd-years (summer 2027) fit; humanities is listed but confirm economics projects.",
+"eligibility": "UG students (3rd year and above) from Indian institutions other than IIT Kharagpur; science, engineering, technology, medicine and humanities.",
+"fit": "Medium-High – funded 8-week faculty research stint at an IIT; good for econometrics/data projects in the humanities and social sciences dept.",
+"window": "2026 cycle: applications 5–18 Apr, programme 16 May–10 Jul",
+"deadline": "Mid-April 2027 (expected; 2026 cycle closed 18 Apr)",
+"duration": "8 weeks (mid-May to mid-July)",
+"stipend": "Up to ₹22,000/month (covers hostel, meals, travel)",
+"how": "Apply on the KRITI portal with SoP and recommendations; browse open projects and pick social-science ones.",
+"status": "Upcoming",
+"verified": "Y",
+"source": "https://kriti.iitkgp.ac.in/programs/grishma",
+"skills": [
+"Python",
+"R",
+"Econometrics",
+"Statistics"
+],
+"location": [
+"Other India"
+],
+"prep": "Shortlist HSS/economics faculty projects in advance and draft a focused SoP; arrange a faculty recommendation.",
+"added": "2026-12-03"
+},
+{
+"category": "Government & regulators",
+"org": "Ministry of Electronics & IT – IndiaAI Mission",
+"programme": "IndiaAI Fellowship (UG track)",
+"link": "https://fellowship.indiaai.gov.in/",
+"for": "Both",
+"msc": false,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "4-year B.Sc. (Hons) students apply after the 6th semester with 3 AI courses and CGPA ≥ 7; the 2026-27 call closed 30 Nov, so current 3rd-years should target the next call.",
+"eligibility": "Full-time Indian UG students in any discipline; ≥3 AI courses; CGPA ≥ 7.0; 4-year UG after 6th semester; endorsement from guide/HoD/head of institution.",
+"fit": "Medium-High – up to ₹1 lakh for an AI project and a government-backed AI credential.",
+"window": "AY 2026-27 call opened 16 Oct 2026, closed 30 Nov 2026",
+"deadline": "Closed 30 Nov 2026; next call expected ~Oct 2027",
+"duration": "Final year of UG (tranche-based)",
+"stipend": "Up to ₹1 lakh (two tranches of ₹50,000)",
+"how": "Apply on fellowship.indiaai.gov.in with an endorsement letter; SSE must be registered on the portal.",
+"status": "Closed-next cycle",
+"verified": "N",
+"source": "https://www.businesstoday.in/jobs/story/indiaai-fellowship-programme-opens-for-ay-2026-27-check-eligibility-funding-deadline-562251-2026-10-17",
+"skills": [
+"Python",
+"ML/AI"
+],
+"location": [
+"Remote"
+],
+"prep": "Take three AI/ML-tagged courses before the 6th semester and line up a faculty guide with an AI-for-economics project.",
+"added": "2026-12-03"
+},
+{
+"category": "Think tanks & research",
+"org": "Carnegie India",
+"programme": "Internships (economy, technology and foreign policy)",
+"link": "https://carnegieendowment.org/india/internships-at-carnegie-india",
+"for": "Both",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Carnegie India says it offers paid internships to undergraduate and postgraduate students; openings are posted as they arise.",
+"eligibility": "UG and PG students interested in foreign policy, technology policy and the economy; role-specific criteria in each posting.",
+"fit": "Medium – paid think-tank exposure; economics and tech-policy openings are fewer than security/foreign-policy ones.",
+"window": "Posted ad hoc on the internships page",
+"deadline": "Rolling (per posting)",
+"duration": "3–12 months",
+"stipend": "Paid stipend (amount not stated)",
+"how": "Apply via the link on each posting (ApplicantPro portal).",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://carnegieendowment.org/en/india/about-carnegie-india",
+"skills": [
+"Writing",
+"Excel"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Keep a short policy-writing sample ready and check the page monthly for economy or tech-policy roles.",
+"added": "2026-12-03"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "Development Data Lab (SHRUG)",
+"programme": "Predoc / data scientist roles",
+"link": "https://www.devdatalab.org/careers",
+"for": "Final-yr job / fellowship",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Predoc roles are post-undergraduate, aimed at people heading to an economics PhD; send a code sample.",
+"eligibility": "Post-undergraduate candidates with data and/or research skills and interest in development research and open science.",
+"fit": "High – development-economics open data (SHRUG) work that feeds directly into econ PhD applications.",
+"window": "No fixed cycle; always accepting expressions of interest",
+"deadline": "Rolling",
+"duration": "1–2 years (typical predoc)",
+"stipend": "Salaried (not stated)",
+"how": "Email careers@devdatalab.org with CV, transcript, writing sample and code sample.",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://www.devdatalab.org/careers",
+"skills": [
+"Python",
+"Stata",
+"R",
+"Econometrics"
+],
+"location": [
+"Other India",
+"Abroad"
+],
+"prep": "Build a clean GitHub sample using SHRUG or NSS data and write a short empirical note.",
+"added": "2026-12-03"
+},
+{
+"category": "Competitions & programmes",
+"org": "EY India (CAFTA)",
+"programme": "CAFTA Case Championship",
+"link": "https://www.ey.com/en_in/services/consulting/cafta-case-championship-2026-12th-edition",
+"for": "Both",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Open to college students of any discipline and any year (not to those who graduated in 2025 or earlier).",
+"eligibility": "Current college students from all disciplines; teams of 1–3.",
+"fit": "Medium – paid-entry finance/analytics case contest; top 5 get a 1–2 month EY India internship.",
+"window": "Registration ~Aug–Oct (2026 edition: 20 Aug–4 Oct; winners 13 Nov)",
+"deadline": "Closed for 2026; next edition ~Aug 2027",
+"duration": "~3 months (case, quiz, finals)",
+"stipend": "Entry fee ₹2,000–4,500 + GST; prizes incl. EY internships and course scholarships",
+"how": "Register on the EY page (individual or team form).",
+"status": "Closed-next cycle",
+"verified": "Y",
+"source": "https://www.ey.com/en_in/services/consulting/cafta-case-championship-2026-12th-edition",
+"skills": [
+"Excel",
+"Finance",
+"Writing"
+],
+"location": [
+"Remote"
+],
+"prep": "Practise financial-statement analysis and a 10-slide case deck with a short video pitch.",
+"added": "2026-12-03"
+},
+{
+"category": "Competitions & programmes",
+"org": "Grant Thornton Bharat (CampACE)",
+"programme": "CASEQuest – UG case study competition",
+"link": "https://www.grantthornton.in/en/careers/campace/casequest/",
+"for": "Both",
+"msc": false,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Open to BA/B.Sc./BBA/B.Com undergraduates (B.Tech excluded); teams of 3 from the same institution.",
+"eligibility": "UG students in arts, science and commerce programmes at recognised institutions; B.Tech not eligible; 3-member teams.",
+"fit": "Medium – free, UG-only consulting case contest; winners get a PPI, runners-up live projects/internships.",
+"window": "2026-27 registration reportedly 12–29 Nov 2026; finale Feb–Mar 2027",
+"deadline": "2026-27 registration reportedly closed 29 Nov; next ~Nov 2027",
+"duration": "Nov to Mar (multi-round)",
+"stipend": "Free (₹600 semi-final fee); prizes ₹25k–75k + PPI/internships",
+"how": "Register on the CampACE CASEQuest page.",
+"status": "Closed-next cycle",
+"verified": "Y",
+"source": "https://www.grantthornton.in/en/careers/campace/casequest/",
+"skills": [
+"Excel",
+"Writing",
+"Finance"
+],
+"location": [
+"Remote"
+],
+"prep": "Form a 3-person team early and practise structured market-sizing and business cases.",
+"added": "2026-12-03"
+},
+{
+"category": "Competitions & programmes",
+"org": "WiDS Worldwide (Stanford-founded)",
+"programme": "WiDS Datathon 2027",
+"link": "https://www.widsworldwide.org/learn/datathon/",
+"for": "Both",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Open to participants of all experience levels; good first data competition.",
+"eligibility": "Participants of all experience levels; team rules and dataset to be announced in Jan 2027.",
+"fit": "Medium-High – global datathon (2027 theme: water challenges); strong portfolio piece for data roles.",
+"window": "Details and dataset from January 2027",
+"deadline": "Details from Jan 2027",
+"duration": "~6–8 weeks (typical)",
+"stipend": "Free; prizes/recognition",
+"how": "Watch the WiDS page or newsletter; teams form via the Kaggle discussion board.",
+"status": "Upcoming",
+"verified": "Y",
+"source": "https://www.widsworldwide.org/learn/datathon/",
+"skills": [
+"Python",
+"R",
+"ML/AI",
+"Statistics"
+],
+"location": [
+"Remote"
+],
+"prep": "Practise a Kaggle tabular competition and pandas/scikit-learn pipelines before January.",
+"added": "2026-12-03"
+},
+{
+"category": "Development & multilateral",
+"org": "MSC (MicroSave Consulting)",
+"programme": "Internships (data science, research, digital finance)",
+"link": "https://www.microsave.net/careers-at-microsave",
+"for": "Both",
+"msc": true,
+"bsc_years": [
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Internship form is open to all; UG eligibility is not stated, so state your year and skills clearly.",
+"eligibility": "Not stated on official page; aggregator postings list data science, BI and investment-research interns in Delhi.",
+"fit": "Medium-High – financial inclusion and digital public goods consulting with real data work.",
+"window": "Year-round",
+"deadline": "Rolling",
+"duration": "~3 months (per postings)",
+"stipend": "Reportedly ~₹12–18k/month (aggregator)",
+"how": "Submit the internship form on MSC's careers page; check open positions.",
+"status": "Rolling",
+"verified": "N",
+"source": "https://www.microsave.net/careers-at-microsave",
+"skills": [
+"Python",
+"Excel",
+"SQL",
+"Field work"
+],
+"location": [
+"Delhi NCR",
+"Other India"
+],
+"prep": "Prepare a short data project on financial inclusion (e.g. PMJDY or UPI data) to show in the application.",
+"added": "2026-12-03"
+},
+{
+"category": "Government & regulators",
+"org": "DPIIT (Ministry of Commerce & Industry)",
+"programme": "DPIIT Internship Scheme",
+"link": "https://dpiit.gov.in/internship/internship-scheme.php",
+"for": "1st-yr summer intern",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "UG, PG and research students enrolled in recognised institutions can apply; economics is a listed stream.",
+"eligibility": "Students enrolled in UG/PG/research programmes at recognised institutions in India or abroad; streams include economics.",
+"fit": "Medium-High – industrial policy, trade and startup data work inside a central ministry.",
+"window": "Applications reportedly 1 Mar–30 Apr and 1 Sep–31 Oct each year",
+"deadline": "1 Mar–30 Apr 2027 window (reported)",
+"duration": "Up to a few months, on-site",
+"stipend": "Reportedly ₹10,000/month",
+"how": "Apply online on the DPIIT internship portal within the window.",
+"status": "Upcoming",
+"verified": "N",
+"source": "https://internshala.com/blog/dpii-internship/",
+"skills": [
+"Excel",
+"Econometrics",
+"Writing"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Read recent DPIIT industrial-output/FDI releases and prepare a one-page note using that data.",
+"added": "2026-12-03"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "IIT Gandhinagar",
+"programme": "Summer Research Internship Programme (SRIP)",
+"link": "https://srip.iitgn.ac.in/",
+"for": "1st-yr summer intern",
+"msc": true,
+"bsc_years": [
+"2nd-3rd"
+],
+"bsc_note": "Open to UG and PG students from other institutions; humanities and social science projects run alongside engineering ones.",
+"eligibility": "UG and PG students (India); selection is faculty-driven by project; check year requirements in the 2027 call.",
+"fit": "Medium-High – faculty-mentored research with a dedicated Humanities & Social Sciences track.",
+"window": "2026 cycle closed 5 Mar 2026",
+"deadline": "Early March 2027 (expected)",
+"duration": "~8 weeks",
+"stipend": "~₹2,000/week (2025 cycle)",
+"how": "Apply on the SRIP portal and choose HSS/economics projects.",
+"status": "Upcoming",
+"verified": "N",
+"source": "https://www.indiascienceandtechnology.gov.in/internships/summer-research-internship-programme-srip-2026-iit-gandhinagar",
+"skills": [
+"Python",
+"R",
+"Econometrics",
+"Statistics"
+],
+"location": [
+"Other India"
+],
+"prep": "Watch the portal from January and match your Python/econometrics skills to listed HSS projects.",
+"added": "2026-12-03"
+},
+{
+"category": "Corporate – analytics & consulting",
+"org": "Evalueserve",
+"programme": "Entry-level Analyst roles (data analytics, KYC)",
+"link": "https://www.evalueserve.com/in-en/jobs/",
+"for": "Final-yr job / fellowship",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Roles tagged entry-level are listed; check each posting's degree requirement.",
+"eligibility": "Entry-level analyst postings in Gurugram (data analytics) and Bengaluru (KYC); degree criteria in each posting.",
+"fit": "Medium – analytics and research-services firm hiring freshers; good first data job.",
+"window": "Year-round postings",
+"deadline": "Rolling",
+"duration": "Full-time",
+"stipend": "Not stated",
+"how": "Apply via the posting links on the careers page or submit a resume for future openings.",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://www.evalueserve.com/in-en/jobs/",
+"skills": [
+"Excel",
+"SQL",
+"Python"
+],
+"location": [
+"Delhi NCR",
+"Bengaluru"
+],
+"prep": "Brush up SQL and Excel case tests; prepare a dashboard project.",
+"added": "2026-12-03"
+},
+{
+"category": "Think tanks & research",
+"org": "Lokniti-CSDS",
+"programme": "Internship Programme",
+"link": "https://www.lokniti.org/content/internship-programme",
+"for": "1st-yr summer intern",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Open to undergraduate and postgraduate students in the social sciences.",
+"eligibility": "UG/PG students or research scholars interested in social sciences.",
+"fit": "Medium-High – India's leading election and survey data programme; hands-on survey data collection and analysis.",
+"window": "Check page for the next call",
+"deadline": "Unknown",
+"duration": "1 month",
+"stipend": "Not stated",
+"how": "Apply as announced on the Lokniti page (past interns emailed a CV, any research experience and a statement of purpose).",
+"status": "Unknown",
+"verified": "Y",
+"source": "https://www.lokniti.org/content/internship-programme",
+"skills": [
+"Statistics",
+"Excel",
+"Field work",
+"Writing"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Read recent Lokniti survey reports and practise cross-tabs and weighting in R or Python.",
+"added": "2026-12-03"
+},
+{
+"category": "Corporate – tech",
+"org": "Microsoft Research India",
+"programme": "Research Fellows Program",
+"link": "https://www.microsoft.com/en-us/research/academic-program/research-fellows-program-at-microsoft-research-india/",
+"for": "Final-yr job / fellowship",
+"msc": true,
+"bsc_years": [
+"Final"
+],
+"bsc_note": "Final-years can apply if they graduate before joining; the FAQ explicitly lists economics among accepted backgrounds.",
+"eligibility": "Completed bachelor's or master's (CS or related; non-CS such as economics accepted per FAQ) by joining; PhD holders not eligible.",
+"fit": "Medium-High – prestigious 1–2 year pre-PhD research role; competitive and programming-heavy.",
+"window": "2026 cycle: applications 7 Jan–15 Feb; start July",
+"deadline": "Jan–Feb 2027 (expected)",
+"duration": "1–2 years",
+"stipend": "Salaried (not stated)",
+"how": "Apply online with resume and at least one recommendation letter.",
+"status": "Upcoming",
+"verified": "Y",
+"source": "https://www.microsoft.com/en-us/research/academic-program/research-fellows-program-at-microsoft-research-india/",
+"skills": [
+"Python",
+"ML/AI",
+"Statistics"
+],
+"location": [
+"Bengaluru"
+],
+"prep": "Have a strong ML/causal-inference project on GitHub and a faculty letter ready by January.",
+"added": "2026-12-03"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "Ahmedabad University",
+"programme": "Summer Internship Programme (SIP)",
+"link": "https://ahduni.edu.in/summer-internship-programme/",
+"for": "1st-yr summer intern",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Any full-time Bachelor's student can apply, and those who have just finished their degree too; pick economics/management projects.",
+"eligibility": "Full-time Bachelor's/Master's students at recognised institutions in India or abroad with good academics; recent graduates also eligible.",
+"fit": "Medium – faculty research projects across schools; econ/data projects vary by year.",
+"window": "2026 cycle: portal 20 Feb–20 Mar, results 16 Apr",
+"deadline": "~Mid-March 2027 (expected)",
+"duration": "4–8 weeks",
+"stipend": "No stipend; free hostel and sleeper-class return train fare",
+"how": "Apply online, ranking up to 3 listed projects; contact sip@ahduni.edu.in.",
+"status": "Upcoming",
+"verified": "Y",
+"source": "https://ahduni.edu.in/summer-internship-programme/",
+"skills": [
+"Python",
+"R",
+"Econometrics"
+],
+"location": [
+"Other India"
+],
+"prep": "Check the project list in February for economics, management or public-health data projects.",
+"added": "2026-12-03"
+},
+{
+"category": "Data for good & open source",
+"org": "Omdena",
+"programme": "Local Chapter AI challenges",
+"link": "https://www.omdena.com/local-chapters",
+"for": "Both",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "Open sign-up; no eligibility stated, so suitable for any year with basic Python.",
+"eligibility": "No eligibility criteria stated; join via 'Join a Challenge'.",
+"fit": "Medium – collaborative AI-for-good projects build a portfolio; unpaid.",
+"window": "Challenges run through the year",
+"deadline": "Rolling",
+"duration": "Several weeks per challenge",
+"stipend": "Unpaid",
+"how": "Sign up via 'Join a Challenge' on the Omdena local chapters page.",
+"status": "Rolling",
+"verified": "N",
+"source": "https://www.omdena.com/local-chapters",
+"skills": [
+"Python",
+"ML/AI"
+],
+"location": [
+"Remote"
+],
+"prep": "Learn Git and basic ML workflows; pick a challenge with socio-economic data.",
+"added": "2026-12-03"
+},
+{
+"category": "Think tanks & research",
+"org": "Centre for Civil Society",
+"programme": "Internships (policy research and outreach)",
+"link": "https://ccs.in/internship",
+"for": "1st-yr summer intern",
+"msc": true,
+"bsc_years": [
+"1st",
+"2nd-3rd",
+"Final"
+],
+"bsc_note": "CCS takes 'young scholars and students from diverse backgrounds'; level is not stated, so mention your year.",
+"eligibility": "Students and young scholars; full-time for at least two months; unpaid.",
+"fit": "Medium – market-oriented policy research (education, livelihoods, governance); unpaid.",
+"window": "Rolling; apply 30 days before intended start",
+"deadline": "Rolling",
+"duration": "Minimum 2 months, full-time",
+"stipend": "Unpaid",
+"how": "Email CV, letter of intent (start date + 3 CCS programmes of interest) and an ~800-word research writing sample to internship@ccs.in.",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://ccs.in/internship",
+"skills": [
+"Writing",
+"Excel",
+"Field work"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Write an 800-word policy note using public data on a CCS theme such as street vending or school regulation.",
 "added": "2026-12-03"
 }
 ]

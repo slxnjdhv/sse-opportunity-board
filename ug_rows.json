@@ -1,0 +1,551 @@
+[
+ {
+  "category": "Competitions & programmes",
+  "org": "Ashoka University",
+  "programme": "Young India Fellowship (Class of 2028)",
+  "link": "https://www.ashoka.edu.in/yif-admissions",
+  "for": "Final-yr job / fellowship",
+  "msc": true,
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Final-years finishing their degree by summer 2027 can apply; no age limit.",
+  "eligibility": "Recognised UG degree (or equivalent) in any discipline; final-year students completing by summer 2027 eligible; no work experience required.",
+  "fit": "Medium – one-year interdisciplinary PG diploma with a strong network; not data-specific but a recognised springboard into policy and research.",
+  "window": "Round 1 closes 10 Jan 2027; Round 2 closes 21 Mar 2027",
+  "deadline": "2027-01-10",
+  "duration": "1 year (PG Diploma in Interdisciplinary Studies), Sonipat",
+  "stipend": "Fee-based; need-based and Chancellor's scholarships (all Class of 2027 Fellows got partial/full aid)",
+  "how": "Online application at Ashoka YIF admissions (one round per cycle), then interview.",
+  "status": "Open",
+  "verified": "Y",
+  "source": "https://www.ashoka.edu.in/yif-admissions",
+  "skills": [
+   "Writing"
+  ],
+  "location": [
+   "Delhi NCR"
+  ],
+  "prep": "Write essays that tie economics/data work to a public question; ask for recommendations early."
+ },
+ {
+  "category": "Pre-doc & academic research",
+  "org": "IIT Kharagpur (KRITI)",
+  "programme": "GRISHMA – UG Summer Research Internship",
+  "link": "https://kriti.iitkgp.ac.in/programs/grishma",
+  "for": "Both",
+  "msc": false,
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Open to UG students in 3rd year and above, so current 3rd-years (summer 2027) fit; humanities is listed but confirm economics projects.",
+  "eligibility": "UG students (3rd year and above) from Indian institutions other than IIT Kharagpur; science, engineering, technology, medicine and humanities.",
+  "fit": "Medium-High – funded 8-week faculty research stint at an IIT; good for econometrics/data projects in the humanities and social sciences dept.",
+  "window": "2026 cycle: applications 5–18 Apr, programme 16 May–10 Jul",
+  "deadline": "Mid-April 2027 (expected; 2026 cycle closed 18 Apr)",
+  "duration": "8 weeks (mid-May to mid-July)",
+  "stipend": "Up to ₹22,000/month (covers hostel, meals, travel)",
+  "how": "Apply on the KRITI portal with SoP and recommendations; browse open projects and pick social-science ones.",
+  "status": "Upcoming",
+  "verified": "Y",
+  "source": "https://kriti.iitkgp.ac.in/programs/grishma",
+  "skills": [
+   "Python",
+   "R",
+   "Econometrics",
+   "Statistics"
+  ],
+  "location": [
+   "Other India"
+  ],
+  "prep": "Shortlist HSS/economics faculty projects in advance and draft a focused SoP; arrange a faculty recommendation."
+ },
+ {
+  "category": "Government & regulators",
+  "org": "Ministry of Electronics & IT – IndiaAI Mission",
+  "programme": "IndiaAI Fellowship (UG track)",
+  "link": "https://fellowship.indiaai.gov.in/",
+  "for": "Both",
+  "msc": false,
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "4-year B.Sc. (Hons) students apply after the 6th semester with 3 AI courses and CGPA ≥ 7; the 2026-27 call closed 30 Nov, so current 3rd-years should target the next call.",
+  "eligibility": "Full-time Indian UG students in any discipline; ≥3 AI courses; CGPA ≥ 7.0; 4-year UG after 6th semester; endorsement from guide/HoD/head of institution.",
+  "fit": "Medium-High – up to ₹1 lakh for an AI project and a government-backed AI credential.",
+  "window": "AY 2026-27 call opened 16 Oct 2026, closed 30 Nov 2026",
+  "deadline": "Closed 30 Nov 2026; next call expected ~Oct 2027",
+  "duration": "Final year of UG (tranche-based)",
+  "stipend": "Up to ₹1 lakh (two tranches of ₹50,000)",
+  "how": "Apply on fellowship.indiaai.gov.in with an endorsement letter; SSE must be registered on the portal.",
+  "status": "Closed-next cycle",
+  "verified": "N",
+  "source": "https://www.businesstoday.in/jobs/story/indiaai-fellowship-programme-opens-for-ay-2026-27-check-eligibility-funding-deadline-562251-2026-10-17",
+  "skills": [
+   "Python",
+   "ML/AI"
+  ],
+  "location": [
+   "Remote"
+  ],
+  "prep": "Take three AI/ML-tagged courses before the 6th semester and line up a faculty guide with an AI-for-economics project."
+ },
+ {
+  "category": "Think tanks & research",
+  "org": "Carnegie India",
+  "programme": "Internships (economy, technology and foreign policy)",
+  "link": "https://carnegieendowment.org/india/internships-at-carnegie-india",
+  "for": "Both",
+  "msc": true,
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Carnegie India says it offers paid internships to undergraduate and postgraduate students; openings are posted as they arise.",
+  "eligibility": "UG and PG students interested in foreign policy, technology policy and the economy; role-specific criteria in each posting.",
+  "fit": "Medium – paid think-tank exposure; economics and tech-policy openings are fewer than security/foreign-policy ones.",
+  "window": "Posted ad hoc on the internships page",
+  "deadline": "Rolling (per posting)",
+  "duration": "3–12 months",
+  "stipend": "Paid stipend (amount not stated)",
+  "how": "Apply via the link on each posting (ApplicantPro portal).",
+  "status": "Rolling",
+  "verified": "Y",
+  "source": "https://carnegieendowment.org/en/india/about-carnegie-india",
+  "skills": [
+   "Writing",
+   "Excel"
+  ],
+  "location": [
+   "Delhi NCR"
+  ],
+  "prep": "Keep a short policy-writing sample ready and check the page monthly for economy or tech-policy roles."
+ },
+ {
+  "category": "Pre-doc & academic research",
+  "org": "Development Data Lab (SHRUG)",
+  "programme": "Predoc / data scientist roles",
+  "link": "https://www.devdatalab.org/careers",
+  "for": "Final-yr job / fellowship",
+  "msc": true,
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Predoc roles are post-undergraduate, aimed at people heading to an economics PhD; send a code sample.",
+  "eligibility": "Post-undergraduate candidates with data and/or research skills and interest in development research and open science.",
+  "fit": "High – development-economics open data (SHRUG) work that feeds directly into econ PhD applications.",
+  "window": "No fixed cycle; always accepting expressions of interest",
+  "deadline": "Rolling",
+  "duration": "1–2 years (typical predoc)",
+  "stipend": "Salaried (not stated)",
+  "how": "Email careers@devdatalab.org with CV, transcript, writing sample and code sample.",
+  "status": "Rolling",
+  "verified": "Y",
+  "source": "https://www.devdatalab.org/careers",
+  "skills": [
+   "Python",
+   "Stata",
+   "R",
+   "Econometrics"
+  ],
+  "location": [
+   "Other India",
+   "Abroad"
+  ],
+  "prep": "Build a clean GitHub sample using SHRUG or NSS data and write a short empirical note."
+ },
+ {
+  "category": "Competitions & programmes",
+  "org": "EY India (CAFTA)",
+  "programme": "CAFTA Case Championship",
+  "link": "https://www.ey.com/en_in/services/consulting/cafta-case-championship-2026-12th-edition",
+  "for": "Both",
+  "msc": true,
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Open to college students of any discipline and any year (not to those who graduated in 2025 or earlier).",
+  "eligibility": "Current college students from all disciplines; teams of 1–3.",
+  "fit": "Medium – paid-entry finance/analytics case contest; top 5 get a 1–2 month EY India internship.",
+  "window": "Registration ~Aug–Oct (2026 edition: 20 Aug–4 Oct; winners 13 Nov)",
+  "deadline": "Closed for 2026; next edition ~Aug 2027",
+  "duration": "~3 months (case, quiz, finals)",
+  "stipend": "Entry fee ₹2,000–4,500 + GST; prizes incl. EY internships and course scholarships",
+  "how": "Register on the EY page (individual or team form).",
+  "status": "Closed-next cycle",
+  "verified": "Y",
+  "source": "https://www.ey.com/en_in/services/consulting/cafta-case-championship-2026-12th-edition",
+  "skills": [
+   "Excel",
+   "Finance",
+   "Writing"
+  ],
+  "location": [
+   "Remote"
+  ],
+  "prep": "Practise financial-statement analysis and a 10-slide case deck with a short video pitch."
+ },
+ {
+  "category": "Competitions & programmes",
+  "org": "Grant Thornton Bharat (CampACE)",
+  "programme": "CASEQuest – UG case study competition",
+  "link": "https://www.grantthornton.in/en/careers/campace/casequest/",
+  "for": "Both",
+  "msc": false,
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Open to BA/B.Sc./BBA/B.Com undergraduates (B.Tech excluded); teams of 3 from the same institution.",
+  "eligibility": "UG students in arts, science and commerce programmes at recognised institutions; B.Tech not eligible; 3-member teams.",
+  "fit": "Medium – free, UG-only consulting case contest; winners get a PPI, runners-up live projects/internships.",
+  "window": "2026-27 registration reportedly 12–29 Nov 2026; finale Feb–Mar 2027",
+  "deadline": "2026-27 registration reportedly closed 29 Nov; next ~Nov 2027",
+  "duration": "Nov to Mar (multi-round)",
+  "stipend": "Free (₹600 semi-final fee); prizes ₹25k–75k + PPI/internships",
+  "how": "Register on the CampACE CASEQuest page.",
+  "status": "Closed-next cycle",
+  "verified": "Y",
+  "source": "https://www.grantthornton.in/en/careers/campace/casequest/",
+  "skills": [
+   "Excel",
+   "Writing",
+   "Finance"
+  ],
+  "location": [
+   "Remote"
+  ],
+  "prep": "Form a 3-person team early and practise structured market-sizing and business cases."
+ },
+ {
+  "category": "Competitions & programmes",
+  "org": "WiDS Worldwide (Stanford-founded)",
+  "programme": "WiDS Datathon 2027",
+  "link": "https://www.widsworldwide.org/learn/datathon/",
+  "for": "Both",
+  "msc": true,
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Open to participants of all experience levels; good first data competition.",
+  "eligibility": "Participants of all experience levels; team rules and dataset to be announced in Jan 2027.",
+  "fit": "Medium-High – global datathon (2027 theme: water challenges); strong portfolio piece for data roles.",
+  "window": "Details and dataset from January 2027",
+  "deadline": "Details from Jan 2027",
+  "duration": "~6–8 weeks (typical)",
+  "stipend": "Free; prizes/recognition",
+  "how": "Watch the WiDS page or newsletter; teams form via the Kaggle discussion board.",
+  "status": "Upcoming",
+  "verified": "Y",
+  "source": "https://www.widsworldwide.org/learn/datathon/",
+  "skills": [
+   "Python",
+   "R",
+   "ML/AI",
+   "Statistics"
+  ],
+  "location": [
+   "Remote"
+  ],
+  "prep": "Practise a Kaggle tabular competition and pandas/scikit-learn pipelines before January."
+ },
+ {
+  "category": "Development & multilateral",
+  "org": "MSC (MicroSave Consulting)",
+  "programme": "Internships (data science, research, digital finance)",
+  "link": "https://www.microsave.net/careers-at-microsave",
+  "for": "Both",
+  "msc": true,
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internship form is open to all; UG eligibility is not stated, so state your year and skills clearly.",
+  "eligibility": "Not stated on official page; aggregator postings list data science, BI and investment-research interns in Delhi.",
+  "fit": "Medium-High – financial inclusion and digital public goods consulting with real data work.",
+  "window": "Year-round",
+  "deadline": "Rolling",
+  "duration": "~3 months (per postings)",
+  "stipend": "Reportedly ~₹12–18k/month (aggregator)",
+  "how": "Submit the internship form on MSC's careers page; check open positions.",
+  "status": "Rolling",
+  "verified": "N",
+  "source": "https://www.microsave.net/careers-at-microsave",
+  "skills": [
+   "Python",
+   "Excel",
+   "SQL",
+   "Field work"
+  ],
+  "location": [
+   "Delhi NCR",
+   "Other India"
+  ],
+  "prep": "Prepare a short data project on financial inclusion (e.g. PMJDY or UPI data) to show in the application."
+ },
+ {
+  "category": "Government & regulators",
+  "org": "DPIIT (Ministry of Commerce & Industry)",
+  "programme": "DPIIT Internship Scheme",
+  "link": "https://dpiit.gov.in/internship/internship-scheme.php",
+  "for": "1st-yr summer intern",
+  "msc": true,
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "UG, PG and research students enrolled in recognised institutions can apply; economics is a listed stream.",
+  "eligibility": "Students enrolled in UG/PG/research programmes at recognised institutions in India or abroad; streams include economics.",
+  "fit": "Medium-High – industrial policy, trade and startup data work inside a central ministry.",
+  "window": "Applications reportedly 1 Mar–30 Apr and 1 Sep–31 Oct each year",
+  "deadline": "1 Mar–30 Apr 2027 window (reported)",
+  "duration": "Up to a few months, on-site",
+  "stipend": "Reportedly ₹10,000/month",
+  "how": "Apply online on the DPIIT internship portal within the window.",
+  "status": "Upcoming",
+  "verified": "N",
+  "source": "https://internshala.com/blog/dpii-internship/",
+  "skills": [
+   "Excel",
+   "Econometrics",
+   "Writing"
+  ],
+  "location": [
+   "Delhi NCR"
+  ],
+  "prep": "Read recent DPIIT industrial-output/FDI releases and prepare a one-page note using that data."
+ },
+ {
+  "category": "Pre-doc & academic research",
+  "org": "IIT Gandhinagar",
+  "programme": "Summer Research Internship Programme (SRIP)",
+  "link": "https://srip.iitgn.ac.in/",
+  "for": "1st-yr summer intern",
+  "msc": true,
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Open to UG and PG students from other institutions; humanities and social science projects run alongside engineering ones.",
+  "eligibility": "UG and PG students (India); selection is faculty-driven by project; check year requirements in the 2027 call.",
+  "fit": "Medium-High – faculty-mentored research with a dedicated Humanities & Social Sciences track.",
+  "window": "2026 cycle closed 5 Mar 2026",
+  "deadline": "Early March 2027 (expected)",
+  "duration": "~8 weeks",
+  "stipend": "~₹2,000/week (2025 cycle)",
+  "how": "Apply on the SRIP portal and choose HSS/economics projects.",
+  "status": "Upcoming",
+  "verified": "N",
+  "source": "https://www.indiascienceandtechnology.gov.in/internships/summer-research-internship-programme-srip-2026-iit-gandhinagar",
+  "skills": [
+   "Python",
+   "R",
+   "Econometrics",
+   "Statistics"
+  ],
+  "location": [
+   "Other India"
+  ],
+  "prep": "Watch the portal from January and match your Python/econometrics skills to listed HSS projects."
+ },
+ {
+  "category": "Corporate – analytics & consulting",
+  "org": "Evalueserve",
+  "programme": "Entry-level Analyst roles (data analytics, KYC)",
+  "link": "https://www.evalueserve.com/in-en/jobs/",
+  "for": "Final-yr job / fellowship",
+  "msc": true,
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Roles tagged entry-level are listed; check each posting's degree requirement.",
+  "eligibility": "Entry-level analyst postings in Gurugram (data analytics) and Bengaluru (KYC); degree criteria in each posting.",
+  "fit": "Medium – analytics and research-services firm hiring freshers; good first data job.",
+  "window": "Year-round postings",
+  "deadline": "Rolling",
+  "duration": "Full-time",
+  "stipend": "Not stated",
+  "how": "Apply via the posting links on the careers page or submit a resume for future openings.",
+  "status": "Rolling",
+  "verified": "Y",
+  "source": "https://www.evalueserve.com/in-en/jobs/",
+  "skills": [
+   "Excel",
+   "SQL",
+   "Python"
+  ],
+  "location": [
+   "Delhi NCR",
+   "Bengaluru"
+  ],
+  "prep": "Brush up SQL and Excel case tests; prepare a dashboard project."
+ },
+ {
+  "category": "Think tanks & research",
+  "org": "Lokniti-CSDS",
+  "programme": "Internship Programme",
+  "link": "https://www.lokniti.org/content/internship-programme",
+  "for": "1st-yr summer intern",
+  "msc": true,
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Open to undergraduate and postgraduate students in the social sciences.",
+  "eligibility": "UG/PG students or research scholars interested in social sciences.",
+  "fit": "Medium-High – India's leading election and survey data programme; hands-on survey data collection and analysis.",
+  "window": "Check page for the next call",
+  "deadline": "Unknown",
+  "duration": "1 month",
+  "stipend": "Not stated",
+  "how": "Apply as announced on the Lokniti page (past interns emailed a CV, any research experience and a statement of purpose).",
+  "status": "Unknown",
+  "verified": "Y",
+  "source": "https://www.lokniti.org/content/internship-programme",
+  "skills": [
+   "Statistics",
+   "Excel",
+   "Field work",
+   "Writing"
+  ],
+  "location": [
+   "Delhi NCR"
+  ],
+  "prep": "Read recent Lokniti survey reports and practise cross-tabs and weighting in R or Python."
+ },
+ {
+  "category": "Corporate – tech",
+  "org": "Microsoft Research India",
+  "programme": "Research Fellows Program",
+  "link": "https://www.microsoft.com/en-us/research/academic-program/research-fellows-program-at-microsoft-research-india/",
+  "for": "Final-yr job / fellowship",
+  "msc": true,
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Final-years can apply if they graduate before joining; the FAQ explicitly lists economics among accepted backgrounds.",
+  "eligibility": "Completed bachelor's or master's (CS or related; non-CS such as economics accepted per FAQ) by joining; PhD holders not eligible.",
+  "fit": "Medium-High – prestigious 1–2 year pre-PhD research role; competitive and programming-heavy.",
+  "window": "2026 cycle: applications 7 Jan–15 Feb; start July",
+  "deadline": "Jan–Feb 2027 (expected)",
+  "duration": "1–2 years",
+  "stipend": "Salaried (not stated)",
+  "how": "Apply online with resume and at least one recommendation letter.",
+  "status": "Upcoming",
+  "verified": "Y",
+  "source": "https://www.microsoft.com/en-us/research/academic-program/research-fellows-program-at-microsoft-research-india/",
+  "skills": [
+   "Python",
+   "ML/AI",
+   "Statistics"
+  ],
+  "location": [
+   "Bengaluru"
+  ],
+  "prep": "Have a strong ML/causal-inference project on GitHub and a faculty letter ready by January."
+ },
+ {
+  "category": "Pre-doc & academic research",
+  "org": "Ahmedabad University",
+  "programme": "Summer Internship Programme (SIP)",
+  "link": "https://ahduni.edu.in/summer-internship-programme/",
+  "for": "1st-yr summer intern",
+  "msc": true,
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Any full-time Bachelor's student can apply, and those who have just finished their degree too; pick economics/management projects.",
+  "eligibility": "Full-time Bachelor's/Master's students at recognised institutions in India or abroad with good academics; recent graduates also eligible.",
+  "fit": "Medium – faculty research projects across schools; econ/data projects vary by year.",
+  "window": "2026 cycle: portal 20 Feb–20 Mar, results 16 Apr",
+  "deadline": "~Mid-March 2027 (expected)",
+  "duration": "4–8 weeks",
+  "stipend": "No stipend; free hostel and sleeper-class return train fare",
+  "how": "Apply online, ranking up to 3 listed projects; contact sip@ahduni.edu.in.",
+  "status": "Upcoming",
+  "verified": "Y",
+  "source": "https://ahduni.edu.in/summer-internship-programme/",
+  "skills": [
+   "Python",
+   "R",
+   "Econometrics"
+  ],
+  "location": [
+   "Other India"
+  ],
+  "prep": "Check the project list in February for economics, management or public-health data projects."
+ },
+ {
+  "category": "Data for good & open source",
+  "org": "Omdena",
+  "programme": "Local Chapter AI challenges",
+  "link": "https://www.omdena.com/local-chapters",
+  "for": "Both",
+  "msc": true,
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Open sign-up; no eligibility stated, so suitable for any year with basic Python.",
+  "eligibility": "No eligibility criteria stated; join via 'Join a Challenge'.",
+  "fit": "Medium – collaborative AI-for-good projects build a portfolio; unpaid.",
+  "window": "Challenges run through the year",
+  "deadline": "Rolling",
+  "duration": "Several weeks per challenge",
+  "stipend": "Unpaid",
+  "how": "Sign up via 'Join a Challenge' on the Omdena local chapters page.",
+  "status": "Rolling",
+  "verified": "N",
+  "source": "https://www.omdena.com/local-chapters",
+  "skills": [
+   "Python",
+   "ML/AI"
+  ],
+  "location": [
+   "Remote"
+  ],
+  "prep": "Learn Git and basic ML workflows; pick a challenge with socio-economic data."
+ },
+ {
+  "category": "Think tanks & research",
+  "org": "Centre for Civil Society",
+  "programme": "Internships (policy research and outreach)",
+  "link": "https://ccs.in/internship",
+  "for": "1st-yr summer intern",
+  "msc": true,
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "CCS takes 'young scholars and students from diverse backgrounds'; level is not stated, so mention your year.",
+  "eligibility": "Students and young scholars; full-time for at least two months; unpaid.",
+  "fit": "Medium – market-oriented policy research (education, livelihoods, governance); unpaid.",
+  "window": "Rolling; apply 30 days before intended start",
+  "deadline": "Rolling",
+  "duration": "Minimum 2 months, full-time",
+  "stipend": "Unpaid",
+  "how": "Email CV, letter of intent (start date + 3 CCS programmes of interest) and an ~800-word research writing sample to internship@ccs.in.",
+  "status": "Rolling",
+  "verified": "Y",
+  "source": "https://ccs.in/internship",
+  "skills": [
+   "Writing",
+   "Excel",
+   "Field work"
+  ],
+  "location": [
+   "Delhi NCR"
+  ],
+  "prep": "Write an 800-word policy note using public data on a CCS theme such as street vending or school regulation."
+ }
+]

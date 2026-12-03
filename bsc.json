@@ -1,0 +1,579 @@
+{
+ "Reserve Bank of India | Summer Placement Programme 2027": {
+  "bsc_years": [],
+  "bsc_note": "PG only (penultimate-year Master's) – not open to B.Sc."
+ },
+ "NITI Aayog | Internship Scheme": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Enrolled UG students can apply once eligible by semester rule (check current notice); 70% marks and college NOC needed."
+ },
+ "NITI Aayog | Young Professional and other contract roles": {
+  "bsc_years": [],
+  "bsc_note": "Needs a Master's and usually 1+ year experience – not open to B.Sc."
+ },
+ "Ministry of Statistics (MoSPI) | National Internship in Official Statistics (NIOS)": {
+  "bsc_years": [],
+  "bsc_note": "PG students/graduates in Stats/Econ only – not open to B.Sc."
+ },
+ "Ministry of Finance – DEA | DEA Internship Scheme": {
+  "bsc_years": [],
+  "bsc_note": "PG/PhD only – not open to B.Sc."
+ },
+ "Ministry of Finance – DIPAM | DIPAM Internship Programme": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Final-year students and graduates eligible, so 4th-years can apply."
+ },
+ "NABARD | Student Internship Scheme (SIS)": {
+  "bsc_years": [],
+  "bsc_note": "PG only – not open to B.Sc."
+ },
+ "IFSCA (GIFT City) | Internship – AI/LLM in Finance and other roles": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Pre-final/final-year or recent Bachelor's/PG students in DS/AI-ML-type fields; 3rd-years only among non-final years, and the AI/data track must be shown clearly."
+ },
+ "Competition Commission of India | CCI Internship Programme": {
+  "bsc_years": [],
+  "bsc_note": "Economics track needs MA/M.Sc. (or 4th/5th year of an integrated 5-year degree) – not open to B.Sc."
+ },
+ "SEBI | Department internships (IT, research)": {
+  "bsc_years": [],
+  "bsc_note": "Mostly PG (and law) students – B.Sc. rarely eligible; check each notice."
+ },
+ "SEBI | Young Professional Program – Research": {
+  "bsc_years": [],
+  "bsc_note": "Needs PG plus 1 year experience – not open to B.Sc."
+ },
+ "IRDAI | IRDAI Internship (Hyderabad)": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Pre-final-year students (3rd-years only) in past notices."
+ },
+ "MeitY | Digital India Internship Scheme": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Enrolled UG students with ~60% can apply; tech-leaning, check if B.Sc. Economics is in the listed degrees."
+ },
+ "PRS Legislative Research | LAMP Fellowship": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Graduates up to ~25 eligible – a good fit for final-years."
+ },
+ "Government of Maharashtra | Chief Minister's Fellowship": {
+  "bsc_years": [],
+  "bsc_note": "Needs a degree plus about 1 year experience – revisit after a year of work."
+ },
+ "Govt of Haryana / Ashoka Univ | CM Good Governance Associates": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Young graduates eligible; final-years can apply for the next cohort."
+ },
+ "ICRIER | Internship Programme": {
+  "bsc_years": [],
+  "bsc_note": "For current or recent PG students – not open to B.Sc."
+ },
+ "ICRIER | Research Assistant / Associate roles": {
+  "bsc_years": [],
+  "bsc_note": "Needs a Master's in Economics – not open to B.Sc."
+ },
+ "NCAER | Summer internship and RA roles": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships sometimes take UG economics students; RA roles usually need a Master's."
+ },
+ "NIPFP | Project internships and RA roles": {
+  "bsc_years": [],
+  "bsc_note": "Mostly PG students – B.Sc. rarely eligible."
+ },
+ "CSEP | Internships and Research Analyst roles": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships take UG students; some Research Analyst roles accept a Bachelor's with a strong writing sample."
+ },
+ "Centre for Policy Research (CPR) | Programme internships and RA roles": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Many programme internships accept UG students; RA roles may take strong graduates."
+ },
+ "J-PAL South Asia | Research Associate Recruitment Drive 2026–27": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Bachelor's graduates accepted; strong Stata/R/Python needed."
+ },
+ "Inclusion Economics India (Yale) / J-PAL SA | Women in Leadership in Economics internship": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "For women economics students; check the current year's level rules (3rd-years best placed)."
+ },
+ "LEAD at Krea (IFMR LEAD) | Internships and RA roles": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "UG students can intern; Bachelor's graduates are hired as RAs."
+ },
+ "IPA India | Research Associate roles": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Bachelor's graduates accepted; strong Stata/R needed."
+ },
+ "IDinsight | Associate and data roles (India)": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Some data/associate roles accept strong Bachelor's graduates; very competitive."
+ },
+ "Observer Research Foundation | Internships and Junior Fellow roles": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "UG students can intern; Junior Fellow roles take fresh graduates."
+ },
+ "IGIDR (Mumbai) | Project RA / JRF positions": {
+  "bsc_years": [],
+  "bsc_note": "Needs a Master's in Economics – not open to B.Sc."
+ },
+ "Gokhale Institute (Pune) | Project RA / internships": {
+  "bsc_years": [],
+  "bsc_note": "Mostly PG Economics – ask faculty directly about project internships."
+ },
+ "Indian Statistical Institute | Project-linked summer work / project JRF": {
+  "bsc_years": [],
+  "bsc_note": "Project JRF posts need a Master's; summer work is by faculty invitation only."
+ },
+ "CMIE | Analyst / economist roles": {
+  "bsc_years": [],
+  "bsc_note": "Wants PG Econ/Stats – not open to B.Sc."
+ },
+ "Dvara Research | Internships and Research Associate roles": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships open to UG students in some calls; RA roles occasionally accept strong graduates."
+ },
+ "Takshashila Institution | Research internships and analyst roles": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "UG students can intern; analyst roles take fresh graduates."
+ },
+ "CEEW | Internships and Research Analyst roles": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Some internships accept UG students; Research Analyst roles usually need a Master's."
+ },
+ "WRI India | Internships and Associate roles": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Internships sometimes accept UG students; Associate roles usually need a Master's."
+ },
+ "TERI | Internships and Project Associate roles": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Internships accept UG students; Project Associate roles mostly want PG."
+ },
+ "Azim Premji Foundation / University | Azim Premji Fellowship; University RA roles": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Fellowship open to fresh graduates – final-years can apply."
+ },
+ "ISB (Hyderabad / Mohali) | Research Associate roles": {
+  "bsc_years": [],
+  "bsc_note": "Most postings need a Master's; a few accept outstanding Bachelor's – check each."
+ },
+ "IIM Ahmedabad / IIM Bangalore | Faculty-project RA / Academic Associate": {
+  "bsc_years": [],
+  "bsc_note": "Most RA/Academic Associate posts want a Master's; a few accept strong Bachelor's – check each."
+ },
+ "Ashoka University (CEDA, Isaac Centre) | RA roles and internships": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships accept UG students; some RA posts accept strong Bachelor's graduates."
+ },
+ "Pratham / ASER Centre | Internships and Data Associate roles": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "UG students can intern; data associate roles take graduates."
+ },
+ "Educational Initiatives | Data Analyst / Research roles": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Graduates with analytics skills eligible."
+ },
+ "World Bank | Summer Internship Program": {
+  "bsc_years": [],
+  "bsc_note": "Master's/PhD students only – not open to B.Sc."
+ },
+ "ADB | ADB Internship Program": {
+  "bsc_years": [],
+  "bsc_note": "Master's/PhD students only – not open to B.Sc."
+ },
+ "UNDP India | Internships": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "UN rules allow final-year Bachelor's students or graduates within a year – 4th-years only."
+ },
+ "UNICEF India | Internships": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "UNICEF accepts students in the last two years of a Bachelor's (3rd/4th-years) or recent grads."
+ },
+ "IFPRI South Asia (New Delhi) | Research Analyst / intern roles": {
+  "bsc_years": [],
+  "bsc_note": "Usually needs a Master's in Economics – not open to B.Sc."
+ },
+ "3ie (New Delhi) | Internships and Research Associate roles": {
+  "bsc_years": [],
+  "bsc_note": "Usually PG Economics – B.Sc. rarely eligible."
+ },
+ "Sambodhi | Research Associate / interns": {
+  "bsc_years": [],
+  "bsc_note": "Usually PG Econ/Stats – B.Sc. rarely eligible."
+ },
+ "Dalberg | Associate / Consultant hiring": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Hires strong undergraduates as Associates; very competitive."
+ },
+ "Goldman Sachs | 2027 Summer Analyst – India (GIR, Asset Mgmt, Risk, Ops)": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Penultimate-year students graduating 2028 – 3rd-years only."
+ },
+ "Goldman Sachs | 2027 New Analyst – India": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "For 2027 graduates – final-years can apply."
+ },
+ "Citi | Summer Analyst India 2027 (Markets, Services, Audit), Mumbai": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Penultimate-year students – 3rd-years only; check the graduation-year window per role."
+ },
+ "Barclays | 2027 Summer Internships India (Audit, Compliance, Tech – Pune)": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Penultimate-year students of any discipline – 3rd-years only."
+ },
+ "Barclays | 2027 Risk Analyst Graduate India (Noida)": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "For 2027 graduates – final-years can apply."
+ },
+ "Morgan Stanley | 2027 Summer Analyst Program – India": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Penultimate-year students – 3rd-years only."
+ },
+ "JPMorganChase | India analyst and intern programmes (Quant Research, Markets, Corporate Analyst)": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships for penultimate-year (3rd-years); analyst roles for 2027 graduates."
+ },
+ "UBS (Pune) | Summer Internship India; Graduate Talent Program 2027": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships for penultimate-year (3rd-years); Graduate Talent Program for final-years."
+ },
+ "Deutsche Bank (Pune) | Analyst / intern roles (data, credit risk)": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships for 3rd-years and analyst roles for graduates; check each posting."
+ },
+ "HSBC | India internships": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships for 3rd-years and graduate roles for final-years; check each posting."
+ },
+ "BNY | Internship and graduate roles (Pune/Chennai)": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships for 3rd-years and graduate roles for final-years; check each posting."
+ },
+ "CRISIL | Interns and entry-level (Industry Research, Market Intelligence, ESG)": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Graduates and students accepted for many entry-level research roles."
+ },
+ "S&P Global | India summer internships (data science, AI)": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Enrolled students; data-science interns usually need strong Python."
+ },
+ "Ratings & research firms | Moody's, MSCI, Morningstar, Fitch/BMI, ICRA, CARE Edge, India Ratings, Nomura": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Mix of internships and graduate analyst roles; check each firm's degree rule."
+ },
+ "Bajaj Finserv / Finance / Allianz (Pune) | Off-campus fresher analyst roles": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Fresh graduates hired off-campus; watch for 2027 batch postings."
+ },
+ "TCS | TCS Atlas Hiring – Data Science, Analytics, Consulting": {
+  "bsc_years": [],
+  "bsc_note": "Exclusive to M.Sc. Maths/Stats and M.A. Economics – not open to B.Sc."
+ },
+ "ZS Associates (Pune) | Decision Analytics Associate": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Fresh Bachelor's graduates hired as Decision Analytics Associates."
+ },
+ "Fractal Analytics | Imagineers (fresher data science)": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Fresh graduates eligible when the drive opens."
+ },
+ "Analytics firms | Tiger Analytics, LatentView, Mu Sigma, Tredence, EXL, Genpact": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Fresh Bachelor's graduates hired; strong SQL/Python helps."
+ },
+ "McKinsey (Gurugram) | Capabilities & Insights Analyst; Knowledge Analyst": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Bachelor's in econ/stats with Python/SQL accepted."
+ },
+ "BCG / Bain (India centres) | Analyst roles; BCG Junior Analyst – Survey Ops": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Fresh graduates with econ/stats background eligible."
+ },
+ "Big Four and Accenture | Economics advisory, analytics, risk fresher roles": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Econ/finance Bachelor's graduates hired for fresher roles."
+ },
+ "NielsenIQ / Kantar / Ipsos | Analyst / research executive roles": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Interns and graduate analysts hired; check each posting."
+ },
+ "American Express | Analyst – Data / Decision Science": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Some analyst roles accept graduates; others need a Master's – check each."
+ },
+ "Mastercard / Visa (Bengaluru) | Data science / analytics interns": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships and analyst roles for students/graduates; check degree rules per posting."
+ },
+ "American Express | Campus Challenge – Decision Science Track": {
+  "bsc_years": [],
+  "bsc_note": "Last edition was by invitation for Master's students only – not open to B.Sc."
+ },
+ "Tata Group | Tata Imagination Challenge": {
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Open to all college students, any year."
+ },
+ "Kaggle / Analytics Vidhya / Unstop / Internshala | Open hackathons and internship listings": {
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Open to anyone – good for building a portfolio from 1st year."
+ },
+ "Weiss Fund (University of Chicago) | Kabir Banerjee Predoctoral Fellowship": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Bachelor's graduates from India eligible; needs strong maths and GRE Quant 160+."
+ },
+ "PREDOC consortium | PREDOC.org job board (predoc RA posts worldwide)": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Most predoc posts need a Bachelor's by the start date – final-years can apply."
+ },
+ "University of Zurich – Dept of Economics | Pre-Doctoral Program – Global Talent Common Application": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Bachelor's/Master's graduates from LMICs eligible; aim for an economics PhD."
+ },
+ "Centre for Social and Behaviour Change (CSBC), Ashoka University | Pre-Doctoral Fellow (NITI Aayog Behavioural Insights Unit)": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Fresh Bachelor's graduates welcome; must be aiming for a PhD."
+ },
+ "World Bank – DIME (Development Impact) | Research Assistant / Field Coordinator batch recruitment": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Economics/data graduates eligible for RA roles; check each drive's experience line."
+ },
+ "Good Business Lab | Research Associate (labour and firm research)": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Bachelor's graduates accepted; check experience requirements per posting."
+ },
+ "CAFRAL (set up by RBI) | Research Associate / research programme roles": {
+  "bsc_years": [],
+  "bsc_note": "Needs a Master's – not open to B.Sc."
+ },
+ "Reserve Bank of India | Research Internship (DEPR / DSIM / FSD / International Dept)": {
+  "bsc_years": [],
+  "bsc_note": "Needs a completed PG degree – not open to B.Sc."
+ },
+ "Reserve Bank of India | Grade B (DR) Officer – DEPR / DSIM streams": {
+  "bsc_years": [],
+  "bsc_note": "Needs a Master's – not open to B.Sc."
+ },
+ "SEBI | Officer Grade A (Assistant Manager) – Research stream": {
+  "bsc_years": [],
+  "bsc_note": "Needs a Master's – not open to B.Sc."
+ },
+ "PFRDA | Officer Grade A (Assistant Manager) – Research stream": {
+  "bsc_years": [],
+  "bsc_note": "Needs a PG degree – not open to B.Sc."
+ },
+ "State Bank of India | Summer Internship (Strategic Training Unit)": {
+  "bsc_years": [
+   "2nd-3rd"
+  ],
+  "bsc_note": "Open only if your course requires an external internship; past rounds favoured PG – confirm with SBI."
+ },
+ "National Stock Exchange (NSE) | Internships and research/analyst openings": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Occasional internships for students and analyst openings; most jobs need experience."
+ },
+ "Acuity Knowledge Partners (Acuity Analytics) | Analyst – research, credit and financial modelling": {
+  "bsc_years": [],
+  "bsc_note": "Fresher roles mostly target postgraduates/CFA candidates – B.Sc. rarely eligible."
+ },
+ "Google | Google Summer of Code 2027": {
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Open to anyone 18+ who is a student or open-source beginner."
+ },
+ "DataKind | Volunteer data projects (DataCorps / DataDives)": {
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Open to anyone with data skills; volunteer projects."
+ },
+ "Wadhwani AI | Impact Analytics Fellow / MERLI Fellow / Program Associate": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Some fellowships accept fresh graduates; check each posting."
+ },
+ "CivicDataLab | Team roles in open data, public finance and climate data": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Internships and junior roles open to students and graduates; check each posting."
+ },
+ "Janaagraha | Associate – Policy & Insights": {
+  "bsc_years": [
+   "Final"
+  ],
+  "bsc_note": "Junior Associate roles may suit fresh graduates; check each posting."
+ },
+ "Ministry of Electronics & IT – IndiaAI Mission | IndiaAI Fellowship (PG track)": {
+  "bsc_years": [],
+  "bsc_note": "PG track only – not open to B.Sc."
+ },
+ "IMC Trading | Prosperity global trading challenge": {
+  "bsc_years": [
+   "1st",
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Open to university students of any year; teams allowed."
+ },
+ "Gramener | Data Analyst / Analytics Consulting Intern": {
+  "bsc_years": [
+   "2nd-3rd",
+   "Final"
+  ],
+  "bsc_note": "Students and fresh graduates eligible."
+ }
+}

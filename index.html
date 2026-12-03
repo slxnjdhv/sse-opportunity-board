@@ -62,6 +62,7 @@ select,input[type=search]{font:inherit;font-size:14px;padding:8px 10px;border:1p
 .chip.Rolling{background:var(--accent-soft);color:var(--accent)}
 .chip.Upcoming{background:var(--warn-soft);color:var(--warn)}
 .chip.fitHigh{background:var(--accent-soft);color:var(--accent)}
+.chip.bsc{background:#efe9f7;color:#5b3d8a}
 .chip.new{background:var(--hot);color:#fff}
 .tags{display:flex;flex-wrap:wrap;gap:4px}
 .tag{font:500 12px var(--mono);padding:1px 7px;border-radius:5px;border:1px solid var(--line);color:var(--muted);background:var(--bg)}
@@ -93,8 +94,8 @@ dd a{color:var(--accent);overflow-wrap:anywhere}
 <div class="wrap">
   <header>
     <div class="eyebrow">Symbiosis School of Economics · Placements</div>
-    <h1>Internships and roles for M.Sc. Economics (Data Science) students</h1>
-    <p class="lede">Government, research, development and corporate programmes our students can apply to directly. Deadlines count down from today. First-years target the summer internship window (about 28 Apr – early Jul 2027). Final-years graduate in mid-May 2027.</p>
+    <h1>Internships and roles for SSE economics students</h1>
+    <p class="lede">Government, research, development and corporate programmes that M.Sc. Economics (Data Science) and B.Sc. (Economics) Honours AI-track students can apply to directly. Use the Programme filter to see only what your year can apply for. Deadlines count down from today. M.Sc. first-years target the summer window (about 28 Apr – early Jul 2027); M.Sc. final-years graduate in mid-May 2027.</p>
     <div class="updated" id="updated"></div>
   </header>
 
@@ -110,7 +111,8 @@ dd a{color:var(--accent);overflow-wrap:anywhere}
     <div class="filters">
       <div class="f" style="flex:2 1 220px"><label for="q">Search</label><input type="search" id="q" placeholder="Organisation, programme, keyword"></div>
       <div class="f"><label for="cat">Category</label><select id="cat"></select></div>
-      <div class="f"><label for="who">For</label><select id="who"><option value="">Everyone</option><option value="1st">1st-year summer intern</option><option value="Final">Final-year job / fellowship</option><option value="Alumni">Alumni (1+ yr experience)</option></select></div>
+      <div class="f"><label for="prog">Programme</label><select id="prog"><option value="">All students</option><option value="msc">M.Sc. Economics (Data Science)</option><option value="bsc">B.Sc. Economics (AI) – any year</option><option value="1st">B.Sc. 1st year</option><option value="2nd-3rd">B.Sc. 2nd–3rd year</option><option value="Final">B.Sc. final year</option></select></div>
+      <div class="f"><label for="who">M.Sc. year</label><select id="who"><option value="">Everyone</option><option value="1st">1st-year summer intern</option><option value="Final">Final-year job / fellowship</option><option value="Alumni">Alumni (1+ yr experience)</option></select></div>
       <div class="f"><label for="st">Status</label><select id="st"></select></div>
       <div class="f"><label for="skill">Skill</label><select id="skill"></select></div>
       <div class="f"><label for="loc">Location</label><select id="loc"></select></div>
@@ -162,7 +164,12 @@ function matches(r){
   const q=$("#q").value.trim().toLowerCase();
   if(q&&!Object.values(r).join(" ").toLowerCase().includes(q))return false;
   if($("#cat").value&&r.category!==$("#cat").value)return false;
+  const pg=$("#prog").value,by=r.bsc_years||[],ms=r.msc!==false;
+  if(pg==="msc"&&!ms)return false;
+  if(pg==="bsc"&&!by.length)return false;
+  if(pg&&pg!=="msc"&&pg!=="bsc"&&!by.includes(pg))return false;
   const w=$("#who").value;
+  if(w&&!ms)return false;
   if(w==="1st"&&!/1st|both/i.test(r.for))return false;
   if(w==="Final"&&!/final|both/i.test(r.for))return false;
   if(w==="Alumni"&&!/alumni/i.test(r.for))return false;
@@ -192,9 +199,10 @@ function render(){
       <div class="main">
         <div class="org">${esc(r.org)} · ${esc(r.category)}</div>
         <div class="prog">${r.link?`<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.programme)}</a>`:esc(r.programme)}</div>
-        <div class="chips">${isNew(r)?`<span class="chip new">New this week</span>`:""}<span class="chip ${esc(st.split(/[ -]/)[0])}">${esc(st)}</span><span class="chip">${esc(r.for)}</span><span class="chip ${fitKey(r.fit)==="High"?"fitHigh":""}">${fitKey(r.fit)||"Unrated"} fit</span></div>
+        <div class="chips">${isNew(r)?`<span class="chip new">New this week</span>`:""}<span class="chip ${esc(st.split(/[ -]/)[0])}">${esc(st)}</span>${r.msc!==false?`<span class="chip">M.Sc.: ${esc(r.for)}</span>`:""}${(r.bsc_years||[]).length?`<span class="chip bsc">B.Sc.: ${esc(r.bsc_years.map(y=>y==="Final"?"final yr":y==="1st"?"1st yr":"2nd–3rd yr").join(", "))}</span>`:""}<span class="chip ${fitKey(r.fit)==="High"?"fitHigh":""}">${fitKey(r.fit)||"Unrated"} fit</span></div>
         <dl>
           <dt>Who can apply</dt><dd>${esc(r.eligibility)}</dd>
+          ${r.bsc_note?`<dt>B.Sc. students</dt><dd>${esc(r.bsc_note)}</dd>`:""}
           <dt>Why it fits</dt><dd>${esc(r.fit)}</dd>
           <dt>Application window</dt><dd>${esc(r.window)}</dd>
           <dt>Deadline</dt><dd>${parseD(r.deadline)?fmt(parseD(r.deadline)):esc(r.deadline)}</dd>
@@ -219,7 +227,7 @@ function renderStats(){
   const up=DATA.filter(r=>effStatus(r)==="Upcoming").length;
   const hi=DATA.filter(r=>fitKey(r.fit)==="High").length;
   const nw=DATA.filter(isNew).length;
-  const tiles=[["","All opportunities",DATA.length],["new","New this week",nw,nw?"hot":""],["soon","Deadline within 30 days",soon,"hot"],["open","Open or rolling now",open],["upcoming","Opening soon",up],["high","High fit for M.Sc. DS",hi]];
+  const tiles=[["","All opportunities",DATA.length],["new","New this week",nw,nw?"hot":""],["soon","Deadline within 30 days",soon,"hot"],["open","Open or rolling now",open],["upcoming","Opening soon",up],["high","High fit",hi]];
   $("#stats").innerHTML=tiles.map(([k,l,v,c])=>`<button type="button" class="stat ${c||""}" data-k="${k}" aria-pressed="${activeStat===k}"><b>${v}</b><span>${l}</span></button>`).join("");
   $("#stats").querySelectorAll(".stat").forEach(b=>b.onclick=()=>{activeStat=b.dataset.k;renderStats();render()});
   const wk=sorted(DATA.filter(r=>{const n=days(r);return n!==null&&n>=0&&n<=30}));
@@ -230,7 +238,7 @@ function renderStats(){
 function fillSelect(id,vals,label){$(id).innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join("")}
 
 $("#copy").onclick=()=>{
-  const cols=[["category","Category"],["org","Organisation"],["programme","Programme"],["link","Link"],["for","For"],["eligibility","Eligibility"],["fit","Fit"],["window","Window"],["deadline","Next deadline"],["duration","Duration"],["stipend","Stipend"],["how","How to apply"],["status","Status"],["verified","Verified official"],["source","Source"],["skills","Skills"],["location","Location"],["prep","How to prepare"],["added","Added on"]];
+  const cols=[["category","Category"],["org","Organisation"],["programme","Programme"],["link","Link"],["for","For"],["eligibility","Eligibility"],["fit","Fit"],["window","Window"],["deadline","Next deadline"],["duration","Duration"],["stipend","Stipend"],["how","How to apply"],["status","Status"],["verified","Verified official"],["source","Source"],["skills","Skills"],["location","Location"],["prep","How to prepare"],["msc","Open to M.Sc."],["bsc_years","B.Sc. years"],["bsc_note","B.Sc. note"],["added","Added on"]];
   const rows=sorted(DATA.filter(matches));
   const tsv=[cols.map(c=>c[1]).join("\t"),...rows.map(r=>cols.map(c=>c[0]==="status"?effStatus(r):[].concat(r[c[0]]??"").join(", ").replace(/[\t\n]/g," ")).join("\t"))].join("\n");
   const done=m=>{$("#toast").textContent=m;$("#toast").hidden=false;setTimeout(()=>$("#toast").hidden=true,2200)};
@@ -239,8 +247,8 @@ $("#copy").onclick=()=>{
 $("#ics").onclick=()=>{const rows=DATA.filter(r=>{const n=days(r);return n!==null&&n>=0});
   const a=document.createElement("a");a.href=icsHref(rows);a.download="sse-deadlines.ics";document.body.appendChild(a);a.click();a.remove();
   $("#toast").textContent=`Downloaded ${rows.length} upcoming deadlines with 3-day reminders. Open the file to add them to a calendar.`;$("#toast").hidden=false;setTimeout(()=>$("#toast").hidden=true,3500)};
-$("#reset").onclick=()=>{["#q","#cat","#who","#st","#fit","#skill","#loc"].forEach(s=>$(s).value="");activeStat="";renderStats();render()};
-["#q","#cat","#who","#st","#fit","#skill","#loc","#sort"].forEach(s=>$(s).addEventListener("input",render));
+$("#reset").onclick=()=>{["#q","#cat","#prog","#who","#st","#fit","#skill","#loc"].forEach(s=>$(s).value="");activeStat="";renderStats();render()};
+["#q","#cat","#prog","#who","#st","#fit","#skill","#loc","#sort"].forEach(s=>$(s).addEventListener("input",render));
 
 Promise.all([fetch("data.json").then(r=>r.json()),fetch("new.json",{cache:"no-store"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))]).then(([d,n])=>{
   META=d.meta||{};const seen=new Set(d.items.map(r=>r.org+"|"+r.programme));
