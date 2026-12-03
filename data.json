@@ -2187,89 +2187,6 @@
 },
 {
 "category": "Corporate – tech",
-"org": "Google",
-"programme": "Student Researcher 2027",
-"link": "https://www.google.com/about/careers/applications/jobs/results/125423735539671750-student-researcher-2027",
-"for": "Both",
-"eligibility": "Enrolled Bachelor's/Master's/PhD; check India is a listed location",
-"fit": "Medium – research-heavy, CS-leaning",
-"window": "Rolling",
-"deadline": "2026-12-04",
-"duration": "Varies",
-"stipend": "Check portal",
-"how": "google.com/careers",
-"status": "Open",
-"verified": "Y",
-"source": "https://www.google.com/about/careers/applications/jobs/results/125423735539671750-student-researcher-2027",
-"skills": [
-"Python",
-"ML/AI",
-"Statistics"
-],
-"location": [
-"Bengaluru",
-"Hyderabad"
-],
-"prep": "Prepare a research statement and a strong ML/stats project; contact a Google researcher whose work matches yours.",
-"added": "2026-12-02"
-},
-{
-"category": "Corporate – tech",
-"org": "Google DeepMind India",
-"programme": "Pre-Doctoral Researcher (Bengaluru)",
-"link": "https://www.google.com/about/careers/applications/jobs/results",
-"for": "Final-yr job / fellowship",
-"eligibility": "STEM degree (Maths/Stats/CS); strong research profile",
-"fit": "Medium – strong stats students only",
-"window": "2027 intake not found",
-"deadline": "Check portal",
-"duration": "24 months",
-"stipend": "Check portal",
-"how": "google.com/careers",
-"status": "Unknown",
-"verified": "N",
-"source": "https://www.google.com/about/careers/applications/jobs/results",
-"skills": [
-"Python",
-"ML/AI",
-"Statistics"
-],
-"location": [
-"Bengaluru"
-],
-"prep": "Revise probability, linear algebra and ML theory; show a research project or paper and prepare a research statement.",
-"added": "2026-12-02"
-},
-{
-"category": "Corporate – tech",
-"org": "Microsoft Research India",
-"programme": "Research Fellows Program",
-"link": "https://www.microsoft.com/en-us/research/academic-program/research-fellows-program-at-microsoft-research-india",
-"for": "Final-yr job / fellowship",
-"eligibility": "BS/MS in CS or related; graduating by summer",
-"fit": "Medium – some economics and societal-impact work",
-"window": "Last cycle: offers Apr–Jun, start Jul",
-"deadline": "Check portal",
-"duration": "1–2 years",
-"stipend": "Check portal",
-"how": "Online: CV + recommendation letter",
-"status": "Unknown",
-"verified": "Y",
-"source": "https://www.microsoft.com/en-us/research/academic-program/research-fellows-program-at-microsoft-research-india",
-"skills": [
-"Python",
-"ML/AI",
-"Econometrics",
-"Statistics"
-],
-"location": [
-"Bengaluru"
-],
-"prep": "Prepare a research statement and a strong project; read MSR India's work on societal impact and economics.",
-"added": "2026-12-02"
-},
-{
-"category": "Corporate – tech",
 "org": "American Express",
 "programme": "Analyst – Data / Decision Science",
 "link": "https://www.americanexpress.com/en-in/careers",
@@ -2327,36 +2244,6 @@
 "added": "2026-12-02"
 },
 {
-"category": "Corporate – tech",
-"org": "Walmart / Amazon / Flipkart / Microsoft",
-"programme": "Data science and analyst roles (India)",
-"link": "https://www.amazon.jobs",
-"for": "Both",
-"eligibility": "Mostly CS/engineering",
-"fit": "Medium – mainly engineering pipelines",
-"window": "Unknown",
-"deadline": "Check portals",
-"duration": "Varies",
-"stipend": "Check portal",
-"how": "Official portals",
-"status": "Unknown",
-"verified": "N",
-"source": "https://www.amazon.jobs",
-"skills": [
-"Python",
-"SQL",
-"ML/AI",
-"Statistics"
-],
-"location": [
-"Bengaluru",
-"Hyderabad",
-"Chennai"
-],
-"prep": "Practise DSA-style coding, SQL and ML interviews; build an end-to-end ML project.",
-"added": "2026-12-02"
-},
-{
 "category": "Competitions & programmes",
 "org": "American Express",
 "programme": "Campus Challenge – Decision Science Track",
@@ -2383,34 +2270,6 @@
 "Remote"
 ],
 "prep": "Practise Python/SQL and credit-risk modelling; ask Amex to add SSE to the invite list.",
-"added": "2026-12-02"
-},
-{
-"category": "Competitions & programmes",
-"org": "JPMorganChase",
-"programme": "Code for Good (India)",
-"link": "https://www.jpmorganchase.com/news-stories/code-for-good",
-"for": "Both",
-"eligibility": "Students; teams assigned",
-"fit": "Low-Medium – tech-heavy",
-"window": "Applications ~Jan–Mar; hackathon Jun–Jul",
-"deadline": "~Jan–Mar 2027 (expected)",
-"duration": "24-hour hackathon",
-"stipend": "Prizes; hiring route",
-"how": "careers.jpmorgan.com",
-"status": "Upcoming",
-"verified": "Y",
-"source": "https://www.jpmorganchase.com/news-stories/code-for-good",
-"skills": [
-"Python",
-"SQL"
-],
-"location": [
-"Mumbai",
-"Bengaluru",
-"Hyderabad"
-],
-"prep": "Practise coding and team problem-solving; register when the India call opens.",
 "added": "2026-12-02"
 },
 {
@@ -3046,34 +2905,6 @@
 },
 {
 "category": "Competitions & programmes",
-"org": "Reserve Bank of India",
-"programme": "HaRBInger global hackathon",
-"link": "https://fintech.rbi.org.in/FT_HaRBInger_2025.aspx",
-"for": "Both",
-"eligibility": "Teams/individuals building fintech solutions (check eligibility in the next edition's rules)",
-"fit": "Medium – RBI-run, high visibility; themes are fintech/RegTech, so pair with tech-savvy teammates",
-"window": "Past editions: registration opened Oct (2025 edition) and results in April",
-"deadline": "Unknown (no 2026 edition announced yet)",
-"duration": "Several months (proposal, build, demo)",
-"stipend": "Cash prizes for winners",
-"how": "Register on RBI's fintech portal when the next edition is announced",
-"status": "Unknown",
-"verified": "N",
-"source": "https://fintech.rbi.org.in/FT_HaRBInger_2025.aspx",
-"skills": [
-"Python",
-"ML/AI",
-"Finance"
-],
-"location": [
-"Remote",
-"Mumbai"
-],
-"prep": "Read the 2025 problem statements (tokenised KYC, offline CBDC, trust); watch RBI press releases for the next edition.",
-"added": "2026-12-03"
-},
-{
-"category": "Competitions & programmes",
 "org": "IMC Trading",
 "programme": "Prosperity global trading challenge",
 "link": "https://prosperity.imc.com/",
@@ -3127,62 +2958,6 @@
 "Pune"
 ],
 "prep": "Build one public dashboard/story with Indian economic data (e.g. MoSPI, RBI DBIE) and link it in the CV.",
-"added": "2026-12-03"
-},
-{
-"category": "Corporate – analytics & consulting",
-"org": "Principal Global Services (Pune)",
-"programme": "Trainee Actuarial Analyst / analytics roles",
-"link": "https://www.principal.com/about-us/careers",
-"for": "Final-yr job / fellowship",
-"eligibility": "Maths/stats-related degree; actuarial exams (CS/CM) passed preferred; 0–1 yr experience",
-"fit": "Low – Pune-based but actuarial roles favour students with actuarial exams",
-"window": "Rolling",
-"deadline": "Rolling",
-"duration": "Full-time",
-"stipend": "Not stated (~Rs 5.5 LPA reported, unverified)",
-"how": "Apply via Principal careers site; search 'Pune' and 'Trainee'",
-"status": "Rolling",
-"verified": "N",
-"source": "https://www.foundit.in/job/trainee-actuarial-analyst-principal-global-services-pune-40945377",
-"skills": [
-"R",
-"Excel",
-"Statistics",
-"Finance"
-],
-"location": [
-"Pune",
-"Hyderabad"
-],
-"prep": "Only apply if you have cleared or are taking an IFoA/IAI exam; show R/VBA skills.",
-"added": "2026-12-03"
-},
-{
-"category": "Corporate – analytics & consulting",
-"org": "eClerx",
-"programme": "Analyst – financial markets operations (walk-in drives)",
-"link": "https://eclerx.com/careers/",
-"for": "Final-yr job / fellowship",
-"eligibility": "Graduates/postgraduates with finance knowledge; freshers accepted",
-"fit": "Low – Pune-based and hires freshers fast, but mostly back/middle-office work, some night shifts and a 1-yr training agreement",
-"window": "Frequent walk-ins in Pune and Mumbai (e.g. Oct 2026)",
-"deadline": "Rolling",
-"duration": "Full-time",
-"stipend": "~Rs 3.5–4.3 LPA reported (unverified)",
-"how": "Apply via eClerx careers page or attend a listed walk-in drive",
-"status": "Rolling",
-"verified": "N",
-"source": "https://foundthejob.com/eclerx-walk-in-drive-in-pune-2026/",
-"skills": [
-"Excel",
-"Finance"
-],
-"location": [
-"Pune",
-"Mumbai"
-],
-"prep": "Treat as a fallback; check shift timings and the training-agreement terms before accepting.",
 "added": "2026-12-03"
 }
 ]
