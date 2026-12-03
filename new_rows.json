@@ -1,0 +1,694 @@
+[
+  {
+    "category": "Pre-doc & academic research",
+    "org": "Weiss Fund (University of Chicago)",
+    "programme": "Kabir Banerjee Predoctoral Fellowship",
+    "link": "https://weissfund.uchicago.edu/kabir-banerjee-predoctoral-fellowship/",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Bachelor's or Master's from a university in a low or lower-middle-income country (India qualifies); strong maths; GRE Quant above 160 or the Fund's own test",
+    "fit": "High – a funded route into 2-year predoc posts at top US/foreign universities, designed for students like ours",
+    "window": "2026–27 cycle closed (deadline was 24 Jul 2026); 2027–28 dates 'to be announced soon'",
+    "deadline": "~Mid-2027 (expected)",
+    "duration": "2-year predoc position at a partner university",
+    "stipend": "Paid by host university (Weiss Fund subsidises the host)",
+    "how": "Online application (CV, transcripts) in one sitting; choose Track 1 (GRE in hand) or Track 2 (GRE pending); letters requested later",
+    "status": "Closed-next cycle",
+    "verified": "Y",
+    "source": "https://weissfund.uchicago.edu/kabir-banerjee-predoctoral-fellowship/",
+    "skills": [
+      "Econometrics",
+      "Statistics",
+      "Stata",
+      "R",
+      "Python"
+    ],
+    "location": [
+      "Abroad"
+    ],
+    "prep": "Take the GRE early and aim for Quant 165+; keep a clean Stata/R project on GitHub. Final-years graduating May 2027 can apply in the next cycle."
+  },
+  {
+    "category": "Pre-doc & academic research",
+    "org": "PREDOC consortium",
+    "programme": "PREDOC.org job board (predoc RA posts worldwide)",
+    "link": "https://predoc.org/opportunities",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Full-time posts; usually a bachelor's or master's by start date; visa sponsorship varies by listing (some US-only, many international)",
+    "fit": "High – single board for predoc RA jobs at universities, Fed banks and think tanks, including India and remote posts",
+    "window": "Year-round; most US/EU predoc posts for mid-2027 starts are advertised Oct 2026 – Mar 2027",
+    "deadline": "Rolling (each listing has its own date)",
+    "duration": "Usually 1–2 years",
+    "stipend": "Salaried (varies by employer)",
+    "how": "Filter by region (India, International, Remote); apply separately to each employer; sign up for email alerts",
+    "status": "Rolling",
+    "verified": "Y",
+    "source": "https://predoc.org/opportunities",
+    "skills": [
+      "Econometrics",
+      "Stata",
+      "R",
+      "Python",
+      "Writing"
+    ],
+    "location": [
+      "Abroad",
+      "Remote",
+      "Other India"
+    ],
+    "prep": "Check each listing's visa line before applying. Prepare a CV, transcript, a short writing sample and expect a Stata/R data task."
+  },
+  {
+    "category": "Pre-doc & academic research",
+    "org": "University of Zurich – Dept of Economics",
+    "programme": "Pre-Doctoral Program – Global Talent Common Application",
+    "link": "https://econ.uzh.ch/en/study/predoc.html",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Qualified applicants from low- and middle-income countries (India eligible); aimed at students planning an economics PhD",
+    "fit": "High – dedicated track for LMIC graduates; shortlisted pool is used by faculty to hire predocs",
+    "window": "Rolling, reviewed in batches (2026 batches were Jan and May)",
+    "deadline": "Rolling (next batch date on jobs.uzh.ch)",
+    "duration": "Typically 1–2 years",
+    "stipend": "Salaried (Swiss university scale)",
+    "how": "Apply via the Global Talent Common Application on jobs.uzh.ch; also apply directly to individual professors' predoc postings",
+    "status": "Rolling",
+    "verified": "Y",
+    "source": "https://econ.uzh.ch/en/study/predoc.html",
+    "skills": [
+      "Econometrics",
+      "Statistics",
+      "Stata",
+      "R",
+      "Python"
+    ],
+    "location": [
+      "Abroad"
+    ],
+    "prep": "Apply to both paths (common pool + individual professors). Recommendation letters are due about 10 days after the batch deadline."
+  },
+  {
+    "category": "Pre-doc & academic research",
+    "org": "Centre for Social and Behaviour Change (CSBC), Ashoka University",
+    "programme": "Pre-Doctoral Fellow (NITI Aayog Behavioural Insights Unit)",
+    "link": "https://csbc.org.in/career/pre-doctoral-fellow-research-associate-senior-research-associate-equivalent.php",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Bachelor's/Master's in economics, statistics or related field; fresh graduates welcome; must aim for a PhD",
+    "fit": "High – explicitly a predoc for fresh economics graduates; Stata-heavy applied research with NITI Aayog",
+    "window": "Rolling",
+    "deadline": "Rolling (apply early)",
+    "duration": "Full-time, multi-year predoc",
+    "stipend": "Not stated (RA/Senior RA equivalent)",
+    "how": "Email careersatcsbc@ashoka.edu.in and csbc-niti-biu@ashoka.edu.in, subject 'PreDoc_CSBC NITI BIU_Name'; one PDF with 1-page cover letter + CV, plus a writing sample",
+    "status": "Rolling",
+    "verified": "Y",
+    "source": "https://csbc.org.in/career/pre-doctoral-fellow-research-associate-senior-research-associate-equivalent.php",
+    "skills": [
+      "Stata",
+      "Econometrics",
+      "Writing",
+      "Field work"
+    ],
+    "location": [
+      "Delhi NCR"
+    ],
+    "prep": "Highlight Stata work in the cover letter; send a term paper or dissertation chapter as the writing sample. oTree/z-Tree is a plus."
+  },
+  {
+    "category": "Pre-doc & academic research",
+    "org": "World Bank – DIME (Development Impact)",
+    "programme": "Research Assistant / Field Coordinator batch recruitment",
+    "link": "https://www.worldbank.org/en/about/unit/unit-dec/impactevaluation/JobOpenings",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Economics/data graduates for RA roles; India-based field coordinator roles (Hindi often required); check each drive's experience line",
+    "fit": "Medium-High – impact-evaluation RA work with strong data and Stata/R training; India projects recur",
+    "window": "Two batch drives a year (spring ~Mar–May, fall ~Sep–Oct)",
+    "deadline": "~Spring 2027 drive (expected)",
+    "duration": "Short-term consultant contracts, often renewed",
+    "stipend": "Consultant daily fee (World Bank STC rates)",
+    "how": "Apply through the DIME recruitment portal linked from the job ad; subscribe to DIME job alerts",
+    "status": "Upcoming",
+    "verified": "N",
+    "source": "https://www.worldbank.org/en/about/unit/unit-dec/impactevaluation/JobOpenings",
+    "skills": [
+      "Stata",
+      "R",
+      "Econometrics",
+      "Field work",
+      "Python"
+    ],
+    "location": [
+      "Other India",
+      "Remote"
+    ],
+    "prep": "Subscribe to DIME alerts now. Brush up Stata/R data cleaning; DIME uses a coding test."
+  },
+  {
+    "category": "Pre-doc & academic research",
+    "org": "Good Business Lab",
+    "programme": "Research Associate (labour and firm research)",
+    "link": "https://goodbusinesslab.org/careers/",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Bachelor's/Master's in economics or related field; strong quantitative skills (check each posting for experience)",
+    "fit": "Medium-High – applied labour/firm economics RA work in India, good predoc stepping stone",
+    "window": "Rolling; posts also appear on the J-PAL careers board",
+    "deadline": "Rolling",
+    "duration": "Usually 1–2 years",
+    "stipend": "Salaried (not stated)",
+    "how": "Apply via the Good Business Lab careers page or the J-PAL job board listing",
+    "status": "Rolling",
+    "verified": "N",
+    "source": "https://www.povertyactionlab.org/careers/research-associate-good-business-lab-job-105625",
+    "skills": [
+      "Stata",
+      "R",
+      "Econometrics",
+      "Field work"
+    ],
+    "location": [
+      "Bengaluru",
+      "Delhi NCR"
+    ],
+    "prep": "Read a couple of GBL working papers; prepare for a Stata/R data task and a short writing test."
+  },
+  {
+    "category": "Pre-doc & academic research",
+    "org": "CAFRAL (set up by RBI)",
+    "programme": "Research Associate / research programme roles",
+    "link": "https://cafral.org.in/current-openings/recruitment-post-research-program-coordinator",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Master's in economics/finance/statistics; strong econometrics and coding (check each posting)",
+    "fit": "Medium-High – central-bank-linked financial research in Mumbai, well regarded for PhD applications",
+    "window": "Rolling, as projects open",
+    "deadline": "Rolling",
+    "duration": "1–2 years (contract)",
+    "stipend": "Not stated",
+    "how": "Watch CAFRAL 'Current Openings' and apply as instructed in each notice",
+    "status": "Rolling",
+    "verified": "N",
+    "source": "https://cafral.org.in/current-openings/recruitment-post-research-program-coordinator",
+    "skills": [
+      "Econometrics",
+      "Stata",
+      "Python",
+      "Finance"
+    ],
+    "location": [
+      "Mumbai"
+    ],
+    "prep": "Read recent CAFRAL working papers on banking/credit; prepare a finance-econometrics project to discuss."
+  },
+  {
+    "category": "Government & regulators",
+    "org": "Reserve Bank of India",
+    "programme": "Research Internship (DEPR / DSIM / FSD / International Dept)",
+    "link": "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3496",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Completed postgraduate degree in Economics/Statistics/Finance or MBA; no work experience needed; programming needed for DEPR",
+    "fit": "High – paid central-bank research post for fresh econ/stat postgraduates; ML and applied econometrics are listed as desirable",
+    "window": "Jan–May for a 1 July start; Jul–Nov for a 1 January start",
+    "deadline": "~31 May 2027 for the 1 July 2027 batch (per scheme rules)",
+    "duration": "6 months, extendable up to 2 years",
+    "stipend": "Rs 45,000/month",
+    "how": "Email CV, references, statement of purpose and the prescribed form to the department (e.g. deprinterns@rbi.org.in, dsiminterns@rbi.org.in); interview if shortlisted",
+    "status": "Upcoming",
+    "verified": "Y",
+    "source": "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3496",
+    "skills": [
+      "Econometrics",
+      "Python",
+      "R",
+      "Statistics",
+      "Writing"
+    ],
+    "location": [
+      "Mumbai"
+    ],
+    "prep": "Write a focused SOP tied to one department's research; show a macro or banking data project. Max 20 interns a year, so apply in the Jan–May 2027 window."
+  },
+  {
+    "category": "Government & regulators",
+    "org": "Reserve Bank of India",
+    "programme": "Grade B (DR) Officer – DEPR / DSIM streams",
+    "link": "https://www.rbi.org.in/scripts/BS_ViewContent.aspx?Id=4997",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Master's in Economics/Econometrics/Quantitative Economics etc. (DEPR) or Statistics-type degrees (DSIM); age 21–30; check marks cut-off in notification",
+    "fit": "High – the premier economist/statistician officer job; M.Sc. Economics (Data Science) fits DEPR",
+    "window": "Notification usually Apr–May; Phase I ~June, Phase II ~July (2026 cycle)",
+    "deadline": "~Apr–May 2027 (expected)",
+    "duration": "Permanent job",
+    "stipend": "Grade B officer pay scale",
+    "how": "Online application on RBI Opportunities when notified; 2-phase written exam + interview",
+    "status": "Upcoming",
+    "verified": "N",
+    "source": "https://www.rbi.org.in/scripts/BS_ViewContent.aspx?Id=4997",
+    "skills": [
+      "Econometrics",
+      "Statistics",
+      "Writing",
+      "Finance"
+    ],
+    "location": [
+      "Mumbai",
+      "Other India"
+    ],
+    "prep": "Start exam prep now (economics descriptive papers, English writing). Check DEPR vs DSIM degree list in the 2027 notification."
+  },
+  {
+    "category": "Government & regulators",
+    "org": "SEBI",
+    "programme": "Officer Grade A (Assistant Manager) – Research stream",
+    "link": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Master's in Economics/Commerce/Finance/Statistics/Econometrics etc. (check notification); age limit applies",
+    "fit": "Medium-High – regulator research cadre; different from SEBI's internships and YPP already on the board",
+    "window": "Notified irregularly (recent cycles mid-year)",
+    "deadline": "Unknown (watch SEBI careers)",
+    "duration": "Permanent job",
+    "stipend": "Grade A officer pay scale",
+    "how": "Online application when notified; Phase I/II exams + interview",
+    "status": "Unknown",
+    "verified": "N",
+    "source": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp",
+    "skills": [
+      "Econometrics",
+      "Statistics",
+      "Finance",
+      "Writing"
+    ],
+    "location": [
+      "Mumbai"
+    ],
+    "prep": "Prepare securities-market basics and descriptive economics answers; check the Research-stream degree list when notified."
+  },
+  {
+    "category": "Government & regulators",
+    "org": "PFRDA",
+    "programme": "Officer Grade A (Assistant Manager) – Research stream",
+    "link": "https://www.pfrda.org.in/",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Postgraduate in Economics/Statistics/Finance-type subjects for Research stream (check official notification); age limit applies",
+    "fit": "Medium – pension regulator; very few Research-stream posts (2 in 2026)",
+    "window": "2026 window was 3–24 Sep 2026 (Advt 03/2026)",
+    "deadline": "~Sep 2027 (expected)",
+    "duration": "Permanent job",
+    "stipend": "Grade A officer pay scale",
+    "how": "Online application on pfrda.org.in careers when notified; Phase I and II exams + interview",
+    "status": "Closed-next cycle",
+    "verified": "N",
+    "source": "https://www.adda247.com/jobs/pfrda-grade-a-notification-2026/",
+    "skills": [
+      "Econometrics",
+      "Statistics",
+      "Finance"
+    ],
+    "location": [
+      "Delhi NCR"
+    ],
+    "prep": "Use the same preparation as RBI/SEBI Grade A; read about NPS and pension economics."
+  },
+  {
+    "category": "Corporate – finance & ratings",
+    "org": "State Bank of India",
+    "programme": "Summer Internship (Strategic Training Unit)",
+    "link": "https://sbi.bank.in/web/strategic-training-unit/summer-internship",
+    "for": "1st-yr summer intern",
+    "eligibility": "Full-time students at UGC/AICTE-approved institutes whose course requires an external internship; selection by interview",
+    "fit": "Medium – large bank exposure; ask for a placement in an economics, risk or analytics department",
+    "window": "Apply a few months before summer (contact the circle's L&D department)",
+    "deadline": "Rolling (check with Maharashtra circle L&D)",
+    "duration": "Summer project (length set by circle)",
+    "stipend": "Only for listed institutes; paid after report submission",
+    "how": "Send application, CV, institute request letter and KYC to L&D at the Local Head Office of your circle (Maharashtra circle for Pune); Corporate Centre departments via their HR head",
+    "status": "Rolling",
+    "verified": "Y",
+    "source": "https://sbi.bank.in/web/strategic-training-unit/summer-internship",
+    "skills": [
+      "Excel",
+      "Finance",
+      "Statistics"
+    ],
+    "location": [
+      "Mumbai",
+      "Pune",
+      "Other India"
+    ],
+    "prep": "Get the institute letter ready by January; name a target area (SBI Research/Economic Research, risk, analytics) in the request."
+  },
+  {
+    "category": "Corporate – finance & ratings",
+    "org": "National Stock Exchange (NSE)",
+    "programme": "Internships and research/analyst openings",
+    "link": "https://www.nseindia.com/static/careers-at-nse/jobs",
+    "for": "Both",
+    "eligibility": "Check each posting; research intern roles have gone to economics students; most analyst jobs need experience",
+    "fit": "Medium – market data and economic research exposure; openings are irregular",
+    "window": "Irregular (careers page showed no active vacancies at last check)",
+    "deadline": "Unknown",
+    "duration": "Internships ~2 months; jobs permanent",
+    "stipend": "Intern stipend reported ~Rs 12,000/month (unverified)",
+    "how": "Watch NSE careers page; NSE's older guidance is to email career@nse.co.in with role and location in the subject",
+    "status": "Unknown",
+    "verified": "N",
+    "source": "https://www.nseindia.com/static/careers-at-nse/jobs",
+    "skills": [
+      "Finance",
+      "Python",
+      "Excel",
+      "Econometrics"
+    ],
+    "location": [
+      "Mumbai"
+    ],
+    "prep": "Build a small market-data project (returns, volatility, index analysis) to show; follow NSE's research and NSE–ISB initiatives."
+  },
+  {
+    "category": "Corporate – finance & ratings",
+    "org": "Acuity Knowledge Partners (Acuity Analytics)",
+    "programme": "Analyst – research, credit and financial modelling",
+    "link": "https://www.acuitykp.com/careers/",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Postgraduates in finance/economics; fresher campus roles advertised via CFA Society India campus drive (some roles need 1–3 yrs)",
+    "fit": "Medium – investment research and macro-data roles for banks and funds; pick fresher postings only",
+    "window": "Campus hiring JDs posted ~Feb (CFA Society India)",
+    "deadline": "~Feb 2027 (expected)",
+    "duration": "Full-time",
+    "stipend": "Freshers ~Rs 4.7–5.5 LPA (third-party estimate)",
+    "how": "Apply via Acuity careers page or campus drive; never pay a fee (Acuity's own scam warning)",
+    "status": "Upcoming",
+    "verified": "N",
+    "source": "https://cfasocietyindia.org/wp-content/uploads/2026/02/Acuity-Analytics-JD-Analyst.pdf",
+    "skills": [
+      "Finance",
+      "Excel",
+      "Python",
+      "Writing"
+    ],
+    "location": [
+      "Bengaluru",
+      "Delhi NCR",
+      "Mumbai"
+    ],
+    "prep": "Practise a 3-statement model and an equity/credit write-up; macro-data roles value Python and Excel VBA."
+  },
+  {
+    "category": "Data for good & open source",
+    "org": "Google",
+    "programme": "Google Summer of Code 2027",
+    "link": "https://summerofcode.withgoogle.com/",
+    "for": "1st-yr summer intern",
+    "eligibility": "18+, student or open-source beginner, accepted into GSoC at most once before; individual proposals only",
+    "fit": "Medium-High – remote paid open-source summer project; pick data/stats orgs (R Project, NumFOCUS, PyMC, statsmodels-type projects)",
+    "window": "Orgs announced ~Feb; contributor applications ~mid-Mar to early Apr (2026: 18 Mar–2 Apr)",
+    "deadline": "~Early Apr 2027 (expected)",
+    "duration": "~90, 175 or 350 hours over the summer (extendable to 22 weeks)",
+    "stipend": "Paid stipend (amount by project size and country)",
+    "how": "Choose an organisation, talk to mentors on their channels, submit a project proposal on the GSoC site",
+    "status": "Upcoming",
+    "verified": "Y",
+    "source": "https://developers.google.com/open-source/gsoc/faq",
+    "skills": [
+      "Python",
+      "R",
+      "Statistics",
+      "ML/AI"
+    ],
+    "location": [
+      "Remote"
+    ],
+    "prep": "From January, make 1–2 small pull requests to an R/Python stats project; draft the proposal with a mentor before the window."
+  },
+  {
+    "category": "Data for good & open source",
+    "org": "DataKind",
+    "programme": "Volunteer data projects (DataCorps / DataDives)",
+    "link": "https://www.datakind.org/volunteer",
+    "for": "Both",
+    "eligibility": "Anyone with data science skills; profile on Rosterfy; experience level depends on project",
+    "fit": "Medium – unpaid but real social-sector data projects, remote, good portfolio material",
+    "window": "Rolling calls for volunteers",
+    "deadline": "Rolling",
+    "duration": "Project-based (weeks to months, part-time)",
+    "stipend": "Unpaid (volunteer)",
+    "how": "Create a volunteer profile on datakind.rosterfy.com, then apply to project calls",
+    "status": "Rolling",
+    "verified": "Y",
+    "source": "https://www.datakind.org/volunteer",
+    "skills": [
+      "Python",
+      "R",
+      "SQL",
+      "ML/AI",
+      "Statistics"
+    ],
+    "location": [
+      "Remote"
+    ],
+    "prep": "Fill the profile with concrete skills; join a virtual DataDive first to get noticed for longer projects."
+  },
+  {
+    "category": "Data for good & open source",
+    "org": "Wadhwani AI",
+    "programme": "Impact Analytics Fellow / MERLI Fellow / Program Associate",
+    "link": "https://wadhwaniai.org/careers",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Check each posting; measurement-and-evaluation fellowships suit economics/data graduates",
+    "fit": "High – AI-for-public-good nonprofit; impact evaluation and analytics roles use econometrics and data skills directly",
+    "window": "Rolling",
+    "deadline": "Rolling",
+    "duration": "Fellowship (fixed term) or full-time",
+    "stipend": "Not stated",
+    "how": "Apply via 'Apply Now' links (Zoho Recruit) on the careers page",
+    "status": "Rolling",
+    "verified": "Y",
+    "source": "https://wadhwaniai.org/careers",
+    "skills": [
+      "Econometrics",
+      "Statistics",
+      "Python",
+      "R",
+      "Field work"
+    ],
+    "location": [
+      "Delhi NCR",
+      "Remote"
+    ],
+    "prep": "Prepare an impact-evaluation example (RCT/DiD) and a dashboard or analysis of programme data."
+  },
+  {
+    "category": "Data for good & open source",
+    "org": "CivicDataLab",
+    "programme": "Team roles in open data, public finance and climate data",
+    "link": "https://civicdatalab.in/",
+    "for": "Both",
+    "eligibility": "Check each posting on their jobs site; works with social scientists, data analysts and engineers",
+    "fit": "Medium-High – open budgets, public procurement and justice data; strong fit for econ + data skills",
+    "window": "Rolling",
+    "deadline": "Rolling",
+    "duration": "Varies (internship or full-time)",
+    "stipend": "Not stated",
+    "how": "Use the 'join our team' jobs link on civicdatalab.in; also follow their Civic Days events",
+    "status": "Rolling",
+    "verified": "N",
+    "source": "https://civicdatalab.in/",
+    "skills": [
+      "Python",
+      "SQL",
+      "R",
+      "Writing"
+    ],
+    "location": [
+      "Delhi NCR",
+      "Remote"
+    ],
+    "prep": "Explore their open budgets/OpenCity data and build a small analysis using it to show in the application."
+  },
+  {
+    "category": "Data for good & open source",
+    "org": "Janaagraha",
+    "programme": "Associate – Policy & Insights",
+    "link": "https://www.janaagraha.org/careers/",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Not stated on page; check role description (some roles are senior)",
+    "fit": "Medium – urban governance and municipal finance research; only junior 'Associate' posts suit freshers",
+    "window": "Rolling",
+    "deadline": "Rolling",
+    "duration": "Full-time",
+    "stipend": "Not stated",
+    "how": "Email application to work@janaagraha.org with the role name",
+    "status": "Rolling",
+    "verified": "Y",
+    "source": "https://www.janaagraha.org/careers/",
+    "skills": [
+      "Writing",
+      "Excel",
+      "Econometrics"
+    ],
+    "location": [
+      "Delhi NCR",
+      "Bengaluru"
+    ],
+    "prep": "Read their ASICS / municipal finance reports; prepare a short policy note using city budget data."
+  },
+  {
+    "category": "Competitions & programmes",
+    "org": "Ministry of Electronics & IT – IndiaAI Mission",
+    "programme": "IndiaAI Fellowship (PG track)",
+    "link": "https://fellowship.indiaai.gov.in",
+    "for": "1st-yr summer intern",
+    "eligibility": "Full-time Indian PG students in semester 1–3, at least three AI courses, CGPA 7.0+; AI-related project; institute endorsement letter",
+    "fit": "Medium-High – up to Rs 2 lakh support for an AI project; our ML/AI courses may count (confirm)",
+    "window": "Opened Oct 2026 for AY 2026–27",
+    "deadline": "Reported 30 Nov 2026 (one listing says 31 Dec 2026) – check portal now",
+    "duration": "Over the PG programme",
+    "stipend": "Up to Rs 2 lakh in instalments",
+    "how": "Apply on fellowship.indiaai.gov.in with endorsement letter, marksheets, photo and bank details",
+    "status": "Unknown",
+    "verified": "N",
+    "source": "https://www.businesstoday.in/jobs/story/indiaai-fellowship-programme-opens-for-ay-2026-27-check-eligibility-funding-deadline-562251-2026-10-17",
+    "skills": [
+      "ML/AI",
+      "Python",
+      "Statistics"
+    ],
+    "location": [
+      "Remote",
+      "Other India"
+    ],
+    "prep": "Confirm with the portal whether the current window is still open; otherwise plan for the AY 2027–28 round in semester 3."
+  },
+  {
+    "category": "Competitions & programmes",
+    "org": "Reserve Bank of India",
+    "programme": "HaRBInger global hackathon",
+    "link": "https://fintech.rbi.org.in/FT_HaRBInger_2025.aspx",
+    "for": "Both",
+    "eligibility": "Teams/individuals building fintech solutions (check eligibility in the next edition's rules)",
+    "fit": "Medium – RBI-run, high visibility; themes are fintech/RegTech, so pair with tech-savvy teammates",
+    "window": "Past editions: registration opened Oct (2025 edition) and results in April",
+    "deadline": "Unknown (no 2026 edition announced yet)",
+    "duration": "Several months (proposal, build, demo)",
+    "stipend": "Cash prizes for winners",
+    "how": "Register on RBI's fintech portal when the next edition is announced",
+    "status": "Unknown",
+    "verified": "N",
+    "source": "https://fintech.rbi.org.in/FT_HaRBInger_2025.aspx",
+    "skills": [
+      "Python",
+      "ML/AI",
+      "Finance"
+    ],
+    "location": [
+      "Remote",
+      "Mumbai"
+    ],
+    "prep": "Read the 2025 problem statements (tokenised KYC, offline CBDC, trust); watch RBI press releases for the next edition."
+  },
+  {
+    "category": "Competitions & programmes",
+    "org": "IMC Trading",
+    "programme": "Prosperity global trading challenge",
+    "link": "https://prosperity.imc.com/",
+    "for": "Both",
+    "eligibility": "University students (designed for STEM programmes); teams allowed",
+    "fit": "Medium-High – online Python trading game with recruiter visibility at a top quant firm; good for quant/finance-minded students",
+    "window": "Prosperity 4 began 14 Apr 2026; Prosperity 5 expected ~Apr 2027",
+    "deadline": "~Mar–Apr 2027 (expected)",
+    "duration": "About 2–3 weeks, 5 rounds",
+    "stipend": "USD 50K prize pool (2026)",
+    "how": "Register on prosperity.imc.com; subscribe for Prosperity 5 alerts",
+    "status": "Upcoming",
+    "verified": "Y",
+    "source": "https://www.imc.com/ap/prosperity",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Finance"
+    ],
+    "location": [
+      "Remote"
+    ],
+    "prep": "Practise market-making and simple options pricing in Python; read past participants' write-ups on GitHub."
+  },
+  {
+    "category": "Corporate – analytics & consulting",
+    "org": "Gramener",
+    "programme": "Data Analyst / Analytics Consulting Intern",
+    "link": "https://gramener.com/careers/",
+    "for": "Both",
+    "eligibility": "Students and fresh graduates; SQL, dashboards and data storytelling",
+    "fit": "Medium-High – data storytelling and analytics consulting; fits econ + data profiles",
+    "window": "Rolling",
+    "deadline": "Rolling",
+    "duration": "Internships (typically 2–6 months); full-time for freshers",
+    "stipend": "~Rs 17–45K/month reported (unverified)",
+    "how": "Apply via Gramener careers page or LinkedIn; some roles ask for CV by email to careers@gramener.com",
+    "status": "Rolling",
+    "verified": "N",
+    "source": "https://myinternships.in/job/gramener-data-analyst-intern-pune-704f8a",
+    "skills": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Statistics"
+    ],
+    "location": [
+      "Bengaluru",
+      "Hyderabad",
+      "Pune"
+    ],
+    "prep": "Build one public dashboard/story with Indian economic data (e.g. MoSPI, RBI DBIE) and link it in the CV."
+  },
+  {
+    "category": "Corporate – analytics & consulting",
+    "org": "Principal Global Services (Pune)",
+    "programme": "Trainee Actuarial Analyst / analytics roles",
+    "link": "https://www.principal.com/about-us/careers",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Maths/stats-related degree; actuarial exams (CS/CM) passed preferred; 0–1 yr experience",
+    "fit": "Low – Pune-based but actuarial roles favour students with actuarial exams",
+    "window": "Rolling",
+    "deadline": "Rolling",
+    "duration": "Full-time",
+    "stipend": "Not stated (~Rs 5.5 LPA reported, unverified)",
+    "how": "Apply via Principal careers site; search 'Pune' and 'Trainee'",
+    "status": "Rolling",
+    "verified": "N",
+    "source": "https://www.foundit.in/job/trainee-actuarial-analyst-principal-global-services-pune-40945377",
+    "skills": [
+      "R",
+      "Excel",
+      "Statistics",
+      "Finance"
+    ],
+    "location": [
+      "Pune",
+      "Hyderabad"
+    ],
+    "prep": "Only apply if you have cleared or are taking an IFoA/IAI exam; show R/VBA skills."
+  },
+  {
+    "category": "Corporate – analytics & consulting",
+    "org": "eClerx",
+    "programme": "Analyst – financial markets operations (walk-in drives)",
+    "link": "https://eclerx.com/careers/",
+    "for": "Final-yr job / fellowship",
+    "eligibility": "Graduates/postgraduates with finance knowledge; freshers accepted",
+    "fit": "Low – Pune-based and hires freshers fast, but mostly back/middle-office work, some night shifts and a 1-yr training agreement",
+    "window": "Frequent walk-ins in Pune and Mumbai (e.g. Oct 2026)",
+    "deadline": "Rolling",
+    "duration": "Full-time",
+    "stipend": "~Rs 3.5–4.3 LPA reported (unverified)",
+    "how": "Apply via eClerx careers page or attend a listed walk-in drive",
+    "status": "Rolling",
+    "verified": "N",
+    "source": "https://foundthejob.com/eclerx-walk-in-drive-in-pune-2026/",
+    "skills": [
+      "Excel",
+      "Finance"
+    ],
+    "location": [
+      "Pune",
+      "Mumbai"
+    ],
+    "prep": "Treat as a fallback; check shift timings and the training-agreement terms before accepting."
+  }
+]

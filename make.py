@@ -93,6 +93,19 @@ R=[
 assert all(len(r)==15 for r in R), [r[1] for r in R if len(r)!=15]
 K="category org programme link for eligibility fit window deadline duration stipend how status verified source".split()
 items=[dict(zip(K,r)) for r in R]
-meta={"updated":"2026-12-03","note":"Compiled 2 December 2026 from official pages where they could be reached, otherwise from secondary sources. Rows marked “Check official site” were not confirmed on the organisation's own page – confirm dates, eligibility and stipend there before telling students. Rolling and corporate roles open and close without notice."}
+import os
+HERE=os.path.dirname(os.path.abspath(__file__))
+def _load(n,default):
+    f=os.path.join(HERE,n)
+    return json.load(open(f,encoding="utf-8")) if os.path.exists(f) else default
+X=_load("extras.json",{})   # skills, location, prep for the original rows
+for it in items:
+    it.update(X.get(it["org"]+" | "+it["programme"],{}))
+    it.setdefault("added","2026-12-02")
+seen={(i["org"],i["programme"]) for i in items}
+for it in _load("new_rows.json",[]):   # rows added after launch
+    if (it["org"],it["programme"]) not in seen:
+        it.setdefault("added","2026-12-03");items.append(it);seen.add((it["org"],it["programme"]))
+meta={"updated":"2026-12-03","launch":"2026-12-02","note":"Compiled 2 December 2026 from official pages where they could be reached, otherwise from secondary sources. Rows marked “Check official site” were not confirmed on the organisation's own page – confirm dates, eligibility and stipend there before telling students. Rolling and corporate roles open and close without notice."}
 json.dump({"meta":meta,"items":items},open(sys.argv[1],"w",encoding="utf-8"),ensure_ascii=False,indent=0)
 print(len(items),"rows")

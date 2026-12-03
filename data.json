@@ -1,6 +1,7 @@
 {
 "meta": {
 "updated": "2026-12-03",
+"launch": "2026-12-02",
 "note": "Compiled 2 December 2026 from official pages where they could be reached, otherwise from secondary sources. Rows marked “Check official site” were not confirmed on the organisation's own page – confirm dates, eligibility and stipend there before telling students. Rolling and corporate roles open and close without notice."
 },
 "items": [
@@ -19,7 +20,20 @@
 "how": "Online form on RBI Opportunities, then shortlisting and interview (Jan–Feb 2027)",
 "status": "Open",
 "verified": "N",
-"source": "https://opportunities.rbi.org.in/scripts/summer.aspx"
+"source": "https://opportunities.rbi.org.in/scripts/summer.aspx",
+"skills": [
+"Econometrics",
+"Statistics",
+"Finance",
+"Writing",
+"Excel"
+],
+"location": [
+"Mumbai",
+"Other India"
+],
+"prep": "SOP on a macro or banking topic; revise monetary policy basics, inflation targeting and recent RBI bulletins and Monetary Policy Reports for the interview.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -36,7 +50,18 @@
 "how": "Online at workforindia.niti.gov.in; college NOC",
 "status": "Open",
 "verified": "N",
-"source": "https://www.myscheme.gov.in/schemes/niti-i"
+"source": "https://www.myscheme.gov.in/schemes/niti-i",
+"skills": [
+"Econometrics",
+"Statistics",
+"Writing",
+"Excel"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Get the college NOC early and pick a vertical that matches your skills; write a short proposal and read recent NITI reports in that vertical.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -53,7 +78,18 @@
 "how": "Online on the Work for Bharat portal",
 "status": "Unknown",
 "verified": "N",
-"source": "https://workforbharat.niti.gov.in/"
+"source": "https://workforbharat.niti.gov.in/",
+"skills": [
+"Econometrics",
+"Statistics",
+"Writing",
+"Excel"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Build a year of relevant work experience first; then prepare a CV showing data-led policy work and read NITI's recent indices and strategy papers.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -70,7 +106,19 @@
 "how": "Online portal; choose one group (Delhi or rest of India)",
 "status": "Upcoming",
 "verified": "N",
-"source": "https://internship.mospi.gov.in/"
+"source": "https://internship.mospi.gov.in/",
+"skills": [
+"Statistics",
+"Econometrics",
+"Excel",
+"R"
+],
+"location": [
+"Delhi NCR",
+"Other India"
+],
+"prep": "Revise sampling, index numbers and national accounts; know NSS/PLFS/HCES survey design and current MoSPI releases.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -87,7 +135,18 @@
 "how": "Online portal or internship.dea@gov.in – confirm on dea.gov.in",
 "status": "Rolling",
 "verified": "N",
-"source": "https://web.umang.gov.in/landing/scheme/detail/internship-scheme-of-the-department-of-economic-affairs_is-dea.html"
+"source": "https://web.umang.gov.in/landing/scheme/detail/internship-scheme-of-the-department-of-economic-affairs_is-dea.html",
+"skills": [
+"Econometrics",
+"Finance",
+"Writing",
+"Excel"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Write a short note on a fiscal or macro issue; read the latest Economic Survey and Union Budget highlights before applying.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -104,7 +163,17 @@
 "how": "Email CV and statement of interest as per circular",
 "status": "Closed-next cycle",
 "verified": "Y",
-"source": "https://www.dipam.gov.in/dipam_docs/Circulars/Internship_Programme_2026-27.pdf"
+"source": "https://www.dipam.gov.in/dipam_docs/Circulars/Internship_Programme_2026-27.pdf",
+"skills": [
+"Finance",
+"Excel",
+"Writing"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Revise CPSE finance basics, valuation and markets; read DIPAM's recent disinvestment and asset-monetisation updates and write a crisp statement of interest.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -121,7 +190,20 @@
 "how": "Online registration, shortlist on marks, interview",
 "status": "Upcoming",
 "verified": "Y",
-"source": "https://www.nabard.org/auth/writereaddata/WhatsNew/2603250441Notification-for-nabard.org-for-SIS-2025-26.pdf"
+"source": "https://www.nabard.org/auth/writereaddata/WhatsNew/2603250441Notification-for-nabard.org-for-SIS-2025-26.pdf",
+"skills": [
+"Field work",
+"Statistics",
+"Econometrics",
+"Writing",
+"Excel"
+],
+"location": [
+"Pune",
+"Mumbai"
+],
+"prep": "Prepare a short study proposal on a rural finance or agriculture theme; revise NABARD's role, RIDF and recent NAFIS findings for the interview.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -138,7 +220,17 @@
 "how": "Per notice on IFSCA careers page",
 "status": "Unknown",
 "verified": "Y",
-"source": "https://ifsca.gov.in/Document/Career/advertisement-internship19032025031018.pdf"
+"source": "https://ifsca.gov.in/Document/Career/advertisement-internship19032025031018.pdf",
+"skills": [
+"Python",
+"ML/AI",
+"Finance"
+],
+"location": [
+"Other India"
+],
+"prep": "Show a Python/NLP project on financial text (e.g. classifying regulations or filings); read up on IFSCA's role at GIFT City.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -155,7 +247,18 @@
 "how": "Online form on cci.gov.in",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.cci.gov.in/internship"
+"source": "https://www.cci.gov.in/internship",
+"skills": [
+"Econometrics",
+"Statistics",
+"Writing",
+"Excel"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Revise industrial organisation basics (market power, HHI, mergers); read two recent CCI orders or market studies.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -172,7 +275,18 @@
 "how": "Per notice on SEBI internship page",
 "status": "Unknown",
 "verified": "Y",
-"source": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doInternships=yes"
+"source": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doInternships=yes",
+"skills": [
+"Python",
+"SQL",
+"Statistics",
+"Finance"
+],
+"location": [
+"Mumbai"
+],
+"prep": "Prepare a CV that highlights Python/SQL and finance projects; revise securities market basics and SEBI's recent consultation papers.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -189,7 +303,18 @@
 "how": "Online via SEBI YPP link",
 "status": "Closed-next cycle",
 "verified": "Y",
-"source": "https://www.sebi.gov.in/sebi_data/commondocs/feb-2026/Invitation%20for%20Applications%20under%20SEBI%20Young%20Professional%20Program%20-10%20Feb%202026_p.pdf"
+"source": "https://www.sebi.gov.in/sebi_data/commondocs/feb-2026/Invitation%20for%20Applications%20under%20SEBI%20Young%20Professional%20Program%20-10%20Feb%202026_p.pdf",
+"skills": [
+"Econometrics",
+"Statistics",
+"Finance",
+"Writing"
+],
+"location": [
+"Mumbai"
+],
+"prep": "Get a year of research or analyst experience first; keep a writing sample on a capital-markets topic and revise SEBI's working papers.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -206,7 +331,17 @@
 "how": "Form on policyholder.gov.in",
 "status": "Unknown",
 "verified": "Y",
-"source": "https://policyholder.gov.in/web/guest/internship"
+"source": "https://policyholder.gov.in/web/guest/internship",
+"skills": [
+"Statistics",
+"Excel",
+"Finance"
+],
+"location": [
+"Hyderabad"
+],
+"prep": "Revise insurance basics (life/non-life, penetration, solvency); read the latest IRDAI Annual Report.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -223,7 +358,18 @@
 "how": "Online per MeitY notice",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.meity.gov.in"
+"source": "https://www.meity.gov.in",
+"skills": [
+"Python",
+"SQL",
+"Excel",
+"ML/AI"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Highlight a tech or data project on your CV and choose a MeitY division that matches it; know key Digital India programmes.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -240,7 +386,17 @@
 "how": "Online application, test, interview",
 "status": "Upcoming",
 "verified": "N",
-"source": "https://prsindia.org/lamp"
+"source": "https://prsindia.org/lamp",
+"skills": [
+"Writing",
+"Statistics",
+"Excel"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Practise short policy write-ups and data-backed briefs; read several PRS bill summaries and Vital Stats notes.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -257,7 +413,20 @@
 "how": "Online, test, interview",
 "status": "Unknown",
 "verified": "N",
-"source": "https://mahades.maharashtra.gov.in"
+"source": "https://mahades.maharashtra.gov.in",
+"skills": [
+"Writing",
+"Field work",
+"Excel",
+"Statistics"
+],
+"location": [
+"Mumbai",
+"Pune",
+"Other India"
+],
+"prep": "Gain about a year of work experience first; prepare for an essay and written test on Maharashtra governance and a panel interview.",
+"added": "2026-12-02"
 },
 {
 "category": "Government & regulators",
@@ -274,7 +443,19 @@
 "how": "Online + assessment",
 "status": "Unknown",
 "verified": "N",
-"source": "https://cmgga.in"
+"source": "https://cmgga.in",
+"skills": [
+"Field work",
+"Writing",
+"Excel",
+"Statistics"
+],
+"location": [
+"Other India",
+"Delhi NCR"
+],
+"prep": "Prepare for an essay and case interview on district governance; read about Haryana's flagship schemes.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -291,7 +472,18 @@
 "how": "CV + short note of interest via online form",
 "status": "Rolling",
 "verified": "Y",
-"source": "https://icrier.org/career/internship-opportunities/"
+"source": "https://icrier.org/career/internship-opportunities/",
+"skills": [
+"Econometrics",
+"Statistics",
+"Stata",
+"Writing"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Send a CV with a short writing sample; read ICRIER's recent papers on trade, digital or macro and state which project you fit.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -308,7 +500,19 @@
 "how": "Per posting (jobs@icrier.res.in)",
 "status": "Rolling",
 "verified": "N",
-"source": "https://icrier.org/work-with-us/"
+"source": "https://icrier.org/work-with-us/",
+"skills": [
+"Econometrics",
+"Stata",
+"R",
+"Writing",
+"Statistics"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Expect a data task in Stata/R and a writing sample; read two recent ICRIER working papers in your area of interest.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -325,7 +529,18 @@
 "how": "Per posting (hr@ncaer.org)",
 "status": "Upcoming",
 "verified": "N",
-"source": "https://ncaer.org/careers/"
+"source": "https://ncaer.org/careers/",
+"skills": [
+"Econometrics",
+"Stata",
+"Statistics",
+"Field work"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Data task in Stata on survey data (IHDS-style) plus a writing sample; read NCAER's recent work on household surveys and growth.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -342,7 +557,18 @@
 "how": "Email the project team per call",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.nipfp.org.in"
+"source": "https://www.nipfp.org.in",
+"skills": [
+"Econometrics",
+"Finance",
+"Stata",
+"Writing"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Revise public finance basics (tax, fiscal deficit, federal transfers); prepare a writing sample on a fiscal topic.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -359,7 +585,19 @@
 "how": "Resume + writing sample to internship@csep.org",
 "status": "Rolling",
 "verified": "N",
-"source": "https://csep.org/?p=884950"
+"source": "https://csep.org/?p=884950",
+"skills": [
+"Econometrics",
+"Python",
+"R",
+"Writing"
+],
+"location": [
+"Delhi NCR",
+"Remote"
+],
+"prep": "Prepare a strong writing sample (CSEP asks for one) and expect a data task; read CSEP's recent work on fiscal, energy or trade.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -376,7 +614,18 @@
 "how": "Per JD on cprindia.org",
 "status": "Upcoming",
 "verified": "N",
-"source": "https://cprindia.org"
+"source": "https://cprindia.org",
+"skills": [
+"Writing",
+"Field work",
+"Statistics",
+"Stata"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Prepare a writing sample on a governance or urban topic and pick the CPR programme that fits it.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -393,7 +642,21 @@
 "how": "One online application to the pooled drive",
 "status": "Open",
 "verified": "N",
-"source": "https://www.povertyactionlab.org/page/recruitment-timeline"
+"source": "https://www.povertyactionlab.org/page/recruitment-timeline",
+"skills": [
+"Stata",
+"R",
+"Econometrics",
+"Field work",
+"Statistics"
+],
+"location": [
+"Delhi NCR",
+"Chennai",
+"Other India"
+],
+"prep": "Practise a Stata/R data-cleaning task and a written test on RCT basics; read J-PAL's recent South Asia studies.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -410,7 +673,19 @@
 "how": "Online",
 "status": "Closed-next cycle",
 "verified": "N",
-"source": "https://ie.yale.edu/opportunities/intern-women-leadership-economics-wil"
+"source": "https://ie.yale.edu/opportunities/intern-women-leadership-economics-wil",
+"skills": [
+"Econometrics",
+"Stata",
+"R",
+"Writing"
+],
+"location": [
+"Delhi NCR",
+"Other India"
+],
+"prep": "Prepare a statement on your interest in economics research and a writing sample; read Inclusion Economics' work on women's agency.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -427,7 +702,20 @@
 "how": "Join Us page / posted calls",
 "status": "Rolling",
 "verified": "N",
-"source": "https://ifmrlead.org/join-us"
+"source": "https://ifmrlead.org/join-us",
+"skills": [
+"Stata",
+"R",
+"Field work",
+"Econometrics"
+],
+"location": [
+"Chennai",
+"Delhi NCR",
+"Other India"
+],
+"prep": "Expect a Stata/R data task; read LEAD's recent work on financial inclusion or MSMEs and be ready for field travel.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -444,7 +732,20 @@
 "how": "Online",
 "status": "Rolling",
 "verified": "N",
-"source": "https://poverty-action.org/careers"
+"source": "https://poverty-action.org/careers",
+"skills": [
+"Stata",
+"R",
+"Field work",
+"Statistics",
+"Econometrics"
+],
+"location": [
+"Delhi NCR",
+"Other India"
+],
+"prep": "Practise survey data cleaning in Stata and SurveyCTO basics; read IPA India's current studies.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -461,7 +762,20 @@
 "how": "Online",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.idinsight.org/careers"
+"source": "https://www.idinsight.org/careers",
+"skills": [
+"Python",
+"R",
+"Stata",
+"Statistics",
+"Field work"
+],
+"location": [
+"Delhi NCR",
+"Other India"
+],
+"prep": "Expect a timed data and case exercise in R/Stata/Python; read IDinsight's evaluation and data-science case studies.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -478,7 +792,18 @@
 "how": "Online form",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.orfonline.org/careers"
+"source": "https://www.orfonline.org/careers",
+"skills": [
+"Writing",
+"Statistics",
+"Excel"
+],
+"location": [
+"Delhi NCR",
+"Mumbai"
+],
+"prep": "Prepare a short op-ed style writing sample; read recent ORF pieces from the economy or tech programme you want to join.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -495,7 +820,18 @@
 "how": "Per advertisement",
 "status": "Unknown",
 "verified": "N",
-"source": "http://www.igidr.ac.in"
+"source": "http://www.igidr.ac.in",
+"skills": [
+"Econometrics",
+"R",
+"Stata",
+"Python"
+],
+"location": [
+"Mumbai"
+],
+"prep": "Revise time-series econometrics and macro or energy economics; email the faculty member running the project with a tailored CV.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -512,7 +848,18 @@
 "how": "Per advertisement",
 "status": "Unknown",
 "verified": "N",
-"source": "https://gipe.ac.in"
+"source": "https://gipe.ac.in",
+"skills": [
+"Econometrics",
+"Stata",
+"Field work",
+"Statistics"
+],
+"location": [
+"Pune"
+],
+"prep": "Email the faculty member or project lead directly with a CV and a short data project; revise basic survey methods.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -529,7 +876,21 @@
 "how": "Email faculty / adverts",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.isical.ac.in"
+"source": "https://www.isical.ac.in",
+"skills": [
+"Statistics",
+"R",
+"Python",
+"Econometrics"
+],
+"location": [
+"Other India",
+"Delhi NCR",
+"Bengaluru",
+"Chennai"
+],
+"prep": "Revise probability and statistical inference thoroughly; approach the faculty member with a focused project idea.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -546,7 +907,19 @@
 "how": "Careers page / email",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.cmie.com"
+"source": "https://www.cmie.com",
+"skills": [
+"Python",
+"SQL",
+"Statistics",
+"Econometrics",
+"Excel"
+],
+"location": [
+"Mumbai"
+],
+"prep": "Practise working with large panel data (CPHS) in Python/SQL; read CMIE's Economic Outlook commentary.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -563,7 +936,18 @@
 "how": "Online / email",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.dvara.com/research"
+"source": "https://www.dvara.com/research",
+"skills": [
+"Econometrics",
+"Finance",
+"Stata",
+"Writing"
+],
+"location": [
+"Chennai"
+],
+"prep": "Prepare a writing sample on household finance or consumer protection; read Dvara Research's recent reports.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -580,7 +964,18 @@
 "how": "Online",
 "status": "Rolling",
 "verified": "N",
-"source": "https://takshashila.org.in"
+"source": "https://takshashila.org.in",
+"skills": [
+"Writing",
+"Econometrics",
+"Statistics"
+],
+"location": [
+"Bengaluru",
+"Remote"
+],
+"prep": "Prepare a short policy brief as a writing sample; read Takshashila's recent discussion documents.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -597,7 +992,19 @@
 "how": "Online",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.ceew.in/careers"
+"source": "https://www.ceew.in/careers",
+"skills": [
+"Python",
+"R",
+"Econometrics",
+"Statistics",
+"Writing"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Show a data-modelling project in Python/R; read CEEW's recent work on energy transition or climate finance.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -614,7 +1021,21 @@
 "how": "Online (Workday)",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.wri.org/careers"
+"source": "https://www.wri.org/careers",
+"skills": [
+"Python",
+"R",
+"Statistics",
+"Econometrics",
+"Writing"
+],
+"location": [
+"Delhi NCR",
+"Bengaluru",
+"Mumbai"
+],
+"prep": "Prepare a data project on climate, energy or urban issues; read WRI India's recent publications.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -631,7 +1052,20 @@
 "how": "Online form",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.teriin.org"
+"source": "https://www.teriin.org",
+"skills": [
+"Statistics",
+"Excel",
+"Writing",
+"Field work"
+],
+"location": [
+"Delhi NCR",
+"Bengaluru",
+"Other India"
+],
+"prep": "Show interest in energy or environment with a short project; read TERI's recent reports in your chosen area.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -648,7 +1082,18 @@
 "how": "Online",
 "status": "Upcoming",
 "verified": "N",
-"source": "https://azimpremjiuniversity.edu.in"
+"source": "https://azimpremjiuniversity.edu.in",
+"skills": [
+"Field work",
+"Writing",
+"Statistics"
+],
+"location": [
+"Bengaluru",
+"Other India"
+],
+"prep": "Prepare for an essay and interview on education and development; be ready to work in rural districts.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -665,7 +1110,20 @@
 "how": "ISB careers",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.isb.edu/en/careers.html"
+"source": "https://www.isb.edu/en/careers.html",
+"skills": [
+"Econometrics",
+"Stata",
+"R",
+"Python",
+"Statistics"
+],
+"location": [
+"Hyderabad",
+"Other India"
+],
+"prep": "Expect a data task in Stata/R/Python and a writing sample; read recent papers of the faculty you would assist.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -682,7 +1140,20 @@
 "how": "Online / email",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.iima.ac.in"
+"source": "https://www.iima.ac.in",
+"skills": [
+"Econometrics",
+"Stata",
+"R",
+"Python",
+"Writing"
+],
+"location": [
+"Other India",
+"Bengaluru"
+],
+"prep": "Prepare a research-oriented CV and a writing sample; read the hiring faculty member's papers and expect a technical test.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -699,7 +1170,19 @@
 "how": "Online",
 "status": "Rolling",
 "verified": "N",
-"source": "https://ceda.ashoka.edu.in"
+"source": "https://ceda.ashoka.edu.in",
+"skills": [
+"Python",
+"R",
+"Econometrics",
+"Statistics",
+"Writing"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Show a data project using Indian public data in Python/R; read CEDA's data stories and Isaac Centre's work.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -716,7 +1199,20 @@
 "how": "Online / email",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.asercentre.org"
+"source": "https://www.asercentre.org",
+"skills": [
+"Statistics",
+"Excel",
+"Field work",
+"R"
+],
+"location": [
+"Delhi NCR",
+"Mumbai",
+"Other India"
+],
+"prep": "Revise survey sampling and basic statistics; read the latest ASER report and be ready for field travel.",
+"added": "2026-12-02"
 },
 {
 "category": "Think tanks & research",
@@ -733,7 +1229,19 @@
 "how": "Careers page",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.ei.study"
+"source": "https://www.ei.study",
+"skills": [
+"Statistics",
+"Excel",
+"SQL",
+"Python"
+],
+"location": [
+"Other India",
+"Bengaluru"
+],
+"prep": "Practise SQL/Excel analysis and psychometrics basics; read EI's student-learning studies.",
+"added": "2026-12-02"
 },
 {
 "category": "Development & multilateral",
@@ -750,7 +1258,20 @@
 "how": "Online with CV, transcript, essay",
 "status": "Upcoming",
 "verified": "N",
-"source": "https://www.worldbank.org/en/about/careers/programs-and-internships/internship"
+"source": "https://www.worldbank.org/en/about/careers/programs-and-internships/internship",
+"skills": [
+"Econometrics",
+"Stata",
+"R",
+"Python",
+"Writing"
+],
+"location": [
+"Abroad",
+"Remote"
+],
+"prep": "Build a strong CV with research and data projects plus a cover letter; network with World Bank staff and apply in the first week of the window.",
+"added": "2026-12-02"
 },
 {
 "category": "Development & multilateral",
@@ -767,7 +1288,19 @@
 "how": "Online",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.adb.org/work-with-us/careers/internship-program"
+"source": "https://www.adb.org/work-with-us/careers/internship-program",
+"skills": [
+"Econometrics",
+"Statistics",
+"Finance",
+"Writing"
+],
+"location": [
+"Abroad",
+"Remote"
+],
+"prep": "Prepare a focused statement on an ADB sector or country; read ADB's Asian Development Outlook.",
+"added": "2026-12-02"
 },
 {
 "category": "Development & multilateral",
@@ -784,7 +1317,17 @@
 "how": "UNDP jobs portal",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.undp.org/india"
+"source": "https://www.undp.org/india",
+"skills": [
+"Statistics",
+"Excel",
+"Writing"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Prepare a short note on an SDG data topic; read UNDP India's recent reports.",
+"added": "2026-12-02"
 },
 {
 "category": "Development & multilateral",
@@ -801,7 +1344,19 @@
 "how": "UNICEF careers portal",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.unicef.org/careers/internships"
+"source": "https://www.unicef.org/careers/internships",
+"skills": [
+"Statistics",
+"Excel",
+"Field work",
+"Writing"
+],
+"location": [
+"Delhi NCR",
+"Other India"
+],
+"prep": "Show M&E or survey experience; read UNICEF India's work in your chosen sector.",
+"added": "2026-12-02"
 },
 {
 "category": "Development & multilateral",
@@ -818,7 +1373,18 @@
 "how": "Online",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.ifpri.org/careers"
+"source": "https://www.ifpri.org/careers",
+"skills": [
+"Stata",
+"R",
+"Econometrics",
+"Statistics"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Expect a Stata/R data task on agriculture or nutrition data; read IFPRI South Asia's recent studies.",
+"added": "2026-12-02"
 },
 {
 "category": "Development & multilateral",
@@ -835,7 +1401,18 @@
 "how": "Online",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.3ieimpact.org"
+"source": "https://www.3ieimpact.org",
+"skills": [
+"Econometrics",
+"Stata",
+"R",
+"Writing"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Revise impact-evaluation methods (RCTs, DiD, systematic reviews); read 3ie's recent evidence gap maps.",
+"added": "2026-12-02"
 },
 {
 "category": "Development & multilateral",
@@ -852,7 +1429,19 @@
 "how": "Careers page",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.sambodhi.co.in"
+"source": "https://www.sambodhi.co.in",
+"skills": [
+"Stata",
+"Statistics",
+"Field work",
+"Excel"
+],
+"location": [
+"Delhi NCR",
+"Other India"
+],
+"prep": "Practise survey data cleaning and tabulation in Stata/Excel; revise M&E frameworks and sampling.",
+"added": "2026-12-02"
 },
 {
 "category": "Development & multilateral",
@@ -869,7 +1458,19 @@
 "how": "Careers page / email",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.morsel.co.in"
+"source": "https://www.morsel.co.in",
+"skills": [
+"Stata",
+"Statistics",
+"Field work",
+"Excel"
+],
+"location": [
+"Other India",
+"Delhi NCR"
+],
+"prep": "Practise survey data cleaning and tabulation in Stata/Excel; be ready for field travel.",
+"added": "2026-12-02"
 },
 {
 "category": "Development & multilateral",
@@ -886,7 +1487,18 @@
 "how": "Online",
 "status": "Rolling",
 "verified": "N",
-"source": "https://dalberg.com/careers"
+"source": "https://dalberg.com/careers",
+"skills": [
+"Excel",
+"Statistics",
+"Writing"
+],
+"location": [
+"Mumbai",
+"Delhi NCR"
+],
+"prep": "Practise case interviews and Excel modelling; read Dalberg's recent India reports.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -903,7 +1515,21 @@
 "how": "Apply per role on higher.gs.com",
 "status": "Rolling",
 "verified": "Y",
-"source": "https://higher.gs.com"
+"source": "https://higher.gs.com",
+"skills": [
+"Python",
+"R",
+"Econometrics",
+"Finance",
+"Statistics"
+],
+"location": [
+"Bengaluru",
+"Hyderabad",
+"Mumbai"
+],
+"prep": "Prepare for an online assessment (aptitude, maths, coding) and interviews on markets and your projects; read GS research notes on India.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -920,7 +1546,19 @@
 "how": "higher.gs.com",
 "status": "Rolling",
 "verified": "Y",
-"source": "https://higher.gs.com"
+"source": "https://higher.gs.com",
+"skills": [
+"Python",
+"SQL",
+"Statistics",
+"Finance"
+],
+"location": [
+"Bengaluru",
+"Hyderabad"
+],
+"prep": "Prepare for an online assessment with coding and maths; target risk or data roles in your application.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -937,7 +1575,18 @@
 "how": "jobs.citi.com",
 "status": "Rolling",
 "verified": "Y",
-"source": "https://jobs.citi.com"
+"source": "https://jobs.citi.com",
+"skills": [
+"Excel",
+"Finance",
+"Statistics",
+"Python"
+],
+"location": [
+"Mumbai"
+],
+"prep": "Revise markets and finance basics and practise aptitude tests; choose up to three APAC roles carefully.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -954,7 +1603,18 @@
 "how": "search.jobs.barclays",
 "status": "Unknown",
 "verified": "Y",
-"source": "https://search.jobs.barclays"
+"source": "https://search.jobs.barclays",
+"skills": [
+"Excel",
+"SQL",
+"Statistics",
+"Finance"
+],
+"location": [
+"Pune"
+],
+"prep": "Practise aptitude and situational judgement tests; revise risk and compliance basics and Barclays' values.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -971,7 +1631,19 @@
 "how": "search.jobs.barclays",
 "status": "Unknown",
 "verified": "Y",
-"source": "https://search.jobs.barclays/job/noida/2027-risk-analyst-graduate-india/13015/98891062576"
+"source": "https://search.jobs.barclays/job/noida/2027-risk-analyst-graduate-india/13015/98891062576",
+"skills": [
+"Python",
+"SQL",
+"Statistics",
+"Econometrics",
+"Finance"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Revise credit risk, regression and time-series basics; practise Python/SQL and an online assessment.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -988,7 +1660,19 @@
 "how": "Careers site",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.morganstanley.com/people-opportunities/students-graduates"
+"source": "https://www.morganstanley.com/people-opportunities/students-graduates",
+"skills": [
+"Python",
+"Statistics",
+"Finance",
+"Excel"
+],
+"location": [
+"Mumbai",
+"Bengaluru"
+],
+"prep": "Practise aptitude and coding tests; revise markets and risk basics and target risk, finance or research roles.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1005,7 +1689,20 @@
 "how": "careers.jpmorgan.com",
 "status": "Unknown",
 "verified": "N",
-"source": "https://careers.jpmorgan.com"
+"source": "https://careers.jpmorgan.com",
+"skills": [
+"Python",
+"Statistics",
+"ML/AI",
+"Finance"
+],
+"location": [
+"Mumbai",
+"Bengaluru",
+"Hyderabad"
+],
+"prep": "Revise probability, statistics and Python for quant tests (HackerRank-style); prepare to explain your projects in depth.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1022,7 +1719,19 @@
 "how": "UBS job board: CV, test, interviews",
 "status": "Unknown",
 "verified": "Y",
-"source": "https://ubs.com/global/en/careers/early-careers/opportunities/internship-program-india.html"
+"source": "https://ubs.com/global/en/careers/early-careers/opportunities/internship-program-india.html",
+"skills": [
+"Python",
+"SQL",
+"Finance",
+"Statistics"
+],
+"location": [
+"Pune",
+"Mumbai"
+],
+"prep": "Practise aptitude and Python/SQL tests; revise risk and finance basics.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1039,7 +1748,20 @@
 "how": "careers.db.com, filter Pune",
 "status": "Unknown",
 "verified": "N",
-"source": "https://careers.db.com"
+"source": "https://careers.db.com",
+"skills": [
+"Python",
+"SQL",
+"Statistics",
+"Finance"
+],
+"location": [
+"Pune",
+"Mumbai",
+"Bengaluru"
+],
+"prep": "Revise credit risk and regression basics; practise Python/SQL analysis.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1056,7 +1778,21 @@
 "how": "apply.careers.hsbc.com",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.hsbc.com/careers/students-and-graduates"
+"source": "https://www.hsbc.com/careers/students-and-graduates",
+"skills": [
+"Excel",
+"SQL",
+"Statistics",
+"Finance"
+],
+"location": [
+"Pune",
+"Hyderabad",
+"Bengaluru",
+"Mumbai"
+],
+"prep": "Practise aptitude tests; revise banking and risk basics.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1073,7 +1809,19 @@
 "how": "BNY careers",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.bny.com/corporate/global/en/careers/students.html"
+"source": "https://www.bny.com/corporate/global/en/careers/students.html",
+"skills": [
+"Excel",
+"SQL",
+"Statistics",
+"Finance"
+],
+"location": [
+"Pune",
+"Chennai"
+],
+"prep": "Practise aptitude tests and Excel/SQL; revise custody and asset-servicing basics.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1090,7 +1838,20 @@
 "how": "career.crisil.com",
 "status": "Rolling",
 "verified": "Y",
-"source": "https://www.crisil.com/content/crisilcom/en/home/life-at-crisil/career-opportunities/entry-level-jobs.html"
+"source": "https://www.crisil.com/content/crisilcom/en/home/life-at-crisil/career-opportunities/entry-level-jobs.html",
+"skills": [
+"Excel",
+"Econometrics",
+"Writing",
+"Finance"
+],
+"location": [
+"Mumbai",
+"Pune",
+"Chennai"
+],
+"prep": "Prepare for a test on economics and an industry-research writing task; read CRISIL's recent sector reports.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1107,7 +1868,20 @@
 "how": "careers.spglobal.com",
 "status": "Upcoming",
 "verified": "N",
-"source": "https://careers.spglobal.com"
+"source": "https://careers.spglobal.com",
+"skills": [
+"Python",
+"SQL",
+"ML/AI",
+"Statistics"
+],
+"location": [
+"Hyderabad",
+"Delhi NCR",
+"Other India"
+],
+"prep": "Show a Python/ML project and prepare for a coding test; read about S&P Global Market Intelligence data products.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1124,7 +1898,21 @@
 "how": "Each careers portal; ICRA/CARE/Ind-Ra often take econ interns",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.icra.in/Careers"
+"source": "https://www.icra.in/Careers",
+"skills": [
+"Excel",
+"Finance",
+"Econometrics",
+"Writing"
+],
+"location": [
+"Mumbai",
+"Bengaluru",
+"Pune",
+"Delhi NCR"
+],
+"prep": "Revise financial statement analysis and macro basics; prepare a short sector or credit note as a writing sample.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – finance & ratings",
@@ -1141,7 +1929,18 @@
 "how": "Bajaj careers portal",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.bajajfinserv.in/careers-finance-campus"
+"source": "https://www.bajajfinserv.in/careers-finance-campus",
+"skills": [
+"Excel",
+"SQL",
+"Python",
+"Finance"
+],
+"location": [
+"Pune"
+],
+"prep": "Practise SQL and Excel analysis; revise lending and credit-risk basics.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -1158,7 +1957,21 @@
 "how": "TCS NextStep → Apply for Drive (in-centre test)",
 "status": "Upcoming",
 "verified": "Y",
-"source": "https://www.tata.com/careers/jobs/tcs-atlas-hiring-2026"
+"source": "https://www.tata.com/careers/jobs/tcs-atlas-hiring-2026",
+"skills": [
+"Python",
+"SQL",
+"Statistics",
+"Econometrics"
+],
+"location": [
+"Pune",
+"Mumbai",
+"Chennai",
+"Other India"
+],
+"prep": "Prepare for the TCS aptitude test and a technical interview on statistics, econometrics and Python.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -1175,7 +1988,20 @@
 "how": "zs.com/careers",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.zs.com/careers"
+"source": "https://www.zs.com/careers",
+"skills": [
+"Python",
+"SQL",
+"Statistics",
+"Excel"
+],
+"location": [
+"Pune",
+"Delhi NCR",
+"Bengaluru"
+],
+"prep": "Practise case interviews, aptitude tests and Excel; revise regression and hypothesis testing.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -1192,7 +2018,20 @@
 "how": "Careers portal / referral",
 "status": "Closed-next cycle",
 "verified": "N",
-"source": "https://fractal.ai/careers"
+"source": "https://fractal.ai/careers",
+"skills": [
+"Python",
+"SQL",
+"ML/AI",
+"Statistics"
+],
+"location": [
+"Mumbai",
+"Bengaluru",
+"Delhi NCR"
+],
+"prep": "Build a decision-science portfolio project; prepare for aptitude, case and Python/SQL rounds.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -1209,7 +2048,22 @@
 "how": "Official careers pages, LinkedIn",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.tigeranalytics.com/careers/"
+"source": "https://www.tigeranalytics.com/careers/",
+"skills": [
+"Python",
+"SQL",
+"Statistics",
+"ML/AI",
+"Excel"
+],
+"location": [
+"Chennai",
+"Bengaluru",
+"Delhi NCR",
+"Pune"
+],
+"prep": "Practise aptitude tests, SQL queries and basic ML questions; prepare guesstimates and simple business cases.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -1226,7 +2080,18 @@
 "how": "mckinsey.com/careers",
 "status": "Rolling",
 "verified": "Y",
-"source": "https://www.mckinsey.com/careers/search-jobs"
+"source": "https://www.mckinsey.com/careers/search-jobs",
+"skills": [
+"Python",
+"SQL",
+"Econometrics",
+"Statistics"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Practise Python/SQL tests and problem-solving; prepare to discuss an economics research project in depth.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -1243,7 +2108,20 @@
 "how": "Official careers portals",
 "status": "Unknown",
 "verified": "N",
-"source": "https://careers.bcg.com"
+"source": "https://careers.bcg.com",
+"skills": [
+"Excel",
+"Statistics",
+"Econometrics",
+"Writing"
+],
+"location": [
+"Delhi NCR",
+"Bengaluru",
+"Mumbai"
+],
+"prep": "Practise case interviews and Excel/PowerPoint; revise survey methods for the survey-ops role.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -1260,7 +2138,21 @@
 "how": "EY, Deloitte, KPMG, PwC, Accenture portals",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.ey.com/en_in/careers"
+"source": "https://www.ey.com/en_in/careers",
+"skills": [
+"Excel",
+"Econometrics",
+"Finance",
+"Statistics"
+],
+"location": [
+"Mumbai",
+"Delhi NCR",
+"Bengaluru",
+"Pune"
+],
+"prep": "Revise finance and economics basics and Excel modelling; practise aptitude tests.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – analytics & consulting",
@@ -1277,7 +2169,21 @@
 "how": "Official portals",
 "status": "Unknown",
 "verified": "N",
-"source": "https://nielseniq.com/global/en/careers/"
+"source": "https://nielseniq.com/global/en/careers/",
+"skills": [
+"Statistics",
+"Excel",
+"SQL",
+"R"
+],
+"location": [
+"Mumbai",
+"Delhi NCR",
+"Pune",
+"Chennai"
+],
+"prep": "Revise survey design and statistics; practise Excel and SQL analysis.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – tech",
@@ -1294,7 +2200,18 @@
 "how": "google.com/careers",
 "status": "Open",
 "verified": "Y",
-"source": "https://www.google.com/about/careers/applications/jobs/results/125423735539671750-student-researcher-2027"
+"source": "https://www.google.com/about/careers/applications/jobs/results/125423735539671750-student-researcher-2027",
+"skills": [
+"Python",
+"ML/AI",
+"Statistics"
+],
+"location": [
+"Bengaluru",
+"Hyderabad"
+],
+"prep": "Prepare a research statement and a strong ML/stats project; contact a Google researcher whose work matches yours.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – tech",
@@ -1311,7 +2228,17 @@
 "how": "google.com/careers",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.google.com/about/careers/applications/jobs/results"
+"source": "https://www.google.com/about/careers/applications/jobs/results",
+"skills": [
+"Python",
+"ML/AI",
+"Statistics"
+],
+"location": [
+"Bengaluru"
+],
+"prep": "Revise probability, linear algebra and ML theory; show a research project or paper and prepare a research statement.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – tech",
@@ -1328,7 +2255,18 @@
 "how": "Online: CV + recommendation letter",
 "status": "Unknown",
 "verified": "Y",
-"source": "https://www.microsoft.com/en-us/research/academic-program/research-fellows-program-at-microsoft-research-india"
+"source": "https://www.microsoft.com/en-us/research/academic-program/research-fellows-program-at-microsoft-research-india",
+"skills": [
+"Python",
+"ML/AI",
+"Econometrics",
+"Statistics"
+],
+"location": [
+"Bengaluru"
+],
+"prep": "Prepare a research statement and a strong project; read MSR India's work on societal impact and economics.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – tech",
@@ -1345,7 +2283,19 @@
 "how": "Amex careers portal",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.americanexpress.com/en-in/careers"
+"source": "https://www.americanexpress.com/en-in/careers",
+"skills": [
+"Python",
+"SQL",
+"Statistics",
+"ML/AI"
+],
+"location": [
+"Delhi NCR",
+"Bengaluru"
+],
+"prep": "Practise SQL and Python; revise logistic regression and credit-risk modelling.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – tech",
@@ -1362,7 +2312,19 @@
 "how": "Official portals",
 "status": "Unknown",
 "verified": "N",
-"source": "https://careers.mastercard.com"
+"source": "https://careers.mastercard.com",
+"skills": [
+"Python",
+"SQL",
+"ML/AI",
+"Statistics"
+],
+"location": [
+"Bengaluru",
+"Pune"
+],
+"prep": "Build a payments or fraud-analytics project; practise Python/SQL and ML basics.",
+"added": "2026-12-02"
 },
 {
 "category": "Corporate – tech",
@@ -1379,7 +2341,20 @@
 "how": "Official portals",
 "status": "Unknown",
 "verified": "N",
-"source": "https://www.amazon.jobs"
+"source": "https://www.amazon.jobs",
+"skills": [
+"Python",
+"SQL",
+"ML/AI",
+"Statistics"
+],
+"location": [
+"Bengaluru",
+"Hyderabad",
+"Chennai"
+],
+"prep": "Practise DSA-style coding, SQL and ML interviews; build an end-to-end ML project.",
+"added": "2026-12-02"
 },
 {
 "category": "Competitions & programmes",
@@ -1396,7 +2371,19 @@
 "how": "Unstop (if institute eligible)",
 "status": "Closed-next cycle",
 "verified": "N",
-"source": "https://unstop.com"
+"source": "https://unstop.com",
+"skills": [
+"Python",
+"SQL",
+"Statistics",
+"ML/AI"
+],
+"location": [
+"Delhi NCR",
+"Remote"
+],
+"prep": "Practise Python/SQL and credit-risk modelling; ask Amex to add SSE to the invite list.",
+"added": "2026-12-02"
 },
 {
 "category": "Competitions & programmes",
@@ -1413,7 +2400,18 @@
 "how": "careers.jpmorgan.com",
 "status": "Upcoming",
 "verified": "Y",
-"source": "https://www.jpmorganchase.com/news-stories/code-for-good"
+"source": "https://www.jpmorganchase.com/news-stories/code-for-good",
+"skills": [
+"Python",
+"SQL"
+],
+"location": [
+"Mumbai",
+"Bengaluru",
+"Hyderabad"
+],
+"prep": "Practise coding and team problem-solving; register when the India call opens.",
+"added": "2026-12-02"
 },
 {
 "category": "Competitions & programmes",
@@ -1430,7 +2428,17 @@
 "how": "Unstop / tata.com",
 "status": "Closed-next cycle",
 "verified": "Y",
-"source": "https://www.tata.com/tic"
+"source": "https://www.tata.com/tic",
+"skills": [
+"Writing",
+"Excel",
+"ML/AI"
+],
+"location": [
+"Remote"
+],
+"prep": "Prepare a clear idea pitch with a simple data story; follow the Tata Imagination Challenge page for rounds.",
+"added": "2026-12-02"
 },
 {
 "category": "Competitions & programmes",
@@ -1447,7 +2455,735 @@
 "how": "Register on platform",
 "status": "Rolling",
 "verified": "N",
-"source": "https://www.kaggle.com/competitions"
+"source": "https://www.kaggle.com/competitions",
+"skills": [
+"Python",
+"R",
+"ML/AI",
+"SQL"
+],
+"location": [
+"Remote"
+],
+"prep": "Join live competitions and publish notebooks on GitHub; keep a portfolio of 2–3 finished projects.",
+"added": "2026-12-02"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "Weiss Fund (University of Chicago)",
+"programme": "Kabir Banerjee Predoctoral Fellowship",
+"link": "https://weissfund.uchicago.edu/kabir-banerjee-predoctoral-fellowship/",
+"for": "Final-yr job / fellowship",
+"eligibility": "Bachelor's or Master's from a university in a low or lower-middle-income country (India qualifies); strong maths; GRE Quant above 160 or the Fund's own test",
+"fit": "High – a funded route into 2-year predoc posts at top US/foreign universities, designed for students like ours",
+"window": "2026–27 cycle closed (deadline was 24 Jul 2026); 2027–28 dates 'to be announced soon'",
+"deadline": "~Mid-2027 (expected)",
+"duration": "2-year predoc position at a partner university",
+"stipend": "Paid by host university (Weiss Fund subsidises the host)",
+"how": "Online application (CV, transcripts) in one sitting; choose Track 1 (GRE in hand) or Track 2 (GRE pending); letters requested later",
+"status": "Closed-next cycle",
+"verified": "Y",
+"source": "https://weissfund.uchicago.edu/kabir-banerjee-predoctoral-fellowship/",
+"skills": [
+"Econometrics",
+"Statistics",
+"Stata",
+"R",
+"Python"
+],
+"location": [
+"Abroad"
+],
+"prep": "Take the GRE early and aim for Quant 165+; keep a clean Stata/R project on GitHub. Final-years graduating May 2027 can apply in the next cycle.",
+"added": "2026-12-03"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "PREDOC consortium",
+"programme": "PREDOC.org job board (predoc RA posts worldwide)",
+"link": "https://predoc.org/opportunities",
+"for": "Final-yr job / fellowship",
+"eligibility": "Full-time posts; usually a bachelor's or master's by start date; visa sponsorship varies by listing (some US-only, many international)",
+"fit": "High – single board for predoc RA jobs at universities, Fed banks and think tanks, including India and remote posts",
+"window": "Year-round; most US/EU predoc posts for mid-2027 starts are advertised Oct 2026 – Mar 2027",
+"deadline": "Rolling (each listing has its own date)",
+"duration": "Usually 1–2 years",
+"stipend": "Salaried (varies by employer)",
+"how": "Filter by region (India, International, Remote); apply separately to each employer; sign up for email alerts",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://predoc.org/opportunities",
+"skills": [
+"Econometrics",
+"Stata",
+"R",
+"Python",
+"Writing"
+],
+"location": [
+"Abroad",
+"Remote",
+"Other India"
+],
+"prep": "Check each listing's visa line before applying. Prepare a CV, transcript, a short writing sample and expect a Stata/R data task.",
+"added": "2026-12-03"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "University of Zurich – Dept of Economics",
+"programme": "Pre-Doctoral Program – Global Talent Common Application",
+"link": "https://econ.uzh.ch/en/study/predoc.html",
+"for": "Final-yr job / fellowship",
+"eligibility": "Qualified applicants from low- and middle-income countries (India eligible); aimed at students planning an economics PhD",
+"fit": "High – dedicated track for LMIC graduates; shortlisted pool is used by faculty to hire predocs",
+"window": "Rolling, reviewed in batches (2026 batches were Jan and May)",
+"deadline": "Rolling (next batch date on jobs.uzh.ch)",
+"duration": "Typically 1–2 years",
+"stipend": "Salaried (Swiss university scale)",
+"how": "Apply via the Global Talent Common Application on jobs.uzh.ch; also apply directly to individual professors' predoc postings",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://econ.uzh.ch/en/study/predoc.html",
+"skills": [
+"Econometrics",
+"Statistics",
+"Stata",
+"R",
+"Python"
+],
+"location": [
+"Abroad"
+],
+"prep": "Apply to both paths (common pool + individual professors). Recommendation letters are due about 10 days after the batch deadline.",
+"added": "2026-12-03"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "Centre for Social and Behaviour Change (CSBC), Ashoka University",
+"programme": "Pre-Doctoral Fellow (NITI Aayog Behavioural Insights Unit)",
+"link": "https://csbc.org.in/career/pre-doctoral-fellow-research-associate-senior-research-associate-equivalent.php",
+"for": "Final-yr job / fellowship",
+"eligibility": "Bachelor's/Master's in economics, statistics or related field; fresh graduates welcome; must aim for a PhD",
+"fit": "High – explicitly a predoc for fresh economics graduates; Stata-heavy applied research with NITI Aayog",
+"window": "Rolling",
+"deadline": "Rolling (apply early)",
+"duration": "Full-time, multi-year predoc",
+"stipend": "Not stated (RA/Senior RA equivalent)",
+"how": "Email careersatcsbc@ashoka.edu.in and csbc-niti-biu@ashoka.edu.in, subject 'PreDoc_CSBC NITI BIU_Name'; one PDF with 1-page cover letter + CV, plus a writing sample",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://csbc.org.in/career/pre-doctoral-fellow-research-associate-senior-research-associate-equivalent.php",
+"skills": [
+"Stata",
+"Econometrics",
+"Writing",
+"Field work"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Highlight Stata work in the cover letter; send a term paper or dissertation chapter as the writing sample. oTree/z-Tree is a plus.",
+"added": "2026-12-03"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "World Bank – DIME (Development Impact)",
+"programme": "Research Assistant / Field Coordinator batch recruitment",
+"link": "https://www.worldbank.org/en/about/unit/unit-dec/impactevaluation/JobOpenings",
+"for": "Final-yr job / fellowship",
+"eligibility": "Economics/data graduates for RA roles; India-based field coordinator roles (Hindi often required); check each drive's experience line",
+"fit": "Medium-High – impact-evaluation RA work with strong data and Stata/R training; India projects recur",
+"window": "Two batch drives a year (spring ~Mar–May, fall ~Sep–Oct)",
+"deadline": "~Spring 2027 drive (expected)",
+"duration": "Short-term consultant contracts, often renewed",
+"stipend": "Consultant daily fee (World Bank STC rates)",
+"how": "Apply through the DIME recruitment portal linked from the job ad; subscribe to DIME job alerts",
+"status": "Upcoming",
+"verified": "N",
+"source": "https://www.worldbank.org/en/about/unit/unit-dec/impactevaluation/JobOpenings",
+"skills": [
+"Stata",
+"R",
+"Econometrics",
+"Field work",
+"Python"
+],
+"location": [
+"Other India",
+"Remote"
+],
+"prep": "Subscribe to DIME alerts now. Brush up Stata/R data cleaning; DIME uses a coding test.",
+"added": "2026-12-03"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "Good Business Lab",
+"programme": "Research Associate (labour and firm research)",
+"link": "https://goodbusinesslab.org/careers/",
+"for": "Final-yr job / fellowship",
+"eligibility": "Bachelor's/Master's in economics or related field; strong quantitative skills (check each posting for experience)",
+"fit": "Medium-High – applied labour/firm economics RA work in India, good predoc stepping stone",
+"window": "Rolling; posts also appear on the J-PAL careers board",
+"deadline": "Rolling",
+"duration": "Usually 1–2 years",
+"stipend": "Salaried (not stated)",
+"how": "Apply via the Good Business Lab careers page or the J-PAL job board listing",
+"status": "Rolling",
+"verified": "N",
+"source": "https://www.povertyactionlab.org/careers/research-associate-good-business-lab-job-105625",
+"skills": [
+"Stata",
+"R",
+"Econometrics",
+"Field work"
+],
+"location": [
+"Bengaluru",
+"Delhi NCR"
+],
+"prep": "Read a couple of GBL working papers; prepare for a Stata/R data task and a short writing test.",
+"added": "2026-12-03"
+},
+{
+"category": "Pre-doc & academic research",
+"org": "CAFRAL (set up by RBI)",
+"programme": "Research Associate / research programme roles",
+"link": "https://cafral.org.in/current-openings/recruitment-post-research-program-coordinator",
+"for": "Final-yr job / fellowship",
+"eligibility": "Master's in economics/finance/statistics; strong econometrics and coding (check each posting)",
+"fit": "Medium-High – central-bank-linked financial research in Mumbai, well regarded for PhD applications",
+"window": "Rolling, as projects open",
+"deadline": "Rolling",
+"duration": "1–2 years (contract)",
+"stipend": "Not stated",
+"how": "Watch CAFRAL 'Current Openings' and apply as instructed in each notice",
+"status": "Rolling",
+"verified": "N",
+"source": "https://cafral.org.in/current-openings/recruitment-post-research-program-coordinator",
+"skills": [
+"Econometrics",
+"Stata",
+"Python",
+"Finance"
+],
+"location": [
+"Mumbai"
+],
+"prep": "Read recent CAFRAL working papers on banking/credit; prepare a finance-econometrics project to discuss.",
+"added": "2026-12-03"
+},
+{
+"category": "Government & regulators",
+"org": "Reserve Bank of India",
+"programme": "Research Internship (DEPR / DSIM / FSD / International Dept)",
+"link": "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3496",
+"for": "Final-yr job / fellowship",
+"eligibility": "Completed postgraduate degree in Economics/Statistics/Finance or MBA; no work experience needed; programming needed for DEPR",
+"fit": "High – paid central-bank research post for fresh econ/stat postgraduates; ML and applied econometrics are listed as desirable",
+"window": "Jan–May for a 1 July start; Jul–Nov for a 1 January start",
+"deadline": "~31 May 2027 for the 1 July 2027 batch (per scheme rules)",
+"duration": "6 months, extendable up to 2 years",
+"stipend": "Rs 45,000/month",
+"how": "Email CV, references, statement of purpose and the prescribed form to the department (e.g. deprinterns@rbi.org.in, dsiminterns@rbi.org.in); interview if shortlisted",
+"status": "Upcoming",
+"verified": "Y",
+"source": "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3496",
+"skills": [
+"Econometrics",
+"Python",
+"R",
+"Statistics",
+"Writing"
+],
+"location": [
+"Mumbai"
+],
+"prep": "Write a focused SOP tied to one department's research; show a macro or banking data project. Max 20 interns a year, so apply in the Jan–May 2027 window.",
+"added": "2026-12-03"
+},
+{
+"category": "Government & regulators",
+"org": "Reserve Bank of India",
+"programme": "Grade B (DR) Officer – DEPR / DSIM streams",
+"link": "https://www.rbi.org.in/scripts/BS_ViewContent.aspx?Id=4997",
+"for": "Final-yr job / fellowship",
+"eligibility": "Master's in Economics/Econometrics/Quantitative Economics etc. (DEPR) or Statistics-type degrees (DSIM); age 21–30; check marks cut-off in notification",
+"fit": "High – the premier economist/statistician officer job; M.Sc. Economics (Data Science) fits DEPR",
+"window": "Notification usually Apr–May; Phase I ~June, Phase II ~July (2026 cycle)",
+"deadline": "~Apr–May 2027 (expected)",
+"duration": "Permanent job",
+"stipend": "Grade B officer pay scale",
+"how": "Online application on RBI Opportunities when notified; 2-phase written exam + interview",
+"status": "Upcoming",
+"verified": "N",
+"source": "https://www.rbi.org.in/scripts/BS_ViewContent.aspx?Id=4997",
+"skills": [
+"Econometrics",
+"Statistics",
+"Writing",
+"Finance"
+],
+"location": [
+"Mumbai",
+"Other India"
+],
+"prep": "Start exam prep now (economics descriptive papers, English writing). Check DEPR vs DSIM degree list in the 2027 notification.",
+"added": "2026-12-03"
+},
+{
+"category": "Government & regulators",
+"org": "SEBI",
+"programme": "Officer Grade A (Assistant Manager) – Research stream",
+"link": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp",
+"for": "Final-yr job / fellowship",
+"eligibility": "Master's in Economics/Commerce/Finance/Statistics/Econometrics etc. (check notification); age limit applies",
+"fit": "Medium-High – regulator research cadre; different from SEBI's internships and YPP already on the board",
+"window": "Notified irregularly (recent cycles mid-year)",
+"deadline": "Unknown (watch SEBI careers)",
+"duration": "Permanent job",
+"stipend": "Grade A officer pay scale",
+"how": "Online application when notified; Phase I/II exams + interview",
+"status": "Unknown",
+"verified": "N",
+"source": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp",
+"skills": [
+"Econometrics",
+"Statistics",
+"Finance",
+"Writing"
+],
+"location": [
+"Mumbai"
+],
+"prep": "Prepare securities-market basics and descriptive economics answers; check the Research-stream degree list when notified.",
+"added": "2026-12-03"
+},
+{
+"category": "Government & regulators",
+"org": "PFRDA",
+"programme": "Officer Grade A (Assistant Manager) – Research stream",
+"link": "https://www.pfrda.org.in/",
+"for": "Final-yr job / fellowship",
+"eligibility": "Postgraduate in Economics/Statistics/Finance-type subjects for Research stream (check official notification); age limit applies",
+"fit": "Medium – pension regulator; very few Research-stream posts (2 in 2026)",
+"window": "2026 window was 3–24 Sep 2026 (Advt 03/2026)",
+"deadline": "~Sep 2027 (expected)",
+"duration": "Permanent job",
+"stipend": "Grade A officer pay scale",
+"how": "Online application on pfrda.org.in careers when notified; Phase I and II exams + interview",
+"status": "Closed-next cycle",
+"verified": "N",
+"source": "https://www.adda247.com/jobs/pfrda-grade-a-notification-2026/",
+"skills": [
+"Econometrics",
+"Statistics",
+"Finance"
+],
+"location": [
+"Delhi NCR"
+],
+"prep": "Use the same preparation as RBI/SEBI Grade A; read about NPS and pension economics.",
+"added": "2026-12-03"
+},
+{
+"category": "Corporate – finance & ratings",
+"org": "State Bank of India",
+"programme": "Summer Internship (Strategic Training Unit)",
+"link": "https://sbi.bank.in/web/strategic-training-unit/summer-internship",
+"for": "1st-yr summer intern",
+"eligibility": "Full-time students at UGC/AICTE-approved institutes whose course requires an external internship; selection by interview",
+"fit": "Medium – large bank exposure; ask for a placement in an economics, risk or analytics department",
+"window": "Apply a few months before summer (contact the circle's L&D department)",
+"deadline": "Rolling (check with Maharashtra circle L&D)",
+"duration": "Summer project (length set by circle)",
+"stipend": "Only for listed institutes; paid after report submission",
+"how": "Send application, CV, institute request letter and KYC to L&D at the Local Head Office of your circle (Maharashtra circle for Pune); Corporate Centre departments via their HR head",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://sbi.bank.in/web/strategic-training-unit/summer-internship",
+"skills": [
+"Excel",
+"Finance",
+"Statistics"
+],
+"location": [
+"Mumbai",
+"Pune",
+"Other India"
+],
+"prep": "Get the institute letter ready by January; name a target area (SBI Research/Economic Research, risk, analytics) in the request.",
+"added": "2026-12-03"
+},
+{
+"category": "Corporate – finance & ratings",
+"org": "National Stock Exchange (NSE)",
+"programme": "Internships and research/analyst openings",
+"link": "https://www.nseindia.com/static/careers-at-nse/jobs",
+"for": "Both",
+"eligibility": "Check each posting; research intern roles have gone to economics students; most analyst jobs need experience",
+"fit": "Medium – market data and economic research exposure; openings are irregular",
+"window": "Irregular (careers page showed no active vacancies at last check)",
+"deadline": "Unknown",
+"duration": "Internships ~2 months; jobs permanent",
+"stipend": "Intern stipend reported ~Rs 12,000/month (unverified)",
+"how": "Watch NSE careers page; NSE's older guidance is to email career@nse.co.in with role and location in the subject",
+"status": "Unknown",
+"verified": "N",
+"source": "https://www.nseindia.com/static/careers-at-nse/jobs",
+"skills": [
+"Finance",
+"Python",
+"Excel",
+"Econometrics"
+],
+"location": [
+"Mumbai"
+],
+"prep": "Build a small market-data project (returns, volatility, index analysis) to show; follow NSE's research and NSE–ISB initiatives.",
+"added": "2026-12-03"
+},
+{
+"category": "Corporate – finance & ratings",
+"org": "Acuity Knowledge Partners (Acuity Analytics)",
+"programme": "Analyst – research, credit and financial modelling",
+"link": "https://www.acuitykp.com/careers/",
+"for": "Final-yr job / fellowship",
+"eligibility": "Postgraduates in finance/economics; fresher campus roles advertised via CFA Society India campus drive (some roles need 1–3 yrs)",
+"fit": "Medium – investment research and macro-data roles for banks and funds; pick fresher postings only",
+"window": "Campus hiring JDs posted ~Feb (CFA Society India)",
+"deadline": "~Feb 2027 (expected)",
+"duration": "Full-time",
+"stipend": "Freshers ~Rs 4.7–5.5 LPA (third-party estimate)",
+"how": "Apply via Acuity careers page or campus drive; never pay a fee (Acuity's own scam warning)",
+"status": "Upcoming",
+"verified": "N",
+"source": "https://cfasocietyindia.org/wp-content/uploads/2026/02/Acuity-Analytics-JD-Analyst.pdf",
+"skills": [
+"Finance",
+"Excel",
+"Python",
+"Writing"
+],
+"location": [
+"Bengaluru",
+"Delhi NCR",
+"Mumbai"
+],
+"prep": "Practise a 3-statement model and an equity/credit write-up; macro-data roles value Python and Excel VBA.",
+"added": "2026-12-03"
+},
+{
+"category": "Data for good & open source",
+"org": "Google",
+"programme": "Google Summer of Code 2027",
+"link": "https://summerofcode.withgoogle.com/",
+"for": "1st-yr summer intern",
+"eligibility": "18+, student or open-source beginner, accepted into GSoC at most once before; individual proposals only",
+"fit": "Medium-High – remote paid open-source summer project; pick data/stats orgs (R Project, NumFOCUS, PyMC, statsmodels-type projects)",
+"window": "Orgs announced ~Feb; contributor applications ~mid-Mar to early Apr (2026: 18 Mar–2 Apr)",
+"deadline": "~Early Apr 2027 (expected)",
+"duration": "~90, 175 or 350 hours over the summer (extendable to 22 weeks)",
+"stipend": "Paid stipend (amount by project size and country)",
+"how": "Choose an organisation, talk to mentors on their channels, submit a project proposal on the GSoC site",
+"status": "Upcoming",
+"verified": "Y",
+"source": "https://developers.google.com/open-source/gsoc/faq",
+"skills": [
+"Python",
+"R",
+"Statistics",
+"ML/AI"
+],
+"location": [
+"Remote"
+],
+"prep": "From January, make 1–2 small pull requests to an R/Python stats project; draft the proposal with a mentor before the window.",
+"added": "2026-12-03"
+},
+{
+"category": "Data for good & open source",
+"org": "DataKind",
+"programme": "Volunteer data projects (DataCorps / DataDives)",
+"link": "https://www.datakind.org/volunteer",
+"for": "Both",
+"eligibility": "Anyone with data science skills; profile on Rosterfy; experience level depends on project",
+"fit": "Medium – unpaid but real social-sector data projects, remote, good portfolio material",
+"window": "Rolling calls for volunteers",
+"deadline": "Rolling",
+"duration": "Project-based (weeks to months, part-time)",
+"stipend": "Unpaid (volunteer)",
+"how": "Create a volunteer profile on datakind.rosterfy.com, then apply to project calls",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://www.datakind.org/volunteer",
+"skills": [
+"Python",
+"R",
+"SQL",
+"ML/AI",
+"Statistics"
+],
+"location": [
+"Remote"
+],
+"prep": "Fill the profile with concrete skills; join a virtual DataDive first to get noticed for longer projects.",
+"added": "2026-12-03"
+},
+{
+"category": "Data for good & open source",
+"org": "Wadhwani AI",
+"programme": "Impact Analytics Fellow / MERLI Fellow / Program Associate",
+"link": "https://wadhwaniai.org/careers",
+"for": "Final-yr job / fellowship",
+"eligibility": "Check each posting; measurement-and-evaluation fellowships suit economics/data graduates",
+"fit": "High – AI-for-public-good nonprofit; impact evaluation and analytics roles use econometrics and data skills directly",
+"window": "Rolling",
+"deadline": "Rolling",
+"duration": "Fellowship (fixed term) or full-time",
+"stipend": "Not stated",
+"how": "Apply via 'Apply Now' links (Zoho Recruit) on the careers page",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://wadhwaniai.org/careers",
+"skills": [
+"Econometrics",
+"Statistics",
+"Python",
+"R",
+"Field work"
+],
+"location": [
+"Delhi NCR",
+"Remote"
+],
+"prep": "Prepare an impact-evaluation example (RCT/DiD) and a dashboard or analysis of programme data.",
+"added": "2026-12-03"
+},
+{
+"category": "Data for good & open source",
+"org": "CivicDataLab",
+"programme": "Team roles in open data, public finance and climate data",
+"link": "https://civicdatalab.in/",
+"for": "Both",
+"eligibility": "Check each posting on their jobs site; works with social scientists, data analysts and engineers",
+"fit": "Medium-High – open budgets, public procurement and justice data; strong fit for econ + data skills",
+"window": "Rolling",
+"deadline": "Rolling",
+"duration": "Varies (internship or full-time)",
+"stipend": "Not stated",
+"how": "Use the 'join our team' jobs link on civicdatalab.in; also follow their Civic Days events",
+"status": "Rolling",
+"verified": "N",
+"source": "https://civicdatalab.in/",
+"skills": [
+"Python",
+"SQL",
+"R",
+"Writing"
+],
+"location": [
+"Delhi NCR",
+"Remote"
+],
+"prep": "Explore their open budgets/OpenCity data and build a small analysis using it to show in the application.",
+"added": "2026-12-03"
+},
+{
+"category": "Data for good & open source",
+"org": "Janaagraha",
+"programme": "Associate – Policy & Insights",
+"link": "https://www.janaagraha.org/careers/",
+"for": "Final-yr job / fellowship",
+"eligibility": "Not stated on page; check role description (some roles are senior)",
+"fit": "Medium – urban governance and municipal finance research; only junior 'Associate' posts suit freshers",
+"window": "Rolling",
+"deadline": "Rolling",
+"duration": "Full-time",
+"stipend": "Not stated",
+"how": "Email application to work@janaagraha.org with the role name",
+"status": "Rolling",
+"verified": "Y",
+"source": "https://www.janaagraha.org/careers/",
+"skills": [
+"Writing",
+"Excel",
+"Econometrics"
+],
+"location": [
+"Delhi NCR",
+"Bengaluru"
+],
+"prep": "Read their ASICS / municipal finance reports; prepare a short policy note using city budget data.",
+"added": "2026-12-03"
+},
+{
+"category": "Competitions & programmes",
+"org": "Ministry of Electronics & IT – IndiaAI Mission",
+"programme": "IndiaAI Fellowship (PG track)",
+"link": "https://fellowship.indiaai.gov.in",
+"for": "1st-yr summer intern",
+"eligibility": "Full-time Indian PG students in semester 1–3, at least three AI courses, CGPA 7.0+; AI-related project; institute endorsement letter",
+"fit": "Medium-High – up to Rs 2 lakh support for an AI project; our ML/AI courses may count (confirm)",
+"window": "Opened Oct 2026 for AY 2026–27",
+"deadline": "Reported 30 Nov 2026 (one listing says 31 Dec 2026) – check portal now",
+"duration": "Over the PG programme",
+"stipend": "Up to Rs 2 lakh in instalments",
+"how": "Apply on fellowship.indiaai.gov.in with endorsement letter, marksheets, photo and bank details",
+"status": "Unknown",
+"verified": "N",
+"source": "https://www.businesstoday.in/jobs/story/indiaai-fellowship-programme-opens-for-ay-2026-27-check-eligibility-funding-deadline-562251-2026-10-17",
+"skills": [
+"ML/AI",
+"Python",
+"Statistics"
+],
+"location": [
+"Remote",
+"Other India"
+],
+"prep": "Confirm with the portal whether the current window is still open; otherwise plan for the AY 2027–28 round in semester 3.",
+"added": "2026-12-03"
+},
+{
+"category": "Competitions & programmes",
+"org": "Reserve Bank of India",
+"programme": "HaRBInger global hackathon",
+"link": "https://fintech.rbi.org.in/FT_HaRBInger_2025.aspx",
+"for": "Both",
+"eligibility": "Teams/individuals building fintech solutions (check eligibility in the next edition's rules)",
+"fit": "Medium – RBI-run, high visibility; themes are fintech/RegTech, so pair with tech-savvy teammates",
+"window": "Past editions: registration opened Oct (2025 edition) and results in April",
+"deadline": "Unknown (no 2026 edition announced yet)",
+"duration": "Several months (proposal, build, demo)",
+"stipend": "Cash prizes for winners",
+"how": "Register on RBI's fintech portal when the next edition is announced",
+"status": "Unknown",
+"verified": "N",
+"source": "https://fintech.rbi.org.in/FT_HaRBInger_2025.aspx",
+"skills": [
+"Python",
+"ML/AI",
+"Finance"
+],
+"location": [
+"Remote",
+"Mumbai"
+],
+"prep": "Read the 2025 problem statements (tokenised KYC, offline CBDC, trust); watch RBI press releases for the next edition.",
+"added": "2026-12-03"
+},
+{
+"category": "Competitions & programmes",
+"org": "IMC Trading",
+"programme": "Prosperity global trading challenge",
+"link": "https://prosperity.imc.com/",
+"for": "Both",
+"eligibility": "University students (designed for STEM programmes); teams allowed",
+"fit": "Medium-High – online Python trading game with recruiter visibility at a top quant firm; good for quant/finance-minded students",
+"window": "Prosperity 4 began 14 Apr 2026; Prosperity 5 expected ~Apr 2027",
+"deadline": "~Mar–Apr 2027 (expected)",
+"duration": "About 2–3 weeks, 5 rounds",
+"stipend": "USD 50K prize pool (2026)",
+"how": "Register on prosperity.imc.com; subscribe for Prosperity 5 alerts",
+"status": "Upcoming",
+"verified": "Y",
+"source": "https://www.imc.com/ap/prosperity",
+"skills": [
+"Python",
+"Statistics",
+"Finance"
+],
+"location": [
+"Remote"
+],
+"prep": "Practise market-making and simple options pricing in Python; read past participants' write-ups on GitHub.",
+"added": "2026-12-03"
+},
+{
+"category": "Corporate – analytics & consulting",
+"org": "Gramener",
+"programme": "Data Analyst / Analytics Consulting Intern",
+"link": "https://gramener.com/careers/",
+"for": "Both",
+"eligibility": "Students and fresh graduates; SQL, dashboards and data storytelling",
+"fit": "Medium-High – data storytelling and analytics consulting; fits econ + data profiles",
+"window": "Rolling",
+"deadline": "Rolling",
+"duration": "Internships (typically 2–6 months); full-time for freshers",
+"stipend": "~Rs 17–45K/month reported (unverified)",
+"how": "Apply via Gramener careers page or LinkedIn; some roles ask for CV by email to careers@gramener.com",
+"status": "Rolling",
+"verified": "N",
+"source": "https://myinternships.in/job/gramener-data-analyst-intern-pune-704f8a",
+"skills": [
+"SQL",
+"Python",
+"Excel",
+"Statistics"
+],
+"location": [
+"Bengaluru",
+"Hyderabad",
+"Pune"
+],
+"prep": "Build one public dashboard/story with Indian economic data (e.g. MoSPI, RBI DBIE) and link it in the CV.",
+"added": "2026-12-03"
+},
+{
+"category": "Corporate – analytics & consulting",
+"org": "Principal Global Services (Pune)",
+"programme": "Trainee Actuarial Analyst / analytics roles",
+"link": "https://www.principal.com/about-us/careers",
+"for": "Final-yr job / fellowship",
+"eligibility": "Maths/stats-related degree; actuarial exams (CS/CM) passed preferred; 0–1 yr experience",
+"fit": "Low – Pune-based but actuarial roles favour students with actuarial exams",
+"window": "Rolling",
+"deadline": "Rolling",
+"duration": "Full-time",
+"stipend": "Not stated (~Rs 5.5 LPA reported, unverified)",
+"how": "Apply via Principal careers site; search 'Pune' and 'Trainee'",
+"status": "Rolling",
+"verified": "N",
+"source": "https://www.foundit.in/job/trainee-actuarial-analyst-principal-global-services-pune-40945377",
+"skills": [
+"R",
+"Excel",
+"Statistics",
+"Finance"
+],
+"location": [
+"Pune",
+"Hyderabad"
+],
+"prep": "Only apply if you have cleared or are taking an IFoA/IAI exam; show R/VBA skills.",
+"added": "2026-12-03"
+},
+{
+"category": "Corporate – analytics & consulting",
+"org": "eClerx",
+"programme": "Analyst – financial markets operations (walk-in drives)",
+"link": "https://eclerx.com/careers/",
+"for": "Final-yr job / fellowship",
+"eligibility": "Graduates/postgraduates with finance knowledge; freshers accepted",
+"fit": "Low – Pune-based and hires freshers fast, but mostly back/middle-office work, some night shifts and a 1-yr training agreement",
+"window": "Frequent walk-ins in Pune and Mumbai (e.g. Oct 2026)",
+"deadline": "Rolling",
+"duration": "Full-time",
+"stipend": "~Rs 3.5–4.3 LPA reported (unverified)",
+"how": "Apply via eClerx careers page or attend a listed walk-in drive",
+"status": "Rolling",
+"verified": "N",
+"source": "https://foundthejob.com/eclerx-walk-in-drive-in-pune-2026/",
+"skills": [
+"Excel",
+"Finance"
+],
+"location": [
+"Pune",
+"Mumbai"
+],
+"prep": "Treat as a fallback; check shift timings and the training-agreement terms before accepting.",
+"added": "2026-12-03"
 }
 ]
 }

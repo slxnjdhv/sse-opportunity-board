@@ -62,6 +62,11 @@ select,input[type=search]{font:inherit;font-size:14px;padding:8px 10px;border:1p
 .chip.Rolling{background:var(--accent-soft);color:var(--accent)}
 .chip.Upcoming{background:var(--warn-soft);color:var(--warn)}
 .chip.fitHigh{background:var(--accent-soft);color:var(--accent)}
+.chip.new{background:var(--hot);color:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:4px}
+.tag{font:500 12px var(--mono);padding:1px 7px;border-radius:5px;border:1px solid var(--line);color:var(--muted);background:var(--bg)}
+.acts a.cal,.acts a.wa{color:var(--fg);background:var(--bg);border-color:var(--line)}
+.acts a.wa{color:#1a6b3a}
 dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 14px;margin:6px 0 0;font-size:14px;padding-top:10px;border-top:1px solid var(--line)}
 dt{color:var(--muted);font-size:13px}
 dd{margin:0;overflow-wrap:anywhere}
@@ -107,10 +112,13 @@ dd a{color:var(--accent);overflow-wrap:anywhere}
       <div class="f"><label for="cat">Category</label><select id="cat"></select></div>
       <div class="f"><label for="who">For</label><select id="who"><option value="">Everyone</option><option value="1st">1st-year summer intern</option><option value="Final">Final-year job / fellowship</option><option value="Alumni">Alumni (1+ yr experience)</option></select></div>
       <div class="f"><label for="st">Status</label><select id="st"></select></div>
+      <div class="f"><label for="skill">Skill</label><select id="skill"></select></div>
+      <div class="f"><label for="loc">Location</label><select id="loc"></select></div>
       <div class="f"><label for="fit">Fit</label><select id="fit"><option value="">Any</option><option value="High">High</option><option value="Med">Medium</option><option value="Low">Low</option></select></div>
       <div class="f"><label for="sort">Sort</label><select id="sort"><option value="due">Deadline first</option><option value="fit">Best fit first</option><option value="org">Organisation A–Z</option></select></div>
       <button class="btn ghost" id="reset" type="button">Clear filters</button>
       <button class="btn" id="copy" type="button">Copy as table</button>
+      <button class="btn ghost" id="ics" type="button">Download all deadlines (.ics)</button>
     </div>
     <div class="count" id="count"></div>
     <div class="list" id="list"><div class="empty">Loading opportunities…</div></div>
@@ -130,6 +138,19 @@ const days=r=>{const d=parseD(r.deadline);return d?Math.round((d-today)/864e5):n
 const fitRank=f=>/^high/i.test(f)?0:/^med/i.test(f)?1:/^low/i.test(f)?2:3;
 const fitKey=f=>(/^(high|med|low)/i.exec(f||"")||[""])[0].replace(/^./,c=>c.toUpperCase());
 function effStatus(r){const n=days(r);if(n!==null&&n<0&&r.status==="Open")return"Closed-next cycle";return r.status||"Unknown"}
+const BOARD="https://slxnjdhv.github.io/sse-opportunity-board/";
+const isNew=r=>{const a=parseD(r.added),l=parseD(META.launch);if(!a||(l&&a<=l))return false;const n=(today-a)/864e5;return n>=0&&n<=7};
+const ymd=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0");
+function gcal(r){const d=parseD(r.deadline);if(!d)return"";const e=new Date(d);e.setDate(e.getDate()+1);
+  const p=new URLSearchParams({action:"TEMPLATE",text:`Deadline: ${r.programme} (${r.org})`,dates:`${ymd(d)}/${ymd(e)}`,details:`${r.how||""}\nApply: ${r.link||""}\nBoard: ${BOARD}`});
+  return"https://calendar.google.com/calendar/render?"+p.toString()}
+function wa(r){const d=parseD(r.deadline);const t=`*${r.programme}* – ${r.org}\nFor: ${r.for}\nDeadline: ${d?fmt(d):r.deadline}\nWho can apply: ${r.eligibility}\nApply: ${r.link}\nMore: ${BOARD}`;return"https://wa.me/?text="+encodeURIComponent(t)}
+const icsEsc=s=>String(s||"").replace(/[\\;,]/g,m=>"\\"+m).replace(/\n/g,"\\n");
+function icsFor(rows){const out=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//SSE Opportunity Board//EN","CALSCALE:GREGORIAN"];
+  rows.forEach(r=>{const d=parseD(r.deadline);if(!d)return;const e=new Date(d);e.setDate(e.getDate()+1);
+    out.push("BEGIN:VEVENT","UID:"+ymd(d)+"-"+(r.org+r.programme).replace(/[^a-z0-9]/gi,"").slice(0,40)+"@sse-board","DTSTAMP:"+ymd(new Date())+"T000000Z","DTSTART;VALUE=DATE:"+ymd(d),"DTEND;VALUE=DATE:"+ymd(e),"SUMMARY:"+icsEsc("Deadline: "+r.programme+" ("+r.org+")"),"DESCRIPTION:"+icsEsc((r.how||"")+"\nApply: "+(r.link||"")),"URL:"+(r.link||BOARD),"BEGIN:VALARM","TRIGGER:-P3D","ACTION:DISPLAY","DESCRIPTION:"+icsEsc("3 days left: "+r.programme),"END:VALARM","END:VEVENT")});
+  out.push("END:VCALENDAR");return out.join("\r\n")}
+function icsHref(rows){return"data:text/calendar;charset=utf-8,"+encodeURIComponent(icsFor(rows))}
 const fmt=d=>d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
 
 function dueCell(r){const n=days(r);
@@ -147,6 +168,9 @@ function matches(r){
   if(w==="Alumni"&&!/alumni/i.test(r.for))return false;
   if($("#st").value&&effStatus(r)!==$("#st").value)return false;
   if($("#fit").value&&fitKey(r.fit)!==$("#fit").value)return false;
+  if($("#skill").value&&!(r.skills||[]).includes($("#skill").value))return false;
+  if($("#loc").value&&!(r.location||[]).includes($("#loc").value))return false;
+  if(activeStat==="new"&&!isNew(r))return false;
   if(activeStat==="soon"){const n=days(r);if(n===null||n<0||n>30)return false}
   if(activeStat==="open"&&!["Open","Rolling"].includes(effStatus(r)))return false;
   if(activeStat==="upcoming"&&effStatus(r)!=="Upcoming")return false;
@@ -168,7 +192,7 @@ function render(){
       <div class="main">
         <div class="org">${esc(r.org)} · ${esc(r.category)}</div>
         <div class="prog">${r.link?`<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.programme)}</a>`:esc(r.programme)}</div>
-        <div class="chips"><span class="chip ${esc(st.split(/[ -]/)[0])}">${esc(st)}</span><span class="chip">${esc(r.for)}</span><span class="chip ${fitKey(r.fit)==="High"?"fitHigh":""}">${fitKey(r.fit)||"Unrated"} fit</span></div>
+        <div class="chips">${isNew(r)?`<span class="chip new">New this week</span>`:""}<span class="chip ${esc(st.split(/[ -]/)[0])}">${esc(st)}</span><span class="chip">${esc(r.for)}</span><span class="chip ${fitKey(r.fit)==="High"?"fitHigh":""}">${fitKey(r.fit)||"Unrated"} fit</span></div>
         <dl>
           <dt>Who can apply</dt><dd>${esc(r.eligibility)}</dd>
           <dt>Why it fits</dt><dd>${esc(r.fit)}</dd>
@@ -177,10 +201,13 @@ function render(){
           <dt>Duration</dt><dd>${esc(r.duration)}</dd>
           <dt>Stipend / pay</dt><dd>${esc(r.stipend)}</dd>
           <dt>How to apply</dt><dd>${esc(r.how)}</dd>
+          ${r.prep?`<dt>How to prepare</dt><dd>${esc(r.prep)}</dd>`:""}
+          ${(r.skills||[]).length?`<dt>Skills used</dt><dd class="tags">${r.skills.map(s=>`<span class="tag">${esc(s)}</span>`).join("")}</dd>`:""}
+          ${(r.location||[]).length?`<dt>Location</dt><dd>${esc(r.location.join(", "))}</dd>`:""}
           <dt>Official link</dt><dd>${r.link?`<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.link)}</a>`:"—"}</dd>
           ${r.source&&r.source!==r.link?`<dt>Source</dt><dd><a href="${esc(r.source)}" target="_blank" rel="noopener">${esc(r.source)}</a></dd>`:""}
         </dl>
-        <div class="acts">${r.link?`<a class="apply" href="${esc(r.link)}" target="_blank" rel="noopener">Apply / official page</a>`:""}${r.source&&r.source!==r.link?`<a class="src" href="${esc(r.source)}" target="_blank" rel="noopener">View source</a>`:""}</div>
+        <div class="acts">${r.link?`<a class="apply" href="${esc(r.link)}" target="_blank" rel="noopener">Apply / official page</a>`:""}${r.source&&r.source!==r.link?`<a class="src" href="${esc(r.source)}" target="_blank" rel="noopener">View source</a>`:""}${parseD(r.deadline)&&days(r)>=0?`<a class="cal" href="${esc(gcal(r))}" target="_blank" rel="noopener">Add to Google Calendar</a><a class="cal" href="${esc(icsHref([r]))}" download="deadline.ics">Phone calendar (.ics)</a>`:""}<a class="wa" href="${esc(wa(r))}" target="_blank" rel="noopener">Share on WhatsApp</a></div>
       </div>
       <div class="ver ${/^y/i.test(r.verified)?"y":""}">${/^y/i.test(r.verified)?"Checked on official site":"Check official site"}</div>
     </article>`}).join(""):`<div class="empty">No opportunities match these filters. Clear the filters to see all ${DATA.length}.</div>`;
@@ -191,7 +218,8 @@ function renderStats(){
   const soon=DATA.filter(r=>{const n=days(r);return n!==null&&n>=0&&n<=30}).length;
   const up=DATA.filter(r=>effStatus(r)==="Upcoming").length;
   const hi=DATA.filter(r=>fitKey(r.fit)==="High").length;
-  const tiles=[["","All opportunities",DATA.length],["soon","Deadline within 30 days",soon,"hot"],["open","Open or rolling now",open],["upcoming","Opening soon",up],["high","High fit for M.Sc. DS",hi]];
+  const nw=DATA.filter(isNew).length;
+  const tiles=[["","All opportunities",DATA.length],["new","New this week",nw,nw?"hot":""],["soon","Deadline within 30 days",soon,"hot"],["open","Open or rolling now",open],["upcoming","Opening soon",up],["high","High fit for M.Sc. DS",hi]];
   $("#stats").innerHTML=tiles.map(([k,l,v,c])=>`<button type="button" class="stat ${c||""}" data-k="${k}" aria-pressed="${activeStat===k}"><b>${v}</b><span>${l}</span></button>`).join("");
   $("#stats").querySelectorAll(".stat").forEach(b=>b.onclick=()=>{activeStat=b.dataset.k;renderStats();render()});
   const wk=sorted(DATA.filter(r=>{const n=days(r);return n!==null&&n>=0&&n<=30}));
@@ -202,17 +230,26 @@ function renderStats(){
 function fillSelect(id,vals,label){$(id).innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join("")}
 
 $("#copy").onclick=()=>{
-  const cols=[["category","Category"],["org","Organisation"],["programme","Programme"],["link","Link"],["for","For"],["eligibility","Eligibility"],["fit","Fit"],["window","Window"],["deadline","Next deadline"],["duration","Duration"],["stipend","Stipend"],["how","How to apply"],["status","Status"],["verified","Verified official"],["source","Source"]];
+  const cols=[["category","Category"],["org","Organisation"],["programme","Programme"],["link","Link"],["for","For"],["eligibility","Eligibility"],["fit","Fit"],["window","Window"],["deadline","Next deadline"],["duration","Duration"],["stipend","Stipend"],["how","How to apply"],["status","Status"],["verified","Verified official"],["source","Source"],["skills","Skills"],["location","Location"],["prep","How to prepare"],["added","Added on"]];
   const rows=sorted(DATA.filter(matches));
-  const tsv=[cols.map(c=>c[1]).join("\t"),...rows.map(r=>cols.map(c=>c[0]==="status"?effStatus(r):String(r[c[0]]??"").replace(/[\t\n]/g," ")).join("\t"))].join("\n");
+  const tsv=[cols.map(c=>c[1]).join("\t"),...rows.map(r=>cols.map(c=>c[0]==="status"?effStatus(r):[].concat(r[c[0]]??"").join(", ").replace(/[\t\n]/g," ")).join("\t"))].join("\n");
   const done=m=>{$("#toast").textContent=m;$("#toast").hidden=false;setTimeout(()=>$("#toast").hidden=true,2200)};
   navigator.clipboard.writeText(tsv).then(()=>done(`Copied ${rows.length} rows. Paste into Google Sheets or Excel.`)).catch(()=>done("Copy was blocked by this browser. Select the rows and copy them by hand."));
 };
-$("#reset").onclick=()=>{["#q","#cat","#who","#st","#fit"].forEach(s=>$(s).value="");activeStat="";renderStats();render()};
-["#q","#cat","#who","#st","#fit","#sort"].forEach(s=>$(s).addEventListener("input",render));
+$("#ics").onclick=()=>{const rows=DATA.filter(r=>{const n=days(r);return n!==null&&n>=0});
+  const a=document.createElement("a");a.href=icsHref(rows);a.download="sse-deadlines.ics";document.body.appendChild(a);a.click();a.remove();
+  $("#toast").textContent=`Downloaded ${rows.length} upcoming deadlines with 3-day reminders. Open the file to add them to a calendar.`;$("#toast").hidden=false;setTimeout(()=>$("#toast").hidden=true,3500)};
+$("#reset").onclick=()=>{["#q","#cat","#who","#st","#fit","#skill","#loc"].forEach(s=>$(s).value="");activeStat="";renderStats();render()};
+["#q","#cat","#who","#st","#fit","#skill","#loc","#sort"].forEach(s=>$(s).addEventListener("input",render));
 
-fetch("data.json").then(r=>r.json()).then(d=>{
-  DATA=d.items;META=d.meta||{};
+Promise.all([fetch("data.json").then(r=>r.json()),fetch("new.json",{cache:"no-store"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))]).then(([d,n])=>{
+  META=d.meta||{};const seen=new Set(d.items.map(r=>r.org+"|"+r.programme));
+  const extra=(n.items||[]).filter(r=>r&&r.org&&r.programme&&!seen.has(r.org+"|"+r.programme));
+  DATA=d.items.concat(extra);
+  if(n.updated&&(!META.updated||n.updated>META.updated))META.updated=n.updated;
+  const VOC=["Python","R","Stata","SQL","Excel","Econometrics","Statistics","ML/AI","Field work","Writing","Finance"],LOCS=["Pune","Mumbai","Delhi NCR","Bengaluru","Hyderabad","Chennai","Other India","Remote","Abroad"];
+  fillSelect("#skill",VOC.filter(v=>DATA.some(r=>(r.skills||[]).includes(v))),"Any skill");
+  fillSelect("#loc",LOCS.filter(v=>DATA.some(r=>(r.location||[]).includes(v))),"Anywhere");
   fillSelect("#cat",[...new Set(DATA.map(r=>r.category))].sort(),"All categories");
   fillSelect("#st",["Open","Rolling","Upcoming","Closed-next cycle","Unknown"].filter(s=>DATA.some(r=>effStatus(r)===s)),"Any status");
   $("#foot").textContent=META.note||"";
