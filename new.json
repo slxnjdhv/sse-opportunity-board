@@ -1,1 +1,35 @@
-{"updated":"2026-12-03","items":[]}
+{
+ "updated": "2026-12-04",
+ "items": [
+  {
+   "category": "Corporate – finance & ratings",
+   "org": "S&P Global (S&P Dow Jones Indices)",
+   "programme": "Index Design Summer Intern 2027 (Mumbai)",
+   "link": "https://careers.spglobal.com/jobs?keywords=Index%20Design%20Intern",
+   "for": "1st-yr summer intern",
+   "eligibility": "Students in quantitative disciplines; Python required; no experience needed (from job-board copies of the posting – confirm on S&P careers site)",
+   "fit": "Medium – turns index methodology and quantitative rules into Python",
+   "window": "Summer 2027",
+   "deadline": "Not stated – apply early",
+   "duration": "Summer (about 2 months)",
+   "stipend": "Not stated",
+   "how": "Apply on S&P Global careers portal (search 'Index Design Intern')",
+   "status": "Open (unverified)",
+   "verified": "N",
+   "source": "https://www.efinancialcareers.com/jobs-India-Mumbai-Index_Design_Intern.id25042686",
+   "skills": [
+    "Python",
+    "Finance",
+    "Statistics"
+   ],
+   "location": "Mumbai",
+   "prep": "Brush up Python (pandas), index weighting methods and basic portfolio maths",
+   "msc": true,
+   "bsc_years": [
+    "2nd-3rd"
+   ],
+   "bsc_note": "Aggregator listings say batches 2026–2029 can apply; confirm on official posting",
+   "added": "2026-12-04"
+  }
+ ]
+}
